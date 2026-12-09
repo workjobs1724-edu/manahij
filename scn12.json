@@ -722,7 +722,7 @@
   "k": "ord",
   "sp": {
    "bg": "#eefaf3",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "بذرة",
@@ -778,7 +778,7 @@
   "k": "ord",
   "sp": {
    "bg": "#fff8ec",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "نبات",
@@ -834,7 +834,7 @@
   "k": "ord",
   "sp": {
    "bg": "#f1f9ff",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "أسأل",
@@ -960,7 +960,7 @@
   "k": "ord",
   "sp": {
    "bg": "#eefaf3",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "بيضة",
@@ -1290,7 +1290,7 @@
   "k": "ord",
   "sp": {
    "bg": "#fdf6ec",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "يموت المخلوق",
@@ -1860,7 +1860,7 @@
   "k": "ord",
   "sp": {
    "bg": "#f4fbff",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "جليد صلب",
@@ -1916,7 +1916,7 @@
   "k": "ord",
   "sp": {
    "bg": "#f2fbf3",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "نبات أخضر",
@@ -2326,7 +2326,7 @@
   "k": "ord",
   "sp": {
    "bg": "#fdf8f0",
-   "scene": "",
+   "scene": "<style>.bob{animation:none!important}</style>",
    "items": [
     {
      "n": "بيضة",
