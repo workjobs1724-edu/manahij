@@ -1184,5 +1184,336 @@
    "clip": "var L=[\"الصوت من الاهتزاز\", \"اهتزاز سريع = صوت حاد\", \"اهتزاز بطيء = صوت غليظ\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
    "done": "🎉 أحسنت! أنهيت النشاط"
   }
+ },
+ "g3sc2_04_01": {
+  "title": "🏠 المخلوقات تغير بيئتها",
+  "instr": "اختر مخلوقًا وشاهد ما يغيّره في بيئته",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e3f2fd",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "p",
+     "n": "المخلوق",
+     "o": [
+      "القندس",
+      "الطائر",
+      "النمل"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar p=S.p,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:p==0?'#e3f2fd':p==1?'#e8f5e9':'#fff8e1'},g);\nif(p==0){el('rect',{x:0,y:280,width:460,height:120,fill:'#90caf9'},g);el('rect',{x:60,y:200,width:150,height:90,fill:'#8d6e63'},g);el('rect',{x:120,y:230,width:30,height:60,fill:'#6d4c41'},g);tx('سدّ من الأغصان',230,370,16,'#0d47a1')}\nif(p==1){el('rect',{x:0,y:300,width:460,height:100,fill:'#a5d6a7'},g);el('line',{x1:230,y1:300,x2:230,y2:150,stroke:'#6d4c41','stroke-width':10},g);el('ellipse',{cx:230,cy:140,rx:70,ry:34,fill:'#8d6e63'},g);el('ellipse',{cx:200,cy:132,rx:18,ry:12,fill:'#fff'},g);tx('عشّ من الأغصان',230,370,16,'#1b5e20')}\nif(p==2){el('rect',{x:0,y:300,width:460,height:100,fill:'#d7ccc8'},g);el('ellipse',{cx:230,cy:330,rx:90,ry:30,fill:'#a1887f'},g);for(var i=0;i<5;i++)el('circle',{cx:200+i*16,cy:330,r:6,fill:'#5d4037'},g);tx('أنفاق تحت الأرض',230,370,16,'#4e342e')}\nvar T=['القندس يبني السد فيغيّر مجرى الماء','الطائر يبني عشه بين الأغصان','النمل يحفر أنفاقًا في التربة ويحرّكها'];\ntx(LI(T[p]),230,60,17,'#1d3557');return T[p]",
+   "title": "🏠 المخلوقات تغير بيئتها",
+   "instr": "اختر مخلوقًا وشاهد ما يغيّره في بيئته",
+   "cap": "المخلوقات الحية تغيّر بيئاتها: القندس يبني السد، والطائر يبني العش، والنمل يحفر الأنفاق.",
+   "clip": "var L=[\"المخلوق يغيّر مكانه\", \"السد يغيّر مجرى الماء\", \"هذه التغيرات تفيده وتساعد غيره\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g3sc2_04_02": {
+  "title": "🌦️ تغيرات تؤثر في المخلوقات",
+  "instr": "اسحب كل أثر إلى تغيّره",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f7f9fc",
+   "done": "أحسنت! عرفت أثر الجفاف والفيضان",
+   "title": "🌦️ تغيرات تؤثر في المخلوقات",
+   "instr": "اسحب كل أثر إلى تغيّره",
+   "cap": "الجفاف يقلل الماء والغذاء، والفيضان يغرق المواطن ويجرف التربة.",
+   "clip": "var L=[\"الجفاف: ماء وغذاء أقل\", \"الفيضان: مواطن مغمورة\", \"بعض المخلوقات تهدَّد بالانقراض\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "أثر الجفاف",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#fef3c7"
+    },
+    {
+     "n": "أثر الفيضان",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#dbeafe"
+    }
+   ],
+   "items": [
+    {
+     "n": "ذبول النبات",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥀</text>",
+     "k": 0,
+     "d": "قلة الماء"
+    },
+    {
+     "n": "هجرة الحيوانات",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦌</text>",
+     "k": 0,
+     "d": "بحثًا عن الماء"
+    },
+    {
+     "n": "نقص الغذاء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🍂</text>",
+     "k": 0,
+     "d": "الغذاء يقل"
+    },
+    {
+     "n": "غرق المواطن",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌊</text>",
+     "k": 1,
+     "d": "الماء يغطي الأرض"
+    },
+    {
+     "n": "جرف التربة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">⛰️</text>",
+     "k": 1,
+     "d": "الماء يحمل التربة"
+    },
+    {
+     "n": "تلف الأعشاش",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🪹</text>",
+     "k": 1,
+     "d": "الماء يجرفها"
+    }
+   ]
+  }
+ },
+ "g3sc2_06_02": {
+  "title": "🦴 كيف تتكون الحفرية؟",
+  "instr": "رتّب مراحل تكوّن الحفرية",
+  "h": 640,
+  "k": "ord",
+  "sp": {
+   "bg": "#fdf6ec",
+   "scene": "",
+   "items": [
+    {
+     "n": "يموت المخلوق",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦕</text>",
+     "d": "يسقط في الطين أو الرمل"
+    },
+    {
+     "n": "يُدفن بالرسوبيات",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">⛏️</text>",
+     "d": "طبقات تغطيه"
+    },
+    {
+     "n": "تتحلل الأجزاء اللينة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦴</text>",
+     "d": "يبقى الهيكل أو الأثر"
+    },
+    {
+     "n": "تتكون الحفرية",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🪨</text>",
+     "d": "تظهر بعد سنوات طويلة"
+    }
+   ],
+   "layout": [
+    [
+     75,
+     180
+    ],
+    [
+     175,
+     180
+    ],
+    [
+     275,
+     180
+    ],
+    [
+     375,
+     180
+    ]
+   ],
+   "arrows": true,
+   "title": "🦴 كيف تتكون الحفرية؟",
+   "instr": "رتّب مراحل تكوّن الحفرية",
+   "cap": "الحفرية أثر أو بقية محفوظة في الصخور من مخلوق قديم.",
+   "clip": "var L=[\"موت المخلوق\", \"الدفن بالرسوبيات\", \"بقاء الأثر الصلب\", \"تكوّن الحفرية\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! رتّبت مراحل التكوين"
+  }
+ },
+ "g3sc2_08_02": {
+  "title": "🗓️ المناخ وفصول السنة",
+  "instr": "حرّك شريط الشهور وشاهد الفصل وما يحدث",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e3f2fd",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "m",
+     "n": "الشهر",
+     "min": 1,
+     "max": 12,
+     "v": 1,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar m=S.m,g=fxg;var se=m<=2||m==12?0:m<=5?1:m<=8?2:3;\nvar sky=['#bbdefb','#fff9c4','#ffe0b2','#e0e0e0'][se],gd=['#8d6e63','#66bb6a','#ffb74d','#bdbdbd'][se];\nel('rect',{x:0,y:0,width:460,height:300,fill:sky},g);el('rect',{x:0,y:300,width:460,height:100,fill:gd},g);\nel('circle',{cx:80,cy:70,r:26,fill:se==3?'#eceff1':'#ffd23f'},g);\nel('line',{x1:250,y1:300,x2:250,y2:190,stroke:'#6d4c41','stroke-width':12},g);\nif(se==0){for(var i=0;i<3;i++)el('ellipse',{cx:250,cy:190,rx:40,ry:22,fill:'#e0e0e0'},g);for(var i=0;i<12;i++)el('circle',{cx:120+((i*37)%240),cy:60+((i*23)%160),r:4,fill:'#fff'},g)}\nif(se==1){for(var i=0;i<3;i++)el('ellipse',{cx:250,cy:190,rx:52,ry:26,fill:'#66bb6a'},g);for(var i=0;i<4;i++)el('circle',{cx:210+i*28,cy:185,r:7,fill:'#f06292'},g)}\nif(se==2){for(var i=0;i<3;i++)el('ellipse',{cx:250,cy:190,rx:52,ry:26,fill:'#ef6c00'},g);for(var i=0;i<3;i++)el('circle',{cx:215+i*34,cy:186,r:8,fill:'#c62828'},g)}\nif(se==3){el('line',{x1:200,y1:200,x2:230,y2:160,stroke:'#6d4c41','stroke-width':8},g);el('line',{x1:300,y1:200,x2:270,y2:160,stroke:'#6d4c41','stroke-width':8},g);for(var i=0;i<10;i++)el('circle',{cx:120+((i*41)%240),cy:70+((i*31)%140),r:3,fill:'#fff'},g)}\nvar T=['الشتاء: بارد وأمطار قليلة','الربيع: اعتدال وتفتح الأزهار','الصيف: حار وجاف','الخريف: أوراق تتساقط وأمطار تبدأ'];\ntx(LI('الشهر: '+m),230,40,18,'#1d3557');tx(LI(T[se]),230,370,17,'#1d3557');return T[se]",
+   "title": "🗓️ المناخ وفصول السنة",
+   "instr": "حرّك شريط الشهور وشاهد الفصل وما يحدث",
+   "cap": "المناخ هو حالة الجو في منطقة على مدى سنوات، والفصول تتغير فيها.",
+   "clip": "var L=[\"المناخ يختلف باختلاف المكان\", \"الفصول أربعة في السنة\", \"الشمس والبحار والجبال تؤثر في المناخ\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g3sc2_10_01": {
+  "title": "🥤 مخلوط أم محلول؟",
+  "instr": "اسحب كل بطاقة إلى مجموعتها",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f3f8ff",
+   "done": "أحسنت! فرّقت بين المخلوط والمحلول",
+   "title": "🥤 مخلوط أم محلول؟",
+   "instr": "اسحب كل بطاقة إلى مجموعتها",
+   "cap": "المحلول يختلط فيه شيء بتمامًا فلا نرى مكوناته، والمخلوط ما زلنا نرى مكوناته.",
+   "clip": "var L=[\"المخلوط: نرى المكونات\", \"المحلول: لا نرى المكونات\", \"الفصل بالفصل والترشيح\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "مخلوط",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#e3f2fd"
+    },
+    {
+     "n": "محلول",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#f1f8e9"
+    }
+   ],
+   "items": [
+    {
+     "n": "رمل وماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🏖️</text>",
+     "k": 0,
+     "d": "نرى الرمل"
+    },
+    {
+     "n": "حصى وماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🪨</text>",
+     "k": 0,
+     "d": "نرى الحصى"
+    },
+    {
+     "n": "سلطة خضار",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥗</text>",
+     "k": 0,
+     "d": "نرى كل مكوّن"
+    },
+    {
+     "n": "ملح وماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧂</text>",
+     "k": 1,
+     "d": "ذاب تمامًا"
+    },
+    {
+     "n": "سكر وماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🍬</text>",
+     "k": 1,
+     "d": "لا نرى السكر"
+    },
+    {
+     "n": "مسحوق عصير",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥤</text>",
+     "k": 1,
+     "d": "يذوب في الماء"
+    }
+   ]
+  }
+ },
+ "g1sc_13": {
+  "title": "🍂 الفصول الأربعة",
+  "instr": "اختر الفصل وشاهد ما يحدث حولنا",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e3f2fd",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "s",
+     "n": "الفصل",
+     "o": [
+      "الشتاء",
+      "الربيع",
+      "الصيف",
+      "الخريف"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar s=S.s,g=fxg;var sky=['#cfd8dc','#c8e6c9','#fff59d','#ffe0b2'][s],gd=['#eceff1','#a5d6a7','#ffcc80','#d7ccc8'][s];\nel('rect',{x:0,y:0,width:460,height:300,fill:sky},g);el('rect',{x:0,y:300,width:460,height:100,fill:gd},g);\nel('line',{x1:230,y1:300,x2:230,y2:190,stroke:'#6d4c41','stroke-width':12},g);\nvar col=['#eceff1','#66bb6a','#43a047','#ef6c00'][s];\nfor(var i=0;i<3;i++)el('ellipse',{cx:230,cy:190,rx:50,ry:26,fill:col},g);\nif(s==0)for(var i=0;i<14;i++)el('circle',{cx:100+((i*43)%260),cy:50+((i*37)%180),r:4,fill:'#fff'},g);\nif(s==1)for(var i=0;i<4;i++)el('circle',{cx:195+i*26,cy:184,r:8,fill:'#f06292'},g);\nif(s==2)el('circle',{cx:70,cy:60,r:28,fill:'#ffca28'},g);\nif(s==3)for(var i=0;i<5;i++)el('ellipse',{cx:170+i*30,cy:250+((i%2)*18),rx:9,ry:5,fill:'#ef6c00'},g);\nvar T=['الشتاء: بارد، نلبس المعاطف','الربيع: معتدل، تتفتح الأزهار','الصيف: حار، نشرب ماءً كثيرًا','الخريف: تتساقط الأوراق'];\ntx(LI(T[s]),230,370,17,'#1d3557');return T[s]",
+   "title": "🍂 الفصول الأربعة",
+   "instr": "اختر الفصل وشاهد ما يحدث حولنا",
+   "cap": "السنة أربعة فصول: الشتاء والربيع والصيف والخريف، ولكل فصل طقسه وملابسه.",
+   "clip": "var L=[\"السنة أربعة فصول\", \"لكل فصل طقس وملابس\", \"الأشجار تتغير مع الفصول\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_21": {
+  "title": "📍 الموقع والحركة",
+  "instr": "حرّك الجسم وشاهد كيف يتغير موقعه",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f3f8ff",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "x",
+     "n": "موقع الكرة",
+     "min": 0,
+     "max": 10,
+     "v": 2,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar x=S.x,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f3f8ff'},g);\nel('rect',{x:60,y:230,width:340,height:18,rx:6,fill:'#8d6e63'},g);el('rect',{x:80,y:248,width:16,height:90,fill:'#6d4c41'},g);el('rect',{x:364,y:248,width:16,height:90,fill:'#6d4c41'},g);\nel('circle',{cx:80+x*28,cy:206,r:22,fill:'#42a5f5',stroke:'#1565c0','stroke-width':3},g);\nel('rect',{x:390,y:150,width:40,height:80,fill:'#a1887f'},g);\ntx('على الطاولة',230,340,17,'#1d3557');\nvar p=x<4?'قريب من الطرف الأيسر':x<7?'في وسط الطاولة':'قريب من الحاوية على اليمين';\ntx(LI(p),230,60,18,'#0e6b4a');return p",
+   "title": "📍 الموقع والحركة",
+   "instr": "حرّك الجسم وشاهد كيف يتغير موقعه",
+   "cap": "الموقع يوصف بالنسبة إلى شيء آخر: فوق، تحت، أمام، خلف، قريب، بعيد.",
+   "clip": "var L=[\"الموقع يوصف بالنسبة لشيء آخر\", \"الحركة تغيّر الموقع\", \"نقول: فوق، تحت، أمام، خلف\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_22": {
+  "title": "💪 القوة والحركة",
+  "instr": "غيّر قوة الدفع وشاهد كيف تتحرك الكرة",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#eef7ff",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "f",
+     "n": "قوة الدفع",
+     "min": 1,
+     "max": 10,
+     "v": 3,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar f=S.f,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#eef7ff'},g);el('rect',{x:0,y:300,width:460,height:100,fill:'#c8e6c9'},g);\nel('circle',{cx:70,cy:280,r:20,fill:'#ef5350'},g);\nvar d=f*30;el('line',{x1:95,y1:280,x2:95+d,y2:280,stroke:'#1e88e5','stroke-width':4,'stroke-dasharray':'8 6'},g);\nel('polygon',{points:(95+d)+',280 '+(85+d)+',270 '+(85+d)+',290',fill:'#1e88e5'},g);\nel('circle',{cx:Math.min(430,110+d),cy:280,r:20,fill:'#42a5f5',opacity:0.6},g);\ntx(LI('القوة: '+f),230,60,18,'#1d3557');tx(LI('تتحرك الكرة مسافة أطول'),230,360,16,'#0e6b4a');\nreturn f<4?'دفع خفيف: تتحرك الكرة قليلًا':f<8?'دفع متوسط: تتحرك أسرع وأبعد':'دفع قوي: تتحرك بسرعة ولمسافة طويلة'",
+   "title": "💪 القوة والحركة",
+   "instr": "غيّر قوة الدفع وشاهد كيف تتحرك الكرة",
+   "cap": "القوة دفع أو سحب، وكلما زادت القوة تحركت الأجسام أسرع وأبعد.",
+   "clip": "var L=[\"القوة دفع أو سحب\", \"القوة تحرّك الأجسام\", \"قوة أكبر = حركة أسرع\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
  }
 }
