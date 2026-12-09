@@ -1726,5 +1726,187 @@
    "clip": "var L=[\"الضوء ينتقل في خط مستقيم\", \"الجسم المعتم يصنع ظلًا\", \"الصوت يحتاج اهتزازًا\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
    "done": "🎉 أحسنت! أنهيت النشاط"
   }
+ },
+ "g1sc_16": {
+  "title": "🪑 المواد الصلبة",
+  "instr": "اختر جسمًا صلبًا وشاهد شكله",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f5faff",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "s",
+     "n": "الجسم",
+     "o": [
+      "كرسي خشبي",
+      "ملعقة معدنية",
+      "مكعب ثلج"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar s=S.s,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f5faff'},g);el('rect',{x:0,y:300,width:460,height:100,fill:'#d7ccc8'},g);\nif(s==0){el('rect',{x:170,y:210,width:120,height:20,rx:4,fill:'#8d6e63'},g);el('rect',{x:180,y:230,width:14,height:70,fill:'#6d4c41'},g);el('rect',{x:266,y:230,width:14,height:70,fill:'#6d4c41'},g);el('rect',{x:170,y:170,width:20,height:60,fill:'#8d6e63'},g)}\nif(s==1){el('ellipse',{cx:230,cy:240,rx:26,ry:56,fill:'#b0bec5',stroke:'#78909c','stroke-width':3},g);el('rect',{x:224,y:160,width:12,height:90,rx:5,fill:'#90a4ae'},g)}\nif(s==2){el('rect',{x:195,y:200,width:70,height:70,rx:8,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g);el('rect',{x:215,y:220,width:30,height:30,fill:'#e1f5fe'},g)}\nvar T=['الكرسي الخشبي صلب: يحفظ شكله ولا ينسكب','الملعقة المعدنية صلبة: لها شكل ثابت','مكعب الثلج صلب: له شكل ثابت، وإذا سخن صار سائلًا'];\ntx(LI(T[s]),230,60,16,'#1d3557');return T[s]",
+   "title": "🪑 المواد الصلبة",
+   "instr": "اختر جسمًا صلبًا وشاهد شكله",
+   "cap": "الجسم الصلب له شكل ثابت لا يتغير إذا نقلناه من إناء إلى آخر.",
+   "clip": "var L=[\"الصلب له شكل ثابت\", \"لا يأخذ شكل الإناء\", \"الحرارة تغيّر الصلب إلى سائل\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_19": {
+  "title": "🥣 المخاليط",
+  "instr": "اخلط المادة بالماء وشاهد ما يحدث",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f2fbf6",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "m",
+     "n": "أخلط مع الماء",
+     "o": [
+      "ملح",
+      "سكر",
+      "رمل"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar m=S.m,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f2fbf6'},g);\nel('rect',{x:150,y:150,width:160,height:170,rx:12,fill:'#e1f5fe',stroke:'#81d4fa','stroke-width':4},g);\nel('rect',{x:156,y:210,width:148,height:104,fill:'#4fc3f7'},g);\nif(m==0){for(var i=0;i<14;i++)el('circle',{cx:170+((i*37)%120),cy:230+((i*29)%70),r:3,fill:'#fff',opacity:0.85},g);tx('ذاب الملح: لا نراه',230,360,16,'#1b5e20')}\nif(m==1){for(var i=0;i<14;i++)el('circle',{cx:170+((i*41)%120),cy:230+((i*31)%70),r:3,fill:'#fff9c4',opacity:0.9},g);tx('ذاب السكر: لا نراه',230,360,16,'#1b5e20')}\nif(m==2){for(var i=0;i<26;i++)el('circle',{cx:160+((i*23)%140),cy:290+((i*17)%20),r:3,fill:'#a1887f'},g);tx('الرمل لم يذب: ترسب في القاع',230,360,16,'#8d6e63')}\nreturn m<2?'المادة ذابت في الماء: صار مخلوطًا لا نرى فيه المادة':'المادة لم تذب: نراها في القاع'",
+   "title": "🥣 المخاليط",
+   "instr": "اخلط المادة بالماء وشاهد ما يحدث",
+   "cap": "بعض المواد تذوب في الماء فلا نراها، وبعضها لا يذوب فيترسب في القاع.",
+   "clip": "var L=[\"الملح والسكر يذوبان\", \"الرمل لا يذوب\", \"المخلوط مادة مع مادة\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_14": {
+  "title": "🌦️ مراجعة الطقس",
+  "instr": "اسحب كل شيء إلى الطقس الذي يناسبه",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f7fbff",
+   "done": "أحسنت! راجعت الطقس وأدواته",
+   "title": "🌦️ مراجعة الطقس",
+   "instr": "اسحب كل شيء إلى الطقس الذي يناسبه",
+   "cap": "نختار ملابسنا وأدواتنا بحسب حالة الطقس.",
+   "clip": "var L=[\"الطقس يتغير\", \"نختار ملابس مناسبة\", \"الحرارة والرياح والمطر من عناصر الطقس\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "يوم حار",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#fff3e0"
+    },
+    {
+     "n": "يوم بارد",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#e3f2fd"
+    }
+   ],
+   "items": [
+    {
+     "n": "قبعة الشمس",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">👒</text>",
+     "k": 0,
+     "d": "تحمي من الشمس"
+    },
+    {
+     "n": "ماء بارد",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥤</text>",
+     "k": 0,
+     "d": "نشرب كثيرًا"
+    },
+    {
+     "n": "ملابس خفيفة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">👕</text>",
+     "k": 0,
+     "d": "قطن فاتح"
+    },
+    {
+     "n": "معطف ثقيل",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧥</text>",
+     "k": 1,
+     "d": "يدفئ الجسم"
+    },
+    {
+     "n": "قفازات",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧤</text>",
+     "k": 1,
+     "d": "تحمي اليدين"
+    },
+    {
+     "n": "مشروب ساخن",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">☕</text>",
+     "k": 1,
+     "d": "يدفئ"
+    }
+   ]
+  }
+ },
+ "g1sc_20": {
+  "title": "♻️ مراجعة المادة",
+  "instr": "رتّب تحوّل الماء",
+  "h": 640,
+  "k": "ord",
+  "sp": {
+   "bg": "#f4fbff",
+   "scene": "",
+   "items": [
+    {
+     "n": "جليد صلب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧊</text>",
+     "d": "بارد جدًا"
+    },
+    {
+     "n": "ماء سائل",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">💧</text>",
+     "d": "عند التسخين يذوب"
+    },
+    {
+     "n": "بخار الماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">♨️</text>",
+     "d": "بالغليان يتبخر"
+    },
+    {
+     "n": "ماء مرة أخرى",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌧️</text>",
+     "d": "بالتبريد يتكاثف"
+    }
+   ],
+   "layout": [
+    [
+     75,
+     180
+    ],
+    [
+     175,
+     180
+    ],
+    [
+     275,
+     180
+    ],
+    [
+     375,
+     180
+    ]
+   ],
+   "arrows": true,
+   "title": "♻️ مراجعة المادة",
+   "instr": "رتّب تحوّل الماء",
+   "cap": "الماء يتحول بين الصلب والسائل والغاز بالحرارة والتبريد.",
+   "clip": "var L=[\"الصلب: شكل ثابت\", \"السائل: يأخذ شكل الإناء\", \"الغاز: يملأ المكان\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! راجعت حالات المادة"
+  }
  }
   }
