@@ -1,0 +1,46 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خرائط الوحدات - المناهج التفاعلية</title>
+<style>
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f6faf8;color:#1d3557}
+header{background:#0e6b4a;color:#fff;padding:14px 18px}
+header h1{margin:0;font-size:20px}
+header p{margin:4px 0 0;font-size:13px;opacity:.9}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sel button{border:2px solid #0e6b4a;background:#fff;color:#0e6b4a;border-radius:20px;padding:7px 14px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.sel button.on{background:#0e6b4a;color:#fff}
+svg{width:100%;max-width:900px;height:auto;display:block;margin:8px auto;background:#fff;border-radius:16px}
+.card{background:#fff;border-radius:14px;padding:10px 14px;max-width:820px;margin:10px auto;border:2px solid #0e6b4a}
+.card h3{margin:0 0 6px;font-size:16px}
+.card div{padding:3px 0;font-size:15px}
+footer{text-align:center;color:#6b7280;font-size:13px;padding:16px}
+</style></head><body>
+<header><h1>🗺️ خرائط الوحدات</h1><p>المناهج التفاعلية · إعداد: المشرف الأكاديمي محمد مصباح</p></header>
+<div class="wrap"><div class="sel" id="sel"></div><div id="map"></div>
+<p style="text-align:center;color:#6b7280;font-size:13px">اضغط على أي فرع في الخريطة لعرض تفاصيله.</p></div>
+<footer>المشرف الأكاديمي محمد مصباح · المناهج التفاعلية</footer>
+<script>
+var M={"3|العلوم|2|الوحدة الرابعة: الطقس والمناخ": {"t": "الطقس والمناخ", "b": [{"t": "عناصر الطقس", "p": ["درجة الحرارة: نقيسها بمقياس الحرارة", "الرياح: حركة الهواء", "السحب والأمطار: من بخار الماء", "نقيس المطر بمقياس المطر"]}, {"t": "تقلبات الطقس", "p": ["عواصف رعدية وبرق", "أمطار غزيرة وفيضانات", "رياح قوية", "نستعد للطقس المتقلب"]}, {"t": "دورة الماء", "p": ["التبخر بفعل حرارة الشمس", "التكاثف وتكوّن السحب", "الهطول مطرًا أو ثلجًا", "الجريان إلى البحار"]}, {"t": "المناخ وفصول السنة", "p": ["المناخ: حالة الطقس لمدة طويلة", "الفصول الأربعة", "ملابس وأنشطة كل فصل"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#f1f9ff", "c": "#0e6b4a"}, "3|العلوم|2|الوحدة الخامسة: المادة": {"t": "المادة", "b": [{"t": "المادة وقياسها", "p": ["الكتلة: كمية المادة", "الحجم: الحيز الذي تشغله", "نقيس الكتلة بالميزان"]}, {"t": "حالات المادة", "p": ["صلب: شكل وحجم ثابتان", "سائل: يأخذ شكل الإناء", "غاز: يملأ المكان"]}, {"t": "التغيرات الفيزيائية", "p": ["تغير الشكل أو الحالة", "المادة نفسها لم تتغير", "أمثلة: تمزيق، ذوبان"]}, {"t": "التغيرات الكيميائية", "p": ["تنتج مواد جديدة", "دلائل: ضوء وحرارة وغاز", "أمثلة: صدأ، احتراق، فساد"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#f4faf7", "c": "#0e6b4a"}, "3|العلوم|2|الوحدة السادسة: الشغل والطاقة": {"t": "الشغل والطاقة", "b": [{"t": "الشغل", "p": ["قوة تحرك جسمًا مسافة", "القوة في اتجاه الحركة", "لا شغل بلا حركة"]}, {"t": "الآلات البسيطة", "p": ["السطح المائل", "الرافعة", "تقلل القوة اللازمة"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#fff8ec", "c": "#0e6b4a"}, "3|العلوم|2|الوحدة ٦: الشغل والطاقة - الفصل ١٢: أشكال من الطاقة": {"t": "أشكال من الطاقة", "b": [{"t": "الصوت", "p": ["ينتج من الاهتزاز", "ينتقل في الهواء", "قد يكون عاليًا أو منخفضًا"]}, {"t": "الضوء", "p": ["يسير في خطوط مستقيمة", "الجسم يحجب الضوء فيتكون الظل", "مصادر طبيعية وصناعية"]}, {"t": "الكهرباء", "p": ["الدائرة المغلقة", "البطارية مصدر الطاقة", "المفتاح يفتح ويغلق الدائرة"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#fff8ec", "c": "#0e6b4a"}, "6|الرياضيات|2|الفصل ٦: العمليات على الكسور الاعتيادية": {"t": "العمليات على الكسور", "b": [{"t": "الجمع والطرح", "p": ["مقامات متشابهة: نجمع البسوط", "مقامات مختلفة: نوحّد المقام", "الأعداد الكسرية"]}, {"t": "الضرب والقسمة", "p": ["ضرب الكسور", "تقدير النواتج", "القسمة على كسر"]}, {"t": "التقريب", "p": ["نقرب الكسور إلى ٠ أو ½ أو ١", "نستعمل التقريب للتحقق"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#eef6ff", "c": "#0e6b4a"}, "6|الرياضيات|2|الفصل ٧: النسبة والتناسب": {"t": "النسبة والتناسب", "b": [{"t": "النسبة", "p": ["مقارنة كميتين بالقسمة", "نكتبها ٣ : ٤", "المعدل: نسبة بوحدات مختلفة"]}, {"t": "جداول النسب", "p": ["نضرب الطرفين بالعدد نفسه", "نوجد القيم الناقصة"]}, {"t": "التناسب", "p": ["تساوي نسبتين", "نحل بالضرب التبادلي", "الحل بالبحث عن نمط"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#f4faf7", "c": "#0e6b4a"}, "6|الرياضيات|2|الفصل ٨: النسبة المئوية والاحتمالات": {"t": "النسبة المئوية والاحتمال", "b": [{"t": "النسبة المئوية", "p": ["من الكسر الاعتيادي", "من الكسر العشري", "٪ تعني من ١٠٠"]}, {"t": "الاحتمال", "p": ["عدد النواتج الممكنة", "الحادثة الأكثر احتمالًا", "من ٠ إلى ١"]}, {"t": "فضاء العينة", "p": ["قائمة كل النواتج", "شجرة النواتج", "حل مسألة أبسط"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#fff8ec", "c": "#0e6b4a"}, "6|الرياضيات|2|الفصل ٩: الهندسة: الزوايا والمضلعات": {"t": "الزوايا والمضلعات", "b": [{"t": "الزوايا", "p": ["قياس الزاوية بالدرجات", "حادة، قائمة، منفرجة", "الزاويتان المتتامتان والمتكاملتان"]}, {"t": "المثلثات", "p": ["مجموع زوايا المثلث ١٨٠°", "تصنيف بحسب الزوايا", "تصنيف بحسب الأضلاع"]}, {"t": "الأشكال الرباعية", "p": ["متوازي الأضلاع", "المستطيل والمعين", "مجموع زواياها ٣٦٠°"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#f1f9ff", "c": "#0e6b4a"}, "6|الرياضيات|2|الفصل ١٠: القياس: المحيط والمساحة والحجم": {"t": "المحيط والمساحة والحجم", "b": [{"t": "المحيط", "p": ["محيط الدائرة = ط × القطر", "محيط المضلع: مجموع الأضلاع"]}, {"t": "المساحة", "p": ["متوازي الأضلاع: القاعدة × الارتفاع", "المثلث: ½ × القاعدة × الارتفاع"]}, {"t": "الحجم", "p": ["حجم المنشور الرباعي", "مساحة السطح", "الوحدات المكعبة"]}], "col": ["#2a9d8f", "#3a86ff", "#f4a261", "#e76f51", "#8e44ad", "#0e6b4a"], "bg": "#eef6ff", "c": "#0e6b4a"}};
+var K=Object.keys(M),cur=0;
+function h(x){var d=document.createElement("div");d.textContent=x;return d.innerHTML}
+function draw(){
+ var m=M[K[cur]],s=document.getElementById("sel");
+ s.innerHTML=K.map(function(k,i){return '<button class="'+(i==cur?"on":"")+'" onclick="pick('+i+')">'+h(M[k].t)+'</button>'}).join("");
+ var W=880,H=470,cx=W/2,cy=H/2,n=m.b.length,RX=300,RY=168,i,o='<svg viewBox="0 0 '+W+' '+H+'">';
+ for(i=0;i<n;i++){var a=-Math.PI/2+i*2*Math.PI/n,x=cx+Math.cos(a)*RX,y=cy+Math.sin(a)*RY;
+  o+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="'+m.col[i%m.col.length]+'" stroke-width="4" opacity="0.55"/>'}
+ o+='<rect x="'+(cx-110)+'" y="'+(cy-36)+'" width="220" height="72" rx="20" fill="'+m.c+'"/>';
+ o+='<text x="'+cx+'" y="'+(cy+7)+'" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">'+h(m.t)+'</text>';
+ for(i=0;i<n;i++){var a2=-Math.PI/2+i*2*Math.PI/n,x2=cx+Math.cos(a2)*RX,y2=cy+Math.sin(a2)*RY;
+  o+='<g data-n="'+i+'" style="cursor:pointer" onclick="br('+i+')"><rect x="'+(x2-98)+'" y="'+(y2-27)+'" width="196" height="54" rx="15" fill="#fff" stroke="'+m.col[i%m.col.length]+'" stroke-width="3"/>'
+   +'<text x="'+x2+'" y="'+(y2+6)+'" text-anchor="middle" font-size="15" font-weight="700" fill="#1d3557">'+h(m.b[i].t)+'</text></g>'}
+ o+='</svg><div id="d"></div>';
+ document.getElementById("map").innerHTML=o;br(0)}
+function br(i){var m=M[K[cur]],b=m.b[i],o='<div class="card" style="border-color:'+m.col[i%m.col.length]+'"><h3 style="color:'+m.col[i%m.col.length]+'">'+h(b.t)+'</h3>';
+ (b.p||[]).forEach(function(x){o+='<div>• '+h(x)+'</div>'});o+='</div>';
+ document.getElementById("d").innerHTML=o;
+ var g=document.querySelectorAll("[data-n]");for(var j=0;j<g.length;j++)g[j].setAttribute("opacity",g[j].getAttribute("data-n")==String(i)?1:.5)}
+function pick(i){cur=i;draw()}
+draw();
+</script></body></html>
