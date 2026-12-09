@@ -1661,7 +1661,7 @@
      "u": "°"
     }
    ],
-   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar t=S.t,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:t<0?'#e3f2fd':t<100?'#e8f5e9':'#fff3e0'},g);\nel('rect',{x:150,y:250,width:160,height:100,rx:10,fill:'#cfd8dc',stroke:'#90a4ae','stroke-width':3},g);\nif(t<0){el('rect',{x:175,y:180,width:60,height:70,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g);el('rect',{x:240,y:195,width:45,height:55,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g)}\nelse if(t<100){el('rect',{x:158,y:262,width:144,height:80,rx:6,fill:'#4fc3f7'},g);el('ellipse',{cx:230,cy:262,rx:72,ry:8,fill:'#81d4fa'},g)}\nelse{el('rect',{x:158,y:300,width:144,height:42,rx:6,fill:'#4fc3f7'},g);for(var i=0;i<5;i++)el('circle',{cx:200+i*16,cy:230-((Date.now()/400+i)%3)*18,r:9,fill:'#eceff1',opacity:0.85},g)}\nel('line',{x1:60,y1:120,x2:60,y2:120+(t+10)*1.6,stroke:'#ef5350','stroke-width':10,'stroke-linecap':'round'},g);\ntx(LI('الحرارة: '+t+'°'),230,60,18,'#1d3557');\nreturn t<0?'الجليد صلب: يحتفظ بشكله':t<100?'الحرارة أذابت الجليد: صار ماءً سائلًا':'الحرارة العالية تبخّر الماء: صار بخارًا'",
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar t=S.t,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:t<0?'#e3f2fd':t<100?'#e8f5e9':'#fff3e0'},g);\nel('rect',{x:150,y:250,width:160,height:100,rx:10,fill:'#cfd8dc',stroke:'#90a4ae','stroke-width':3},g);\nif(t<=0){el('rect',{x:175,y:180,width:60,height:70,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g);el('rect',{x:240,y:195,width:45,height:55,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g)}\nelse if(t<100){el('rect',{x:158,y:262,width:144,height:80,rx:6,fill:'#4fc3f7'},g);el('ellipse',{cx:230,cy:262,rx:72,ry:8,fill:'#81d4fa'},g)}\nelse{el('rect',{x:158,y:300,width:144,height:42,rx:6,fill:'#4fc3f7'},g);for(var i=0;i<5;i++)el('circle',{cx:200+i*16,cy:230-((Date.now()/400+i)%3)*18,r:9,fill:'#eceff1',opacity:0.85},g)}\nel('line',{x1:60,y1:120,x2:60,y2:120+(t+10)*1.6,stroke:'#ef5350','stroke-width':10,'stroke-linecap':'round'},g);\ntx(LI('الحرارة: '+t+'°'),230,60,18,'#1d3557');\nreturn t<=0?'الجليد صلب: يحتفظ بشكله':t<100?'الحرارة أذابت الجليد: صار ماءً سائلًا':'الحرارة العالية تبخّر الماء: صار بخارًا'",
    "title": "🧊 المادة تتغير",
    "instr": "حرّك درجة الحرارة وشاهد تحول الجليد",
    "cap": "الحرارة تغيّر حالة المادة: الجليد يذوب ماءً، والماء يتبخر بخارًا.",
@@ -1727,4 +1727,4 @@
    "done": "🎉 أحسنت! أنهيت النشاط"
   }
  }
-}
+  }
