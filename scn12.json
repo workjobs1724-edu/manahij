@@ -1515,5 +1515,216 @@
    "clip": "var L=[\"القوة دفع أو سحب\", \"القوة تحرّك الأجسام\", \"قوة أكبر = حركة أسرع\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
    "done": "🎉 أحسنت! أنهيت النشاط"
   }
+ },
+ "g1sc_12": {
+  "title": "🌤️ الطقس من حولنا",
+  "instr": "اختر حالة الطقس وشاهد ما يحدث",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e1f5fe",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "w",
+     "n": "الطقس",
+     "o": [
+      "مشمس",
+      "ممطر",
+      "عاصف",
+      "ثلجي"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar w=S.w,g=fxg;var sky=['#81d4fa','#90a4ae','#b0bec5','#cfd8dc'][w];el('rect',{x:0,y:0,width:460,height:400,fill:sky},g);\nel('rect',{x:0,y:300,width:460,height:100,fill:w==3?'#eceff1':'#a5d6a7'},g);\nif(w==0){el('circle',{cx:90,cy:80,r:34,fill:'#ffd23f'},g);for(var i=0;i<8;i++){var a=i*0.785;el('line',{x1:90+Math.cos(a)*44,y1:80+Math.sin(a)*44,x2:90+Math.cos(a)*58,y2:80+Math.sin(a)*58,stroke:'#ffd23f','stroke-width':4},g)}}\nif(w>=1){for(var k=0;k<3;k++)el('ellipse',{cx:110+k*90,cy:90,rx:52,ry:24,fill:w==1?'#607d8b':'#78909c'},g)}\nif(w==1){for(var i=0;i<14;i++)el('line',{x1:40+((i*47)%380),y1:120+((i*29)%120),x2:34+((i*47)%380),y2:150+((i*29)%120),stroke:'#1565c0','stroke-width':3},g)}\nif(w==2){for(var i=0;i<5;i++)el('line',{x1:40+((i*83)%380),y1:60+((i*41)%180),x2:110+((i*83)%380),y2:70+((i*41)%180),stroke:'#546e7a','stroke-width':4},g);el('ellipse',{cx:230,cy:330,rx:40,ry:26,fill:'#8d6e63'},g)}\nif(w==3){for(var i=0;i<26;i++)el('circle',{cx:30+((i*53)%400),cy:40+((i*37)%230),r:4,fill:'#fff'},g)}\nel('rect',{x:200,y:250,width:60,height:70,rx:8,fill:'#ffcc80'},g);\nvar T=['مشمس: نلبس ملابس خفيفة ونلعب خارجًا','ممطر: نأخذ المظلة','عاصف: الرياح قوية، نثبت أغراضنا','ثلجي: بارد جدًا، ملابس ثقيلة'];\ntx(LI(T[w]),230,370,16,'#1d3557');return T[w]",
+   "title": "🌤️ الطقس من حولنا",
+   "instr": "اختر حالة الطقس وشاهد ما يحدث",
+   "cap": "الطقس يتغير: مشمس، ممطر، عاصف، ثلجي. نلبس ونخرج بحسب الطقس.",
+   "clip": "var L=[\"الطقس حالة الجو\", \"لكل طقس ملابس وأدوات\", \"الطقس يتغير يومًا بيوم\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_15": {
+  "title": "🧱 خصائص المواد",
+  "instr": "اختر مادة واعرف خصائصها",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f7fbff",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "m",
+     "n": "المادة",
+     "o": [
+      "الحديد",
+      "القطن",
+      "الزجاج"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar m=S.m,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f7fbff'},g);\nif(m==0){el('rect',{x:150,y:170,width:160,height:90,rx:8,fill:'#90a4ae',stroke:'#455a64','stroke-width':3},g);el('rect',{x:150,y:170,width:160,height:26,fill:'#b0bec5'},g);tx('⚙️',230,220,34)}\nif(m==1){for(var i=0;i<5;i++)el('ellipse',{cx:230,cy:180+i*22,rx:80,ry:14,fill:'#f8bbd0',stroke:'#f06292','stroke-width':2},g)}\nif(m==2){el('rect',{x:170,y:150,width:120,height:150,rx:6,fill:'#b3e5fc',opacity:0.7,stroke:'#0288d1','stroke-width':3},g);el('line',{x1:200,y1:160,x2:200,y2:290,stroke:'#fff','stroke-width':6},g)}\nvar T=['الحديد صلب وقوي ولا نرى من خلاله','القطن ناعم ويمتص الماء','الزجاج أملس وشفاف نرى من خلاله'];\ntx(LI(T[m]),230,370,17,'#1d3557');return T[m]",
+   "title": "🧱 خصائص المواد",
+   "instr": "اختر مادة واعرف خصائصها",
+   "cap": "لكل مادة خصائص: لون، صلابة، نعومة، وشفافية.",
+   "clip": "var L=[\"الصلابة: صلب أو لين\", \"النعومة: خشن أو ناعم\", \"الشفافية: نرى من خلاله أو لا\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_17": {
+  "title": "💧 سائل أم غاز؟",
+  "instr": "اسحب كل بطاقة إلى مجموعتها",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f3f9ff",
+   "done": "أحسنت! ميزت السائل من الغاز",
+   "title": "💧 سائل أم غاز؟",
+   "instr": "اسحب كل بطاقة إلى مجموعتها",
+   "cap": "السائل له حجم ثابت ويأخذ شكل الإناء، والغاز يملأ المكان وينتشر.",
+   "clip": "var L=[\"السائل: حجم ثابت\", \"الغاز: يملأ المكان\", \"كلاهما يأخذ شكل الإناء\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "سائل",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#e3f2fd"
+    },
+    {
+     "n": "غاز",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#fff8e1"
+    }
+   ],
+   "items": [
+    {
+     "n": "ماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">💧</text>",
+     "k": 0,
+     "d": "نشربه ونسكبه"
+    },
+    {
+     "n": "حليب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥛</text>",
+     "k": 0,
+     "d": "له حجم ثابت"
+    },
+    {
+     "n": "عصير",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧃</text>",
+     "k": 0,
+     "d": "يأخذ شكل الكوب"
+    },
+    {
+     "n": "هواء الكرة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">⚽</text>",
+     "k": 1,
+     "d": "يملأ الكرة"
+    },
+    {
+     "n": "بخار الماء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">♨️</text>",
+     "k": 1,
+     "d": "يتصاعد وينتشر"
+    },
+    {
+     "n": "هواء البالون",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🎈</text>",
+     "k": 1,
+     "d": "يملأ البالون"
+    }
+   ]
+  }
+ },
+ "g1sc_18": {
+  "title": "🧊 المادة تتغير",
+  "instr": "حرّك درجة الحرارة وشاهد تحول الجليد",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e8f5e9",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "t",
+     "n": "درجة الحرارة",
+     "min": -10,
+     "max": 110,
+     "v": 0,
+     "u": "°"
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar t=S.t,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:t<0?'#e3f2fd':t<100?'#e8f5e9':'#fff3e0'},g);\nel('rect',{x:150,y:250,width:160,height:100,rx:10,fill:'#cfd8dc',stroke:'#90a4ae','stroke-width':3},g);\nif(t<0){el('rect',{x:175,y:180,width:60,height:70,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g);el('rect',{x:240,y:195,width:45,height:55,rx:6,fill:'#b3e5fc',stroke:'#4fc3f7','stroke-width':3},g)}\nelse if(t<100){el('rect',{x:158,y:262,width:144,height:80,rx:6,fill:'#4fc3f7'},g);el('ellipse',{cx:230,cy:262,rx:72,ry:8,fill:'#81d4fa'},g)}\nelse{el('rect',{x:158,y:300,width:144,height:42,rx:6,fill:'#4fc3f7'},g);for(var i=0;i<5;i++)el('circle',{cx:200+i*16,cy:230-((Date.now()/400+i)%3)*18,r:9,fill:'#eceff1',opacity:0.85},g)}\nel('line',{x1:60,y1:120,x2:60,y2:120+(t+10)*1.6,stroke:'#ef5350','stroke-width':10,'stroke-linecap':'round'},g);\ntx(LI('الحرارة: '+t+'°'),230,60,18,'#1d3557');\nreturn t<0?'الجليد صلب: يحتفظ بشكله':t<100?'الحرارة أذابت الجليد: صار ماءً سائلًا':'الحرارة العالية تبخّر الماء: صار بخارًا'",
+   "title": "🧊 المادة تتغير",
+   "instr": "حرّك درجة الحرارة وشاهد تحول الجليد",
+   "cap": "الحرارة تغيّر حالة المادة: الجليد يذوب ماءً، والماء يتبخر بخارًا.",
+   "clip": "var L=[\"الحرارة تغيّر حالة المادة\", \"الجليد ماء صلب\", \"التبخر يحوّل الماء بخارًا\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_23": {
+  "title": "🔥 الطاقة والحرارة",
+  "instr": "قرّب المصدر من الجسم وشاهد أثره",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#fffaf2",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "d",
+     "n": "قرب المصدر",
+     "min": 1,
+     "max": 10,
+     "v": 3,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar d=S.d,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#fffaf2'},g);\nel('circle',{cx:70,cy:200,r:26,fill:'#ff7043',stroke:'#e64a19','stroke-width':4},g);\nfor(var i=0;i<3;i++)el('line',{x1:96,y1:190+i*10,x2:96+d*22,y2:190+i*10,stroke:'#ffb74d','stroke-width':3,'stroke-dasharray':'7 5'},g);\nel('rect',{x:120+d*22,y:170,width:90,height:60,rx:10,fill:d>6?'#ff8a65':'#b3e5fc',stroke:'#607d8b','stroke-width':3},g);\ntx(LI('المسافة: '+d),230,60,18,'#1d3557');\nreturn d<4?'المصدر قريب: الجسم يسخن بسرعة':d<8?'حرارة متوسطة: الجسم يدفأ تدريجيًا':'المصدر بعيد: الحرارة تصل أضعف'",
+   "title": "🔥 الطاقة والحرارة",
+   "instr": "قرّب المصدر من الجسم وشاهد أثره",
+   "cap": "الحرارة تنتقل من الجسم الأسخن إلى الأبرد، وتغيّر ما حولها.",
+   "clip": "var L=[\"الحرارة شكل من الطاقة\", \"تنتقل من الأسخن إلى الأبرد\", \"البعد يقلل أثر الحرارة\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g1sc_24": {
+  "title": "🔦 الضوء والصوت",
+  "instr": "أضئ المصباح وغيّر اتجاهه",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#fffde7",
+   "controls": [
+    {
+     "type": "tog",
+     "k": "l",
+     "n": "المصباح",
+     "v": 1
+    },
+    {
+     "type": "rng",
+     "k": "a",
+     "n": "اتجاه الضوء",
+     "min": 0,
+     "max": 10,
+     "v": 5,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar g=fxg,on=S.l,a=S.a;el('rect',{x:0,y:0,width:460,height:400,fill:on?'#fffde7':'#37474f'},g);\nel('rect',{x:0,y:320,width:460,height:80,fill:on?'#ffe0b2':'#263238'},g);\nel('circle',{cx:80,cy:120,r:22,fill:on?'#ffd23f':'#546e7a'},g);\nif(on){el('polygon',{points:'100,120 '+(200+a*14)+',60 '+(200+a*14)+',180',fill:'#fff59d',opacity:0.55},g)}\nel('rect',{x:250,y:200,width:40,height:120,fill:'#8d6e63'},g);\nif(on){el('ellipse',{cx:270+a*8,cy:322,rx:30,ry:9,fill:'#37474f',opacity:0.35},g)}\ntx(on?'الضوء مضاء: نرى الجسم وظله':'المصباح مطفأ: لا نرى الظل',230,60,17,on?'#1d3557':'#eceff1');\nreturn on?'الضوء ينتقل في خط مستقيم ويصنع ظلًا خلف الجسم':'بدون ضوء لا نرى الأجسام ولا ظلها'",
+   "title": "🔦 الضوء والصوت",
+   "instr": "أضئ المصباح وغيّر اتجاهه",
+   "cap": "الضوء ينتقل في خطوط مستقيمة، ويصنع ظلًا خلف الأجسام المعتمة.",
+   "clip": "var L=[\"الضوء ينتقل في خط مستقيم\", \"الجسم المعتم يصنع ظلًا\", \"الصوت يحتاج اهتزازًا\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
  }
 }
