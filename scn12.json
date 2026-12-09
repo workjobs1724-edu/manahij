@@ -1908,5 +1908,346 @@
    "clip": "var L=[\"الصلب: شكل ثابت\", \"السائل: يأخذ شكل الإناء\", \"الغاز: يملأ المكان\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
    "done": "🎉 أحسنت! راجعت حالات المادة"
   }
+ },
+ "g2sc_03_02": {
+  "title": "🌾 سلسلة الغذاء",
+  "instr": "رتّب سلسلة الغذاء من المنتج إلى المفترس",
+  "h": 640,
+  "k": "ord",
+  "sp": {
+   "bg": "#f2fbf3",
+   "scene": "",
+   "items": [
+    {
+     "n": "نبات أخضر",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌿</text>",
+     "d": "يصنع غذاءه بضوء الشمس"
+    },
+    {
+     "n": "أرنب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐰</text>",
+     "d": "يأكل النبات"
+    },
+    {
+     "n": "ثعلب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦊</text>",
+     "d": "يأكل الأرنب"
+    },
+    {
+     "n": "محللّات",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🍄</text>",
+     "d": "تحلل البقايا وتعيد العناصر"
+    }
+   ],
+   "layout": [
+    [
+     75,
+     180
+    ],
+    [
+     175,
+     180
+    ],
+    [
+     275,
+     180
+    ],
+    [
+     375,
+     180
+    ]
+   ],
+   "arrows": true,
+   "title": "🌾 سلسلة الغذاء",
+   "instr": "رتّب سلسلة الغذاء من المنتج إلى المفترس",
+   "cap": "سلسلة الغذاء تبدأ بنبات يصنع غذاءه، ثم حيوان يأكله، ثم حيوان يفترسه.",
+   "clip": "var L=[\"النبات منتج\", \"الحيوان مستهلك\", \"المحللات تعيد العناصر\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! رتّبت السلسلة"
+  }
+ },
+ "g2sc_04_01": {
+  "title": "🏜️ الصحاري الحارة والباردة",
+  "instr": "اسحب كل شيء إلى صحرائه",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#fffaf0",
+   "done": "أحسنت! فرّقت بين الصحراء الحارة والباردة",
+   "title": "🏜️ الصحاري الحارة والباردة",
+   "instr": "اسحب كل شيء إلى صحرائه",
+   "cap": "الصحراء قليلة المطر، لكن بعضها حار وبعضها بارد جدًا.",
+   "clip": "var L=[\"الصحراء قليلة الأمطار\", \"الحارة حرارة عالية\", \"الباردة جليد وبرد شديد\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "صحراء حارة",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#fff3e0"
+    },
+    {
+     "n": "صحراء باردة",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#e1f5fe"
+    }
+   ],
+   "items": [
+    {
+     "n": "جمل",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐪</text>",
+     "k": 0,
+     "d": "يتحمل العطش"
+    },
+    {
+     "n": "صبار",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌵</text>",
+     "k": 0,
+     "d": "يخزن الماء"
+    },
+    {
+     "n": "رمل وحصى",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🏜️</text>",
+     "k": 0,
+     "d": "حرارة عالية"
+    },
+    {
+     "n": "جليد",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧊</text>",
+     "k": 1,
+     "d": "يغطي الأرض"
+    },
+    {
+     "n": "بطريق",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐧</text>",
+     "k": 1,
+     "d": "يعيش في البرد"
+    },
+    {
+     "n": "طحالب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌿</text>",
+     "k": 1,
+     "d": "تنمو على الجليد"
+    }
+   ]
+  }
+ },
+ "g2sc_05_02": {
+  "title": "🌊 الماء على الأرض",
+  "instr": "اختر مكان الماء وشاهد شكله",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e8f4fb",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "w",
+     "n": "مكان الماء",
+     "o": [
+      "المحيط",
+      "النهر",
+      "البحيرة",
+      "الجليد"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar w=S.w,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#e8f4fb'},g);\nel('rect',{x:0,y:250,width:460,height:150,fill:'#a5d6a7'},g);\nif(w==0){el('rect',{x:0,y:200,width:460,height:200,fill:'#1e88e5'},g);for(var i=0;i<4;i++)el('path',{},g);for(var i=0;i<5;i++)el('ellipse',{cx:60+i*90,cy:230+((i%2)*24),rx:34,ry:7,fill:'#64b5f6'},g);tx('محيط واسع مالح',230,370,16,'#fff')}\nif(w==1){el('path',{},g);el('rect',{x:0,y:270,width:460,height:130,fill:'#a5d6a7'},g);for(var i=0;i<6;i++)el('ellipse',{cx:120+i*40,cy:300,rx:40,ry:16,fill:'#42a5f5'},g);tx('نهر يجري إلى البحر',230,370,16,'#0d47a1')}\nif(w==2){el('ellipse',{cx:230,cy:290,rx:120,ry:60,fill:'#42a5f5'},g);tx('بحيرة ماء عذب',230,370,16,'#0d47a1')}\nif(w==3){el('polygon',{points:'150,320 210,220 250,260 300,200 330,320',fill:'#e1f5fe',stroke:'#81d4fa','stroke-width':3},g);tx('جليد في القطب',230,370,16,'#01579b')}\nvar T=['المحيط: أكبر مسطحات الماء وأكثرها ملوحة','النهر: ماء عذب يجري','البحيرة: ماء عذب محصور في اليابسة','الجليد: ماء صلب في الأماكن الباردة'];\ntx(LI(T[w]),230,60,16,'#1d3557');return T[w]",
+   "title": "🌊 الماء على الأرض",
+   "instr": "اختر مكان الماء وشاهد شكله",
+   "cap": "معظم سطح الأرض ماء: محيطات واسعة، وأنهار وبحيرات، وجليد في الأماكن الباردة.",
+   "clip": "var L=[\"معظم الأرض ماء\", \"المحيط مالح\", \"الأنهار والبحيرات عذبة\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_06_01": {
+  "title": "🪨 الصخور والمعادن",
+  "instr": "اختر شيئًا واعرف خصائصه",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#fafafa",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "r",
+     "n": "اختر",
+     "o": [
+      "الجرانيت",
+      "الحجر الرملي",
+      "الملح المعدني"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar r=S.r,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#fafafa'},g);\nif(r==0){for(var i=0;i<7;i++)el('circle',{cx:170+((i*29)%120),cy:190+((i*37)%90),r:12,fill:i%2?'#757575':'#f48fb1'},g);tx('حبيبات مختلفة الألوان',230,340,16)}\nif(r==1){for(var i=0;i<5;i++)el('rect',{x:160,y:160+i*22,width:140,height:18,rx:3,fill:i%2?'#d7a86e':'#c69c6d'},g);tx('طبقات متراصة',230,340,16)}\nif(r==2){for(var i=0;i<8;i++)el('rect',{x:165+((i%4)*32),y:180+Math.floor(i/4)*34,width:28,height:28,rx:4,fill:'#fff',stroke:'#cfd8dc','stroke-width':2},g);tx('بلورات مكعبة، طعم مالح',230,340,16)}\nvar T=['الجرانيت صخر فيه معادن بألوان مختلفة','الحجر الرملي صخر من طبقات رمل متراصة','الملح معدن بلوري، طعمه مالح ويذوب في الماء'];\ntx(LI(T[r]),230,60,16,'#1d3557');return T[r]",
+   "title": "🪨 الصخور والمعادن",
+   "instr": "اختر شيئًا واعرف خصائصه",
+   "cap": "الصخور تتكون من معادن، ولكل صخر لون وملمس وصلابة.",
+   "clip": "var L=[\"الصخر من معادن\", \"لكل صخر ملمس ولون\", \"بعض المعادن تذوب في الماء\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_07_01": {
+  "title": "🌗 الليل والنهار",
+  "instr": "حرّك الساعة وشاهد الشمس والسماء",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#81d4fa",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "h",
+     "n": "الساعة",
+     "min": 0,
+     "max": 23,
+     "v": 9,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar h=S.h,g=fxg;var day=h>=6&&h<18;el('rect',{x:0,y:0,width:460,height:400,fill:day?'#81d4fa':'#1a237e'},g);\nel('circle',{cx:230,cy:330,r:150,fill:day?'#a5d6a7':'#2e7d32'},g);\nvar a=(h-6)/12*Math.PI;if(day){var sx=230-Math.cos(a)*130,sy=250-Math.sin(a)*130;el('circle',{cx:sx,cy:sy,r:24,fill:'#ffd23f'},g);for(var i=0;i<8;i++){var t2=i*0.785;el('line',{x1:sx+Math.cos(t2)*32,y1:sy+Math.sin(t2)*32,x2:sx+Math.cos(t2)*44,y2:sy+Math.sin(t2)*44,stroke:'#ffd23f','stroke-width':3},g)}}\nelse{el('circle',{cx:340,cy:80,r:22,fill:'#eceff1'},g);for(var i=0;i<12;i++)el('circle',{cx:40+((i*37)%380),cy:40+((i*53)%160),r:2,fill:'#fff'},g)}\ntx(LI('الساعة: '+h),230,50,18,day?'#1d3557':'#eceff1');\nreturn day?(h<12?'صباح: الشمس ترتفع والنهار يبدأ':'بعد الظهر: الشمس تنخفض'):'ليل: لا شمس، ونرى النجوم'",
+   "title": "🌗 الليل والنهار",
+   "instr": "حرّك الساعة وشاهد الشمس والسماء",
+   "cap": "الأرض تدور حول نفسها، فيأتي النهار حيث تشرق الشمس ويأتي الليل في الجهة الأخرى.",
+   "clip": "var L=[\"الأرض تدور حول نفسها\", \"الشمس لا تتحرك حولنا\", \"دورة الليل والنهار كل يوم\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_08_01": {
+  "title": "🌙 القمر والنجوم",
+  "instr": "حرّك شريط أيام الشهر وشاهد شكل القمر",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#0d1b3e",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "d",
+     "n": "يوم الشهر",
+     "min": 1,
+     "max": 29,
+     "v": 1,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar d=S.d,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#0d1b3e'},g);\nfor(var i=0;i<20;i++)el('circle',{cx:20+((i*47)%430),cy:20+((i*61)%350),r:1.6,fill:'#fff'},g);\nvar ph=(d-1)/28*2*Math.PI, r=52;el('circle',{cx:230,cy:200,r:r,fill:'#37474f'},g);\nvar lit=Math.abs(Math.sin(ph/2));el('path',{},g);\nel('clipPath',{id:'mc'},g);\nel('circle',{cx:230,cy:200,r:r,fill:'#eceff1',opacity:lit>0.05?lit:0.05},g);\nif(lit<0.95){el('circle',{cx:230+(d<15?-1:1)*r*2*(1-lit),cy:200,r:r,fill:'#0d1b3e'},g)}\ntx(LI('اليوم: '+d),230,50,18,'#eceff1');\nreturn d<7?'هلال صغير أول الشهر':d<14?'القمر يزداد نورًا':d<17?'بدر: القمر مكتمل':'القمر يتناقص آخر الشهر'",
+   "title": "🌙 القمر والنجوم",
+   "instr": "حرّك شريط أيام الشهر وشاهد شكل القمر",
+   "cap": "القمر يدور حول الأرض، فيظهر لنا بأشكال مختلفة خلال الشهر.",
+   "clip": "var L=[\"القمر يدور حول الأرض\", \"شكل القمر يتغير خلال الشهر\", \"النجوم تلمع في الليل\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_08_02": {
+  "title": "🪐 النظام الشمسي",
+  "instr": "اختر كوكبًا لتعرف مكانه",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#0a1430",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "p",
+     "n": "الكوكب",
+     "o": [
+      "عطارد",
+      "الأرض",
+      "المشتري"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar p=S.p,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#0a1430'},g);\nel('circle',{cx:70,cy:200,r:38,fill:'#ffca28'},g);tx('الشمس',70,262,14,'#ffd54f');\nfor(var i=0;i<4;i++)el('ellipse',{cx:70,cy:200,rx:90+i*60,ry:60+i*40,fill:'none',stroke:'#37474f','stroke-width':2},g);\nvar R=[90,150,300][p], col=['#b0bec5','#42a5f5','#ffb74d'][p], sz=[10,16,26][p];\nel('circle',{cx:70+R,cy:200,r:sz,fill:col},g);\nvar T=['عطارد: أقرب كوكب إلى الشمس وأصغرها','الأرض: كوكبنا، فيه ماء وهواء وحياة','المشتري: أكبر الكواكب، بعيد عن الشمس'];\ntx(LI(T[p]),230,360,15,'#eceff1');return T[p]",
+   "title": "🪐 النظام الشمسي",
+   "instr": "اختر كوكبًا لتعرف مكانه",
+   "cap": "الشمس في وسط النظام الشمسي، وتدور حولها الكواكب.",
+   "clip": "var L=[\"الشمس نجم في المركز\", \"الكواكب تدور حول الشمس\", \"الأرض كوكب فيه حياة\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_02_01": {
+  "title": "🐾 مجموعات الحيوانات",
+  "instr": "اسحب كل حيوان إلى مجموعته",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f7fbf7",
+   "done": "أحسنت! صنّفت الحيوانات",
+   "title": "🐾 مجموعات الحيوانات",
+   "instr": "اسحب كل حيوان إلى مجموعته",
+   "cap": "الثدييات ترضع صغارها، والطيور لها ريش، والأسماك لها حراشف وزعانف.",
+   "clip": "var L=[\"الثدييات: فرو ورضاعة\", \"الطيور: ريش وبيض\", \"الأسماك: حراشف وزعانف\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "ثدييات",
+     "x": 5,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#fff8e1"
+    },
+    {
+     "n": "طيور",
+     "x": 158,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#e8f5e9"
+    },
+    {
+     "n": "أسماك",
+     "x": 311,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#e3f2fd"
+    }
+   ],
+   "items": [
+    {
+     "n": "جمل",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐪</text>",
+     "k": 0,
+     "d": "فرو ويُرضع"
+    },
+    {
+     "n": "قطة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐈</text>",
+     "k": 0,
+     "d": "فرو ويُرضع"
+    },
+    {
+     "n": "حمامة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🕊️</text>",
+     "k": 1,
+     "d": "ريش وبيض"
+    },
+    {
+     "n": "نعامة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦩</text>",
+     "k": 1,
+     "d": "ريش وبيض"
+    },
+    {
+     "n": "سلمون",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐟</text>",
+     "k": 2,
+     "d": "حراشف وزعانف"
+    },
+    {
+     "n": "قرش",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦈</text>",
+     "k": 2,
+     "d": "خياشيم وزعانف"
+    }
+   ]
+  }
  }
   }
