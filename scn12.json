@@ -2249,5 +2249,361 @@
     }
    ]
   }
+ },
+ "g2sc_01_01": {
+  "title": "🐇 حاجات المخلوقات الحية",
+  "instr": "أعطِ الأرنب حاجاته وشاهد حاله",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f3fbf3",
+   "controls": [
+    {
+     "type": "tog",
+     "k": "f",
+     "n": "غذاء",
+     "v": 0
+    },
+    {
+     "type": "tog",
+     "k": "w",
+     "n": "ماء",
+     "v": 0
+    },
+    {
+     "type": "tog",
+     "k": "a",
+     "n": "هواء",
+     "v": 1
+    },
+    {
+     "type": "tog",
+     "k": "s",
+     "n": "مأوى",
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar g=fxg,ok=(S.f?1:0)+(S.w?1:0)+(S.a?1:0)+(S.s?1:0);el('rect',{x:0,y:0,width:460,height:400,fill:'#f3fbf3'},g);\nel('rect',{x:0,y:300,width:460,height:100,fill:'#a5d6a7'},g);\nif(S.s)el('polygon',{points:'110,300 170,220 230,300',fill:'#8d6e63'},g);\nel('ellipse',{cx:230,cy:280,rx:44,ry:30,fill:'#eceff1',stroke:'#b0bec5','stroke-width':3},g);\nel('circle',{cx:272,cy:258,r:20,fill:'#eceff1',stroke:'#b0bec5','stroke-width':3},g);\nel('ellipse',{cx:278,cy:238,rx:6,ry:16,fill:'#eceff1'},g);el('ellipse',{cx:266,cy:238,rx:6,ry:16,fill:'#eceff1'},g);\nel('circle',{cx:280,cy:254,r:3,fill:'#37474f'},g);\nif(S.f)el('circle',{cx:150,cy:290,r:10,fill:'#ff8a65'},g);\nif(S.w)el('ellipse',{cx:150,cy:320,rx:18,ry:8,fill:'#4fc3f7'},g);\ntx(LI('الحاجات المتوفرة: '+ok+' من 4'),230,60,18,ok==4?'#1b5e20':'#c62828');\nreturn ok==4?'الأرنب نشيط: كل حاجاته متوفرة':ok==0?'الأرنب ضعيف: لا غذاء ولا ماء':'ينقصه شيء: يضعف ولا ينمو'",
+   "title": "🐇 حاجات المخلوقات الحية",
+   "instr": "أعطِ الأرنب حاجاته وشاهد حاله",
+   "cap": "المخلوق الحي يحتاج الغذاء والماء والهواء والمأوى ليبقى حيًا وينمو.",
+   "clip": "var L=[\"الغذاء والماء\", \"الهواء\", \"المأوى\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_01_02": {
+  "title": "🌰 كيف تنتقل البذور؟",
+  "instr": "اختر طريقة الانتقال وشاهدها",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f7fbf4",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "m",
+     "n": "طريقة الانتقال",
+     "o": [
+      "بالريح",
+      "بالحيوان",
+      "بالماء"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar m=S.m,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f7fbf4'},g);el('rect',{x:0,y:310,width:460,height:90,fill:'#c5e1a5'},g);\nel('line',{x1:80,y1:310,x2:80,y2:190,stroke:'#6d4c41','stroke-width':8},g);el('circle',{cx:80,cy:180,r:26,fill:'#66bb6a'},g);\nif(m==0){for(var i=0;i<4;i++){var x=120+i*70,y=150+i*14;el('ellipse',{cx:x,cy:y,rx:8,ry:4,fill:'#8d6e63'},g);el('line',{x1:x-14,y1:y-8,x2:x+10,y2:y+6,stroke:'#90caf9','stroke-width':2},g)}tx('الريح تحمل البذور الخفيفة',230,350,16)}\nif(m==1){el('ellipse',{cx:250,cy:290,rx:34,ry:20,fill:'#a1887f'},g);el('circle',{cx:290,cy:270,r:14,fill:'#a1887f'},g);for(var i=0;i<3;i++)el('circle',{cx:300+i*10,cy:262-i*6,r:4,fill:'#8d6e63'},g);tx('الحيوان ينقل البذور بفروه',230,350,16)}\nif(m==2){el('rect',{x:120,y:250,width:300,height:60,fill:'#4fc3f7'},g);for(var i=0;i<4;i++)el('circle',{cx:170+i*60,cy:280+((i%2)*8),r:6,fill:'#8d6e63'},g);tx('الماء ينقل البذور',230,350,16)}\nvar T=['الريح: بذور خفيفة تطير بعيدًا','الحيوان: بذور تلتصق بالفرو أو تؤكل وتُخرج','الماء: بذور تطفو وتنتقل'];\nreturn T[m]",
+   "title": "🌰 كيف تنتقل البذور؟",
+   "instr": "اختر طريقة الانتقال وشاهدها",
+   "cap": "النباتات تنتج بذورًا تنتقل بالريح أو الحيوانات أو الماء لتنمو نباتات جديدة.",
+   "clip": "var L=[\"البذرة تنمو نباتًا جديدًا\", \"الريح والحيوان والماء تنقل البذور\", \"النبات يحتاج بذرة ليتكاثر\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_02_02": {
+  "title": "🦋 الحيوانات تنمو وتتغير",
+  "instr": "رتّب مراحل نمو الفراشة",
+  "h": 640,
+  "k": "ord",
+  "sp": {
+   "bg": "#fdf8f0",
+   "scene": "",
+   "items": [
+    {
+     "n": "بيضة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🥚</text>",
+     "d": "على ورقة نبات"
+    },
+    {
+     "n": "يرقة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐛</text>",
+     "d": "تأكل الأوراق وتنمو"
+    },
+    {
+     "n": "عذراء",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🪴</text>",
+     "d": "تتحول داخل غلاف"
+    },
+    {
+     "n": "فراشة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#c8e6c9\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦋</text>",
+     "d": "تطير وتضع بيضًا جديدًا"
+    }
+   ],
+   "layout": [
+    [
+     75,
+     180
+    ],
+    [
+     175,
+     180
+    ],
+    [
+     275,
+     180
+    ],
+    [
+     375,
+     180
+    ]
+   ],
+   "arrows": true,
+   "title": "🦋 الحيوانات تنمو وتتغير",
+   "instr": "رتّب مراحل نمو الفراشة",
+   "cap": "بعض الحيوانات تتغير صورتها كثيرًا أثناء نموها، مثل الفراشة.",
+   "clip": "var L=[\"تبدأ ببيضة\", \"ثم يرقة تأكل وتنمو\", \"ثم عذراء\", \"ثم فراشة مكتملة\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! رتّبت مراحل النمو"
+  }
+ },
+ "g2sc_03_01": {
+  "title": "🏞️ أماكن العيش",
+  "instr": "اسحب كل مخلوق إلى موطنه",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#f6fbff",
+   "done": "أحسنت! عرفت موطن كل مخلوق",
+   "title": "🏞️ أماكن العيش",
+   "instr": "اسحب كل مخلوق إلى موطنه",
+   "cap": "الموطن مكان يوفر للمخلوق الغذاء والماء والمأوى.",
+   "clip": "var L=[\"الموطن يوفر الحاجات\", \"الصحراء جافة\", \"الغابة كثيرة الأشجار\", \"الماء موطن الأسماك\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "الصحراء",
+     "x": 5,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#fff3e0"
+    },
+    {
+     "n": "الغابة",
+     "x": 158,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#e8f5e9"
+    },
+    {
+     "n": "الماء",
+     "x": 311,
+     "y": 70,
+     "w": 145,
+     "h": 230,
+     "c": "#e3f2fd"
+    }
+   ],
+   "items": [
+    {
+     "n": "عقرب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦂</text>",
+     "k": 0,
+     "d": "يتحمل الجفاف"
+    },
+    {
+     "n": "جمل",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐪</text>",
+     "k": 0,
+     "d": "يصبر على العطش"
+    },
+    {
+     "n": "سنجاب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐿️</text>",
+     "k": 1,
+     "d": "يعيش على الأشجار"
+    },
+    {
+     "n": "غزال",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🦌</text>",
+     "k": 1,
+     "d": "بين الأشجار"
+    },
+    {
+     "n": "سمكة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐟</text>",
+     "k": 2,
+     "d": "تتنفس بالخياشيم"
+    },
+    {
+     "n": "ضفدع",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🐸</text>",
+     "k": 2,
+     "d": "قرب الماء"
+    }
+   ]
+  }
+ },
+ "g2sc_05_01": {
+  "title": "⛰️ اليابسة",
+  "instr": "اختر شكلًا من أشكال اليابسة",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#e8f4ff",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "l",
+     "n": "الشكل",
+     "o": [
+      "جبل",
+      "سهل",
+      "وادٍ",
+      "هضبة"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar l=S.l,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#e8f4ff'},g);el('rect',{x:0,y:300,width:460,height:100,fill:'#c8e6c9'},g);\nif(l==0){el('polygon',{points:'120,300 230,120 340,300',fill:'#8d6e63'},g);el('polygon',{points:'205,168 230,120 255,168',fill:'#eceff1'},g)}\nif(l==1){el('rect',{x:40,y:280,width:380,height:40,fill:'#aed581'},g);el('line',{x1:60,y1:300,x2:400,y2:300,stroke:'#7cb342','stroke-width':4},g)}\nif(l==2){el('polygon',{points:'40,300 170,300 230,240 290,300 420,300',fill:'#8d6e63'},g);el('polygon',{points:'170,300 230,240 290,300',fill:'#6d4c41'},g)}\nif(l==3){el('polygon',{points:'90,300 90,200 370,200 370,300',fill:'#a1887f'},g);el('rect',{x:90,y:200,width:280,height:14,fill:'#8d6e63'},g)}\nvar T=['الجبل: مرتفع وقمته عالية','السهل: أرض واسعة مستوية','الوادي: منخفض بين مرتفعات','الهضبة: مرتفعة وسطحها مستوٍ'];\ntx(LI(T[l]),230,60,17,'#1d3557');return T[l]",
+   "title": "⛰️ اليابسة",
+   "instr": "اختر شكلًا من أشكال اليابسة",
+   "cap": "اليابسة ليست مستوية: فيها جبال وسهول ووديان وهضاب.",
+   "clip": "var L=[\"أشكال اليابسة مختلفة\", \"الجبل أعلى من السهل\", \"الوادي منخفض\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_06_02": {
+  "title": "🪴 أنواع التربة",
+  "instr": "اختر نوع تربة وشاهد كيف يمر الماء",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#fdf7f0",
+   "controls": [
+    {
+     "type": "opt",
+     "k": "s",
+     "n": "نوع التربة",
+     "o": [
+      "رملية",
+      "طينية",
+      "دبالية"
+     ],
+     "v": 0
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar s=S.s,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#fdf7f0'},g);\nel('rect',{x:130,y:140,width:200,height:160,rx:10,fill:s==0?'#e0c68c':s==1?'#a1887f':'#5d4037',stroke:'#6d4c41','stroke-width':3},g);\nel('rect',{x:150,y:160,width:60,height:14,rx:6,fill:'#4fc3f7'},g);\nif(s==0){for(var i=0;i<10;i++)el('circle',{cx:200+((i*29)%110),cy:340+((i*17)%30),r:4,fill:'#4fc3f7'},g);tx('الماء يمر بسرعة',230,110,16)}\nif(s==1){for(var i=0;i<5;i++)el('ellipse',{cx:200+((i*31)%110),cy:250+((i*23)%40),rx:14,ry:8,fill:'#4fc3f7',opacity:0.8},g);tx('الماء يبقى قريبًا من السطح',230,110,16)}\nif(s==2){for(var i=0;i<12;i++)el('circle',{cx:160+((i*37)%140),cy:180+((i*29)%100),r:3,fill:'#8d6e63'},g);tx('دبال وفتات نباتات',230,110,16)}\nvar T=['تربة رملية: حبيبات كبيرة والماء يمر بسرعة','تربة طينية: حبيبات ناعمة وتحبس الماء','تربة دبالية: فيها بقايا نباتات وغنية بالغذاء'];\ntx(LI(T[s]),230,370,15,'#1d3557');return T[s]",
+   "title": "🪴 أنواع التربة",
+   "instr": "اختر نوع تربة وشاهد كيف يمر الماء",
+   "cap": "التربة الرملية تمرر الماء بسرعة، والطينية تحبس الماء، والدبالية غنية بالبقايا.",
+   "clip": "var L=[\"التربة أنواع\", \"الرملية تصرف الماء\", \"الدبالية غنية بالغذاء\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_11_02": {
+  "title": "🧲 المغانط",
+  "instr": "قرّب المغناطيس وشاهد قوة الجذب",
+  "h": 640,
+  "k": "exp",
+  "sp": {
+   "bg": "#f4f7fb",
+   "controls": [
+    {
+     "type": "rng",
+     "k": "d",
+     "n": "المسافة",
+     "min": 1,
+     "max": 10,
+     "v": 3,
+     "u": ""
+    }
+   ],
+   "draw": "function LI(s){return '\\u2066'+s+'\\u2069'}function tx(s,x,y,z,c,p){var e=el('text',{x:x,y:y,'text-anchor':'middle','font-size':z||16,'font-weight':700,fill:c||'#1d3557'},p||fxg);e.textContent=s;return e}\nvar d=S.d,g=fxg;el('rect',{x:0,y:0,width:460,height:400,fill:'#f4f7fb'},g);\nel('rect',{x:60,y:180,width:50,height:60,rx:6,fill:'#d32f2f'},g);el('rect',{x:110,y:180,width:50,height:60,rx:6,fill:'#1565c0'},g);tx('N',85,215,20,'#fff');tx('S',135,215,20,'#fff');\nvar x=200+d*18;el('circle',{cx:x,cy:210,r:18,fill:d<5?'#78909c':'#b0bec5'},g);\nif(d<6)for(var i=0;i<4;i++)el('line',{x1:165+i*8,y1:196+i*8,x2:165+i*8+14,y2:196+i*8,stroke:'#90a4ae','stroke-width':3},g);\ntx(LI('المسافة: '+d),230,60,18,'#1d3557');\nreturn d<4?'قريب: يجذب المغناطيس الجسم بقوة':d<8?'متوسط: الجذب أضعف':'بعيد: لا يتحرك الجسم'",
+   "title": "🧲 المغانط",
+   "instr": "قرّب المغناطيس وشاهد قوة الجذب",
+   "cap": "المغناطيس يجذب بعض الأجسام الحديدية، وتضعف قوته مع البعد.",
+   "clip": "var L=[\"المغناطيس يجذب الحديد\", \"القوة تقل بالبعد\", \"لكل مغناطيس قطبان\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "done": "🎉 أحسنت! أنهيت النشاط"
+  }
+ },
+ "g2sc_12_02": {
+  "title": "💡 استخدامات الكهرباء",
+  "instr": "اسحب كل شيء إلى مجموعته",
+  "h": 640,
+  "k": "sort",
+  "sp": {
+   "bg": "#fffdf5",
+   "done": "أحسنت! عرفت ما يعمل بالكهرباء",
+   "title": "💡 استخدامات الكهرباء",
+   "instr": "اسحب كل شيء إلى مجموعته",
+   "cap": "الكهرباء تشغل كثيرًا من الأجهزة في البيت والمدرسة، ونستخدمها بحذر.",
+   "clip": "var L=[\"الكهرباء طاقة\", \"تشغل الأجهزة\", \"الحذر واجب مع الكهرباء\"];var n=Math.min(L.length,Math.floor(t/1.6)+1);T(\"تذكّر\",230,40,18,\"#0e6b4a\");for(var i=0;i<n;i++){var y=100+i*52;E(\"rect\",{x:20,y:y-28,width:420,height:42,rx:14,fill:i==n-1?\"#fff3c4\":\"#fff\",stroke:\"#1d3557\",\"stroke-width\":2});T(L[i],230,y,15)}if(n==L.length&&t>L.length*1.6+1.5){t0=Date.now()}",
+   "zones": [
+    {
+     "n": "يعمل بالكهرباء",
+     "x": 10,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#fff9c4"
+    },
+    {
+     "n": "لا يعمل بالكهرباء",
+     "x": 235,
+     "y": 70,
+     "w": 215,
+     "h": 230,
+     "c": "#e8f5e9"
+    }
+   ],
+   "items": [
+    {
+     "n": "مصباح",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">💡</text>",
+     "k": 0,
+     "d": "يضيء بالكهرباء"
+    },
+    {
+     "n": "ثلاجة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🧊</text>",
+     "k": 0,
+     "d": "تحفظ الطعام"
+    },
+    {
+     "n": "مروحة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🌀</text>",
+     "k": 0,
+     "d": "تدور بالمحرك"
+    },
+    {
+     "n": "كتاب",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">📖</text>",
+     "k": 1,
+     "d": "لا يحتاج كهرباء"
+    },
+    {
+     "n": "كرسي",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">🪑</text>",
+     "k": 1,
+     "d": "خشب"
+    },
+    {
+     "n": "كرة",
+     "s": "<circle cx=\"30\" cy=\"30\" r=\"28\" fill=\"#bfdbfe\"/><text x=\"30\" y=\"41\" font-size=\"30\" text-anchor=\"middle\">⚽</text>",
+     "k": 1,
+     "d": "لعبة بلا كهرباء"
+    }
+   ]
+  }
  }
   }
