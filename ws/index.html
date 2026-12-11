@@ -38,6 +38,11 @@ button:disabled{opacity:.6;cursor:default}
 .sol{font-size:13px;color:var(--muted);margin-top:4px}
 footer{text-align:center;font-size:12px;color:var(--muted);padding:10px 16px 30px}
 .hide{display:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.chip:disabled{opacity:.45;cursor:default}
+.lbl{font-size:12px;color:var(--muted);margin:10px 2px 4px}
 .pill{display:inline-block;font-size:11px;background:#eaf3ee;color:var(--green);border-radius:20px;padding:2px 9px;margin-inline-start:6px}
 </style>
 </head>
@@ -47,6 +52,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:10px 16px 30p
   <p>الرياضيات · الصف الخامس الابتدائي · الفصل الدراسي الثاني</p>
 </header>
 <main>
+  <div id="pickers"></div>
   <div id="list"></div>
   <div id="sheet" class="hide"></div>
 </main>
@@ -69,14 +75,47 @@ function jp(params){
     setTimeout(function(){if(!done)res(null);},15000);
   });
 }
-var SHEETS=[], CUR=null;
-function showList(){
-  $('#sheet').classList.add('hide');
-  $('#list').classList.remove('hide');
+var CUR=null, SEL={g:5,s:'الرياضيات',t:2}, CAT={};
+var GRADES=[1,2,3,4,5,6,7,8,9,10,11,12];
+var SUBJ=['الرياضيات','العلوم','اللغة العربية','اللغة الإنجليزية','الدراسات الإسلامية','الدراسات الاجتماعية'];
+try{
+  var QP=new URLSearchParams(location.search);
+  var gq=QP.get('g'); if(gq&&+gq>=1&&+gq<=12) SEL.g=+gq;
+  var SM={math:'الرياضيات',science:'العلوم',arabic:'اللغة العربية',english:'اللغة الإنجليزية',islamic:'الدراسات الإسلامية',social:'الدراسات الاجتماعية'};
+  var sq=QP.get('s'); if(sq){ sq=SM[sq]||sq; if(SUBJ.indexOf(sq)>-1) SEL.s=sq; }
+  var tq=QP.get('t'); if(tq&&(+tq===1||+tq===2)) SEL.t=+tq;
+}catch(e){}
+function showList(){$('#sheet').classList.add('hide');$('#list').classList.remove('hide');$('#pickers').classList.remove('hide');}
+function renderPickers(){
+  var g=GRADES.map(function(n){return '<button class="chip'+(n===SEL.g?' on':'')+'" data-g="'+n+'">'+n+'</button>';}).join('');
+  var s=SUBJ.map(function(n){return '<button class="chip'+(n===SEL.s?' on':'')+'" data-s="'+n+'">'+n+'</button>';}).join('');
+  var t=[1,2].map(function(n){return '<button class="chip'+(n===SEL.t?' on':'')+'" data-t="'+n+'">الفصل '+n+'</button>';}).join('');
+  $('#pickers').innerHTML='<div class="card"><div class="lbl">الصف</div><div class="chips">'+g+'</div>'+
+    '<div class="lbl">المادة</div><div class="chips">'+s+'</div>'+
+    '<div class="lbl">الفصل الدراسي</div><div class="chips">'+t+'</div></div>';
+  Array.prototype.forEach.call(document.querySelectorAll('.chip'),function(el){
+    el.addEventListener('click',function(){
+      if(el.hasAttribute('data-g')) SEL.g=+el.getAttribute('data-g');
+      if(el.hasAttribute('data-s')) SEL.s=el.getAttribute('data-s');
+      if(el.hasAttribute('data-t')) SEL.t=+el.getAttribute('data-t');
+      renderPickers(); loadList();
+    });
+  });
 }
-function renderList(){
-  if(!SHEETS.length){$('#list').innerHTML='<div class="card">لا توجد أوراق عمل متاحة الآن.</div>';return;}
-  $('#list').innerHTML=SHEETS.map(function(s,i){
+function loadList(){
+  $('#sheet').classList.add('hide');$('#list').classList.remove('hide');
+  $('#list').innerHTML='<div class="card">جارٍ التحميل…</div>';
+  jp('action=list&grade='+SEL.g+'&subject='+encodeURIComponent(SEL.s)+'&term='+SEL.t).then(function(d){
+    var arr=Array.isArray(d)?d:[];
+    if(!arr.length){
+      $('#list').innerHTML='<div class="card" style="text-align:center;color:var(--muted)">لا توجد أوراق عمل متاحة لهذا الصف وهذه المادة بعد.<br>اختر صفًا أو مادة أخرى.</div>';
+      return;
+    }
+    CAT=arr; renderList(arr);
+  });
+}
+function renderList(arr){
+  $('#list').innerHTML=arr.map(function(s,i){
     return '<div class="card ws" data-i="'+i+'">'+
       '<div class="num">'+(i+1)+'</div>'+
       '<div style="flex:1"><h3>'+esc(s.title)+'</h3>'+
@@ -88,9 +127,8 @@ function renderList(){
   });
 }
 function openSheet(i){
-  var s=SHEETS[i];
-  $('#list').classList.add('hide');
-  $('#sheet').classList.remove('hide');
+  var s=CAT[i];
+  $('#pickers').classList.add('hide');$('#list').classList.add('hide');$('#sheet').classList.remove('hide');
   $('#sheet').innerHTML='<div class="card">جارٍ تحميل الورقة…</div>';
   jp('action=get&id='+encodeURIComponent(s.id)).then(function(d){
     if(!d||!d.quiz){$('#sheet').innerHTML='<div class="card">تعذّر تحميل الورقة. حاول مرة أخرى.</div>';return;}
@@ -120,7 +158,7 @@ function renderSheet(d){
   });
   h+='<div class="bar"><button id="submit">سلّم الأجوبة</button><button class="btn2" id="back">رجوع</button><span id="score"></span></div>';
   $('#sheet').innerHTML=h;
-  $('#back').addEventListener('click',showList);
+  $('#back').addEventListener('click',function(){showList();});
   $('#submit').addEventListener('click',doSubmit);
   Array.prototype.forEach.call(document.querySelectorAll('.opt'),function(el){
     el.addEventListener('click',function(){
@@ -159,10 +197,7 @@ function doSubmit(){
     if(top) top.scrollIntoView({behavior:'smooth',block:'center'});
   });
 }
-jp('action=list&grade=5&subject='+encodeURIComponent('الرياضيات')+'&term=2').then(function(d){
-  SHEETS=Array.isArray(d)?d:[];
-  renderList();
-});
+renderPickers(); loadList();
 </script>
 </body>
 </html>
