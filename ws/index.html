@@ -75,7 +75,7 @@ function jp(params){
     setTimeout(function(){if(!done)res(null);},15000);
   });
 }
-var CUR=null, SEL={g:5,s:'الرياضيات',t:2}, CAT={};
+var CUR=null, SEL={g:5,s:'الرياضيات',t:2}, CAT={}, LOCKED=false;
 var GRADES=[1,2,3,4,5,6,7,8,9,10,11,12];
 var SUBJ=['الرياضيات','العلوم','اللغة العربية','اللغة الإنجليزية','الدراسات الإسلامية','الدراسات الاجتماعية'];
 try{
@@ -84,8 +84,9 @@ try{
   var SM={math:'الرياضيات',science:'العلوم',arabic:'اللغة العربية',english:'اللغة الإنجليزية',islamic:'الدراسات الإسلامية',social:'الدراسات الاجتماعية'};
   var sq=QP.get('s'); if(sq){ sq=SM[sq]||sq; if(SUBJ.indexOf(sq)>-1) SEL.s=sq; }
   var tq=QP.get('t'); if(tq&&(+tq===1||+tq===2)) SEL.t=+tq;
+  LOCKED = !!(gq && sq && tq);
 }catch(e){}
-function showList(){$('#sheet').classList.add('hide');$('#list').classList.remove('hide');$('#pickers').classList.remove('hide');}
+function showList(){$('#sheet').classList.add('hide');$('#list').classList.remove('hide');if(!LOCKED)$('#pickers').classList.remove('hide');}
 function renderSub(){
   var el=document.getElementById('sub');
   if(!el)return;
@@ -97,6 +98,7 @@ function renderPickers(){
   var s=SUBJ.map(function(n){return '<button class="chip'+(n===SEL.s?' on':'')+'" data-s="'+n+'">'+n+'</button>';}).join('');
   var t=[1,2].map(function(n){return '<button class="chip'+(n===SEL.t?' on':'')+'" data-t="'+n+'">الفصل '+n+'</button>';}).join('');
   renderSub();
+  if(LOCKED){ $('#pickers').classList.add('hide'); $('#pickers').innerHTML=''; return; }
   $('#pickers').innerHTML='<div class="card"><div class="lbl">الصف</div><div class="chips">'+g+'</div>'+
     '<div class="lbl">المادة</div><div class="chips">'+s+'</div>'+
     '<div class="lbl">الفصل الدراسي</div><div class="chips">'+t+'</div></div>';
@@ -115,7 +117,7 @@ function loadList(){
   jp('action=list&grade='+SEL.g+'&subject='+encodeURIComponent(SEL.s)+'&term='+SEL.t).then(function(d){
     var arr=Array.isArray(d)?d:[];
     if(!arr.length){
-      $('#list').innerHTML='<div class="card" style="text-align:center;color:var(--muted)">لا توجد أوراق عمل متاحة لهذا الصف وهذه المادة بعد.<br>اختر صفًا أو مادة أخرى.</div>';
+      $('#list').innerHTML=LOCKED?'':'<div class="card" style="text-align:center;color:var(--muted)">لا توجد أوراق عمل متاحة لهذا الصف وهذه المادة بعد.<br>اختر صفًا أو مادة أخرى.</div>';
       return;
     }
     CAT=arr; renderList(arr);
