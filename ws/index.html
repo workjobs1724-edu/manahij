@@ -49,7 +49,7 @@ footer{text-align:center;font-size:12px;color:var(--muted);padding:10px 16px 30p
 <body>
 <header>
   <h1>أوراق عمل تفاعلية</h1>
-  <p>الرياضيات · الصف الخامس الابتدائي · الفصل الدراسي الثاني</p>
+  <p id="sub">الرياضيات · الصف الخامس الابتدائي · الفصل الدراسي الثاني</p>
 </header>
 <main>
   <div id="pickers"></div>
@@ -86,10 +86,17 @@ try{
   var tq=QP.get('t'); if(tq&&(+tq===1||+tq===2)) SEL.t=+tq;
 }catch(e){}
 function showList(){$('#sheet').classList.add('hide');$('#list').classList.remove('hide');$('#pickers').classList.remove('hide');}
+function renderSub(){
+  var el=document.getElementById('sub');
+  if(!el)return;
+  var GR={1:'الأول',2:'الثاني',3:'الثالث',4:'الرابع',5:'الخامس',6:'السادس',7:'السابع',8:'الثامن',9:'التاسع',10:'العاشر',11:'الحادي عشر',12:'الثاني عشر'};
+  el.textContent=SEL.s+' · الصف '+(GR[SEL.g]||SEL.g)+' · الفصل الدراسي '+(SEL.t===2?'الثاني':'الأول');
+}
 function renderPickers(){
   var g=GRADES.map(function(n){return '<button class="chip'+(n===SEL.g?' on':'')+'" data-g="'+n+'">'+n+'</button>';}).join('');
   var s=SUBJ.map(function(n){return '<button class="chip'+(n===SEL.s?' on':'')+'" data-s="'+n+'">'+n+'</button>';}).join('');
   var t=[1,2].map(function(n){return '<button class="chip'+(n===SEL.t?' on':'')+'" data-t="'+n+'">الفصل '+n+'</button>';}).join('');
+  renderSub();
   $('#pickers').innerHTML='<div class="card"><div class="lbl">الصف</div><div class="chips">'+g+'</div>'+
     '<div class="lbl">المادة</div><div class="chips">'+s+'</div>'+
     '<div class="lbl">الفصل الدراسي</div><div class="chips">'+t+'</div></div>';
