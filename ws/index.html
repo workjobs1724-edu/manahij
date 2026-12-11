@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e6b4a">
+<title>أوراق عمل تفاعلية — الرياضيات، الصف الخامس</title>
+<meta name="description" content="أوراق عمل تفاعلية في الرياضيات للصف الخامس الابتدائي، الفصل الدراسي الثاني، مع تصحيح فوري وحلول. إشراف: المشرف الأكاديمي محمد مصباح">
+<style>
+:root{--green:#0e6b4a;--green2:#14805a;--sand:#f6f1e6;--ink:#1d2b24;--muted:#6b7b73;--ok:#1a7f4b;--bad:#b4232b;--line:#e2dccb}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.7}
+header{background:linear-gradient(180deg,var(--green),var(--green2));color:#fff;padding:18px 16px 14px;text-align:center}
+header h1{margin:0;font-size:20px}
+header p{margin:6px 0 0;font-size:13px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:14px 12px 40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.ws{display:flex;align-items:center;gap:12px;cursor:pointer;transition:.15s}
+.ws:hover{border-color:var(--green);transform:translateY(-1px)}
+.ws .num{flex:0 0 38px;height:38px;border-radius:10px;background:#eaf3ee;color:var(--green);display:grid;place-items:center;font-weight:700}
+.ws h3{margin:0;font-size:16px}
+.ws .meta{font-size:12px;color:var(--muted);margin-top:2px}
+.q{margin:14px 0}
+.q .qt{font-weight:600;margin-bottom:8px;font-size:15px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer;background:#fff}
+.opt input{margin-top:4px}
+.opt.sel{border-color:var(--green);background:#f2f8f5}
+.fill{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+button{font:inherit;border:0;border-radius:12px;padding:12px 18px;background:var(--green);color:#fff;cursor:pointer;font-weight:700}
+button:disabled{opacity:.6;cursor:default}
+.btn2{background:#fff;color:var(--green);border:1px solid var(--green)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.score{font-size:18px;font-weight:800}
+.res{font-size:13px;margin-top:6px;padding:8px 10px;border-radius:10px}
+.res.ok{background:#eef7f1;color:var(--ok)}
+.res.bad{background:#fdf0f0;color:var(--bad)}
+.sol{font-size:13px;color:var(--muted);margin-top:4px}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:10px 16px 30px}
+.hide{display:none}
+.pill{display:inline-block;font-size:11px;background:#eaf3ee;color:var(--green);border-radius:20px;padding:2px 9px;margin-inline-start:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>أوراق عمل تفاعلية</h1>
+  <p>الرياضيات · الصف الخامس الابتدائي · الفصل الدراسي الثاني</p>
+</header>
+<main>
+  <div id="list"></div>
+  <div id="sheet" class="hide"></div>
+</main>
+<footer>
+  إشراف: المشرف الأكاديمي محمد مصباح<br>
+  يُراجَع مع المعلم
+</footer>
+<script>
+var API='https://script.google.com/macros/s/AKfycbxWMd8GII4h55-vJUL97mHykxPjxhUPMhdPHY6a4UTCTMtBKMq9wNTEKXDNa2JbZ3I/exec';
+var $=function(s){return document.querySelector(s);};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+function jp(params){
+  return new Promise(function(res){
+    var cb='cb'+Math.floor(Math.random()*1e9), done=false;
+    window[cb]=function(d){done=true;res(d);};
+    var s=document.createElement('script');
+    s.src=API+'?'+params+'&callback='+cb+'&_='+Date.now();
+    s.onerror=function(){if(!done)res(null);};
+    document.body.appendChild(s);
+    setTimeout(function(){if(!done)res(null);},15000);
+  });
+}
+var SHEETS=[], CUR=null;
+function showList(){
+  $('#sheet').classList.add('hide');
+  $('#list').classList.remove('hide');
+}
+function renderList(){
+  if(!SHEETS.length){$('#list').innerHTML='<div class="card">لا توجد أوراق عمل متاحة الآن.</div>';return;}
+  $('#list').innerHTML=SHEETS.map(function(s,i){
+    return '<div class="card ws" data-i="'+i+'">'+
+      '<div class="num">'+(i+1)+'</div>'+
+      '<div style="flex:1"><h3>'+esc(s.title)+'</h3>'+
+      '<div class="meta">'+s.n+' أسئلة · '+esc(s.time||'')+' دقيقة</div></div>'+
+      '<div style="color:var(--green);font-size:20px">‹</div></div>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.ws'),function(el){
+    el.addEventListener('click',function(){openSheet(+el.getAttribute('data-i'));});
+  });
+}
+function openSheet(i){
+  var s=SHEETS[i];
+  $('#list').classList.add('hide');
+  $('#sheet').classList.remove('hide');
+  $('#sheet').innerHTML='<div class="card">جارٍ تحميل الورقة…</div>';
+  jp('action=get&id='+encodeURIComponent(s.id)).then(function(d){
+    if(!d||!d.quiz){$('#sheet').innerHTML='<div class="card">تعذّر تحميل الورقة. حاول مرة أخرى.</div>';return;}
+    CUR=d; renderSheet(d);
+  });
+}
+function renderSheet(d){
+  var h='<div class="card"><h2 style="margin:0 0 4px;font-size:17px">'+esc(d.title)+'</h2>'+
+    '<div class="meta" style="font-size:12px;color:var(--muted)">'+d.quiz.length+' أسئلة · '+esc(d.time||'')+' دقيقة</div></div>';
+  d.quiz.forEach(function(q,i){
+    h+='<div class="card q" data-i="'+i+'"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
+    if(q.t==='mc'){
+      h+='<div class="opts">';
+      (q.o||[]).forEach(function(o,j){
+        h+='<label class="opt" data-j="'+j+'"><input type="radio" name="q'+i+'" value="'+j+'"><span>'+esc(o)+'</span></label>';
+      });
+      h+='</div>';
+    } else if(q.t==='tf'){
+      h+='<div class="opts">'+
+        '<label class="opt" data-j="1"><input type="radio" name="q'+i+'" value="1"><span>صح</span></label>'+
+        '<label class="opt" data-j="0"><input type="radio" name="q'+i+'" value="0"><span>خطأ</span></label>'+
+        '</div>';
+    } else {
+      h+='<input class="fill" name="q'+i+'" type="text" placeholder="اكتب الجواب" autocomplete="off">';
+    }
+    h+='<div class="res hide" id="res'+i+'"></div></div>';
+  });
+  h+='<div class="bar"><button id="submit">سلّم الأجوبة</button><button class="btn2" id="back">رجوع</button><span id="score"></span></div>';
+  $('#sheet').innerHTML=h;
+  $('#back').addEventListener('click',showList);
+  $('#submit').addEventListener('click',doSubmit);
+  Array.prototype.forEach.call(document.querySelectorAll('.opt'),function(el){
+    el.addEventListener('click',function(){
+      var n=el.closest('.q').getAttribute('data-i');
+      Array.prototype.forEach.call(document.querySelectorAll('.q[data-i="'+n+'"] .opt'),function(o){o.classList.remove('sel');});
+      el.classList.add('sel');
+    });
+  });
+}
+function collect(){
+  return CUR.quiz.map(function(q,i){
+    if(q.t==='mc'||q.t==='tf'){
+      var r=document.querySelector('input[name="q'+i+'"]:checked');
+      return r?Number(r.value):null;
+    }
+    var f=document.querySelector('input.fill[name="q'+i+'"]');
+    return f?f.value.trim():'';
+  });
+}
+function doSubmit(){
+  var btn=$('#submit'); btn.disabled=true; btn.textContent='جارٍ التصحيح…';
+  var ans=collect();
+  jp('action=submit&id='+encodeURIComponent(CUR.id)+'&answers='+encodeURIComponent(JSON.stringify(ans))).then(function(d){
+    btn.disabled=false; btn.textContent='سلّم الأجوبة';
+    if(!d||typeof d.score!=='number'){ $('#score').textContent='تعذّر التصحيح، حاول مرة أخرى.'; return; }
+    $('#score').innerHTML='<span class="score">'+d.score+' / '+d.total+'</span>';
+    d.items.forEach(function(it,i){
+      var box=$('#res'+i); if(!box)return;
+      box.classList.remove('hide');
+      box.classList.add(it.ok?'ok':'bad');
+      var txt=(it.ok?'إجابة صحيحة':'إجابة غير صحيحة');
+      var sol=it.sol?'<div class="sol">الحل: '+esc(it.sol)+'</div>':'';
+      box.innerHTML=txt+sol;
+    });
+    var top=$('#sheet').querySelector('.bar');
+    if(top) top.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+}
+jp('action=list&grade=5&subject='+encodeURIComponent('الرياضيات')+'&term=2').then(function(d){
+  SHEETS=Array.isArray(d)?d:[];
+  renderList();
+});
+</script>
+</body>
+</html>
