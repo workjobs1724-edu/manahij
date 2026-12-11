@@ -114,13 +114,24 @@ function renderPickers(){
 function loadList(){
   $('#sheet').classList.add('hide');$('#list').classList.remove('hide');
   $('#list').innerHTML='<div class="card">جارٍ التحميل…</div>';
-  jp('action=list&grade='+SEL.g+'&subject='+encodeURIComponent(SEL.s)+'&term='+SEL.t).then(function(d){
+  var ALT={'الدراسات الاجتماعية':'الاجتماعيات','الاجتماعيات':'الدراسات الاجتماعية'};
+  var ask=function(subj){return jp('action=list&grade='+SEL.g+'&subject='+encodeURIComponent(subj)+'&term='+SEL.t)};
+  ask(SEL.s).then(function(d){
     var arr=Array.isArray(d)?d:[];
-    if(!arr.length){
+    if(arr.length){CAT=arr; renderList(arr); return;}
+    var alt=ALT[SEL.s];
+    if(!alt){
       $('#list').innerHTML=LOCKED?'':'<div class="card" style="text-align:center;color:var(--muted)">لا توجد أوراق عمل متاحة لهذا الصف وهذه المادة بعد.<br>اختر صفًا أو مادة أخرى.</div>';
       return;
     }
-    CAT=arr; renderList(arr);
+    ask(alt).then(function(d2){
+      var arr2=Array.isArray(d2)?d2:[];
+      if(!arr2.length){
+        $('#list').innerHTML=LOCKED?'':'<div class="card" style="text-align:center;color:var(--muted)">لا توجد أوراق عمل متاحة لهذا الصف وهذه المادة بعد.<br>اختر صفًا أو مادة أخرى.</div>';
+        return;
+      }
+      CAT=arr2; renderList(arr2);
+    });
   });
 }
 function renderList(arr){
