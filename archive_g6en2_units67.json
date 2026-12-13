@@ -1,0 +1,1347 @@
+{
+ "archived": [
+  "g6en2_06_01",
+  "g6en2_06_02",
+  "g6en2_07_01",
+  "g6en2_07_02"
+ ],
+ "lessons": {
+  "g6en2_06_01": {
+   "id": "g6en2_06_01",
+   "grade": 6,
+   "subject": "اللغة الإنجليزية",
+   "lang": "ar",
+   "unit": "الوحدة السادسة: Environments",
+   "title": "البيئات وصيغ المستقبل الأربع",
+   "src": "Top Goal 3 Student's Book، وزارة التعليم، الفصل الدراسي الثاني 1448، الوحدة 6 (ص 70-74)؛ needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "يسمي معالم البيئة: cave, castle, hill, stream, bridge, fog مع الاتجاهات",
+    "يميز صيغ المستقبل الأربع: جدول ثابت، خطة شخصية، will، going to",
+    "يقرأ قصة Marcus's Adventure",
+    "يشرح أهمية الاستماع للتعليمات"
+   ],
+   "hook": {
+    "q": "ما المكان الذي تحب أن تكتشفه؟",
+    "a": "I want to explore an old castle on a hill!"
+   },
+   "vocab": [
+    [
+     "cave",
+     "كهف"
+    ],
+    [
+     "castle",
+     "قلعة"
+    ],
+    [
+     "hill",
+     "تلة"
+    ],
+    [
+     "stream",
+     "جدول ماء"
+    ],
+    [
+     "bridge",
+     "جسر"
+    ],
+    [
+     "fog",
+     "ضباب"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "خريطة المغامرة",
+     "b": [
+      "The ocean is 3 kilometers deep.",
+      "Enjoy the fresh air in the mountains.",
+      "You can cross the stream on the bridge if you're brave!",
+      "Compass: north, east, south, west.",
+      "In the east, there is a castle. You can go inside. Look, I have the key!"
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "صيغ المستقبل",
+     "head": [
+      "الاستعمال",
+      "مثال"
+     ],
+     "rows": [
+      [
+       "مضارع بسيط: جدول مواعيد ثابت",
+       "The train leaves at 3:15 p.m."
+      ],
+      [
+       "مضارع مستمر: خطة أو ترتيب شخصي",
+       "They are meeting us at the cave."
+      ],
+      [
+       "will: عرض أو وعد أو توقع بلا دليل",
+       "I will call you tomorrow!"
+      ],
+      [
+       "going to: خطة أو توقع له دليل",
+       "He is going to meet me at the bridge."
+      ]
+     ],
+     "kind": "table"
+    },
+    {
+     "h": "حوار الدرعية",
+     "b": [
+      "We are going to visit Diriyah, an old city on a hill.",
+      "I will take the map in case we get lost.",
+      "The tour starts at 9 a.m., so we have to be quick.",
+      "We are taking the hotel's tour van. The next van leaves in 20 minutes.",
+      "I think it is going to be cold at night, so we should take warm clothes."
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "قصة Marcus's Adventure",
+     "b": [
+      "The family was preparing for their trip to the east coast.",
+      "It's going to be cold, so we're not going swimming, said his mom. But Marcus wasn't listening.",
+      "The train leaves at 7 a.m. I'll come and wake you up, she said.",
+      "On the train, his dad told him the plans: the ocean, an old castle, and the mountains.",
+      "Marcus was imagining deep caves on the beach and didn't listen.",
+      "He ran to the beach in his swimming shorts and shivered. We told you it would be cold, said his mom. But you didn't listen!"
+     ],
+     "kind": "worked"
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "The train ___ at 7 a.m.",
+     "o": [
+      "leaves",
+      "is leaving soon",
+      "will to leave"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "cave معناها:",
+     "o": [
+      "كهف",
+      "قلعة",
+      "جسر"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "نستعمل will للوعد أو العرض.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "لماذا ارتجف Marcus على الشاطئ؟",
+     "o": [
+      "لأنه لم يسمع أن الجو سيكون باردا",
+      "لأنه سقط في الماء",
+      "لأن القطار تأخر"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We ___ going to visit Diriyah.",
+     "a": "are",
+     "acc": [
+      "are"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "stream معناها:",
+     "o": [
+      "جدول ماء",
+      "ضباب",
+      "تلة"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "جدول المواعيد الثابت يعبر عنه بـ:",
+     "o": [
+      "المضارع البسيط",
+      "will دائما",
+      "الماضي"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "going to تستعمل لخطة أو توقع له دليل.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I will ___ the map in case we get lost.",
+     "a": "take",
+     "acc": [
+      "take"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "رتب الجملة:",
+     "items": [
+      "They",
+      "are",
+      "meeting",
+      "us",
+      "at",
+      "the",
+      "cave"
+     ],
+     "a": [
+      "They",
+      "are",
+      "meeting",
+      "us",
+      "at",
+      "the",
+      "cave"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ماذا خطط الأب لرحلتهم؟",
+     "o": [
+      "المحيط والقلعة والجبال",
+      "الكهوف والتسوق",
+      "المتحف فقط"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "It's going to be cold جاءت لأن:",
+     "o": [
+      "هناك دليل على البرد",
+      "وعد فقط",
+      "جدول مواعيد"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "فائدة القصة: الاستماع للتعليمات يحمينا من الأخطاء.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "fog معناها:",
+     "o": [
+      "ضباب",
+      "مطر",
+      "رياح"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "north وeast وsouth وwest اتجاهات البوصلة.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The tour ___ at 9 a.m. (start)",
+     "a": "starts",
+     "acc": [
+      "starts"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "تعلمنا معالم البيئة: cave, castle, hill, stream, bridge, fog والاتجاهات الأربعة",
+    "وصيغ المستقبل: المضارع البسيط للجدول الثابت، والمستمر لخطة شخصية، وwill للوعد أو توقع بلا دليل، وgoing to لخطة أو توقع له دليل",
+    "وقرأنا قصة Marcus الذي لم يستمع فأخذ ملابس السباحة إلى مكان بارد"
+   ],
+   "teacher": {
+    "materials": [
+     "الكتاب المدرسي Top Goal 3",
+     "السبورة",
+     "بطاقات الكلمات المصورة",
+     "مؤقت للأنشطة",
+     "أوراق للتمثيل والكتابة"
+    ],
+    "flow": [
+     "تهيئة بسؤال البداية ومراجعة سريعة للدرس السابق (5 دقائق)",
+     "تقديم المفردات والقاعدة بالصور والأمثلة (12 دقيقة)",
+     "قراءة النص أو القصة وتمثيله (10 دقائق)",
+     "حل الأسئلة الموجهة والتدريبات (12 دقيقة)",
+     "نشاط ختامي واختبار الخروج (6 دقائق)"
+    ],
+    "misconceptions": [
+     "الخلط بين صيغ المقارنة أو الأزمنة المتشابهة؛ يعالج بجدول المقارنة والأمثلة المتدرجة",
+     "نسيان التغيير المطلوب في الفعل أو الضمير عند النقل؛ يعالج بجمل قصيرة متكررة وبطاقات التصحيح",
+     "تمارين الاستماع في الكتاب تحتاج تسجيلا صوتيا؛ يقرأ المعلم النص بدلا منه إذا لم يتوفر"
+    ],
+    "diff": [
+     "دعم: الترديد الجماعي والبطاقات المصورة والعمل مع زميل",
+     "إثراء: تكوين جمل إضافية بأنماط الدرس عن حياة الطالب"
+    ]
+   },
+   "accent": "#7c3aed",
+   "pptx": "",
+   "term": 2,
+   "term_basis": "declared"
+  },
+  "g6en2_06_02": {
+   "id": "g6en2_06_02",
+   "grade": 6,
+   "subject": "اللغة الإنجليزية",
+   "lang": "ar",
+   "unit": "الوحدة السادسة: Environments",
+   "title": "التنبؤات could وmay وmight والتغير المناخي",
+   "src": "Top Goal 3 Student's Book، وزارة التعليم، الفصل الدراسي الثاني 1448، الوحدة 6 (ص 75-81)؛ needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "يستعمل could وmay وmight للتنبؤ بنسب احتمال مختلفة",
+    "يستخرج الصفات من الأسماء بإضافة y: sunny, stormy, foggy, snowy",
+    "يقرأ نص Changes in Climate عن الطقس والمناخ",
+    "يشرح تأثير الاحتباس الحراري وطرق حماية الكوكب"
+   ],
+   "hook": {
+    "q": "كيف سيكون الطقس غدا برأيك؟",
+    "a": "It could be sunny, but it may rain in the evening!"
+   },
+   "vocab": [
+    [
+     "storm",
+     "عاصفة"
+    ],
+    [
+     "foggy",
+     "ضبابي"
+    ],
+    [
+     "flashlight",
+     "مصباح يدوي"
+    ],
+    [
+     "path",
+     "مسار"
+    ],
+    [
+     "climate",
+     "مناخ"
+    ],
+    [
+     "weather",
+     "طقس"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "التنبؤ بالاحتمالات",
+     "head": [
+      "الأداة",
+      "الاحتمال والمثال"
+     ],
+     "rows": [
+      [
+       "could: مرجح جدا (حوالي 70%)",
+       "The trip could be a lot of fun."
+      ],
+      [
+       "may: مرجح (حوالي 50%)",
+       "There may be lots of people at the campsite."
+      ],
+      [
+       "might: غير مرجح (حوالي 30%)",
+       "They might sell food on the hill."
+      ],
+      [
+       "النفي",
+       "We may not know everybody there. The people might not be friendly."
+      ]
+     ],
+     "kind": "table"
+    },
+    {
+     "h": "حوار التخييم",
+     "b": [
+      "It may be cold, so take a jacket.",
+      "We could get lost. Should we take a map?",
+      "I suppose we might need it, but I think we'll hear people at the campsite.",
+      "Beware of the storm! The night will be foggy and dark, so bring a flashlight.",
+      "Directions from the castle: walk down the path. After 100 meters, turn right!"
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "نص Changes in Climate",
+     "b": [
+      "The weather changes every day, but the climate should stay the same.",
+      "The climate is the general temperature in a part of the world.",
+      "Scientists believe temperatures are going to get higher. Ice is going to melt and the sea level will rise.",
+      "The water could be too hot for the fish to live. Many animals may lose their homes.",
+      "In big cities there will be more storms, and the air might become foggy.",
+      "The Saudi Green Initiative aims to combat climate change and protect the environment for future generations."
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "الاحتباس الحراري وما يمكننا فعله",
+     "head": [
+      "الفكرة",
+      "الشرح"
+     ],
+     "rows": [
+      [
+       "الصفات من الأسماء",
+       "sun-sunny, storm-stormy, fog-foggy, snow-snowy, wind-windy"
+      ],
+      [
+       "أسباب تغير المناخ",
+       "الاحتباس الحراري، حرق الوقود الأحفوري، الزراعة، قطع الأشجار"
+      ],
+      [
+       "النتائج",
+       "موجات حر وعواصف وجفاف وذوبان الجليد"
+      ],
+      [
+       "ماذا نفعل؟",
+       "Walk more, turn off the lights, recycle and reuse, plant a tree, take shorter showers."
+      ]
+     ],
+     "kind": "table"
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "They ___ sell food on the hill. (احتمال ضعيف)",
+     "o": [
+      "might",
+      "will",
+      "must"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "climate معناها:",
+     "o": [
+      "مناخ",
+      "طقس يومي",
+      "عاصفة"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "weather يتغير كل يوم أما climate فهو الحرارة العامة لمنطقة.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ماذا يهدف برنامج Saudi Green Initiative؟",
+     "o": [
+      "مكافحة تغير المناخ وحماية البيئة",
+      "بناء ملاعب",
+      "زيادة المصانع"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "sun يصبح صفة:",
+     "a": "sunny",
+     "acc": [
+      "sunny"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "flashlight معناها:",
+     "o": [
+      "مصباح يدوي",
+      "خريطة",
+      "مظلة"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "There ___ be lots of people there. (احتمال متوسط)",
+     "o": [
+      "may",
+      "are",
+      "was"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "might تعبر عن احتمال أقل من may.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "The night will be foggy and dark, so bring a",
+     "a": "flashlight",
+     "acc": [
+      "flashlight"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "رتب الجملة:",
+     "items": [
+      "The",
+      "trip",
+      "could",
+      "be",
+      "a",
+      "lot",
+      "of",
+      "fun"
+     ],
+     "a": [
+      "The",
+      "trip",
+      "could",
+      "be",
+      "a",
+      "lot",
+      "of",
+      "fun"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ماذا سيحدث للجليد عند القطبين؟",
+     "o": [
+      "سيذوب ويرتفع مستوى البحر",
+      "سيزداد",
+      "لن يتغير"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "فعل يساعد الكوكب:",
+     "o": [
+      "recycle and reuse things",
+      "burn more fuel",
+      "cut down trees"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "الأشجار تمتص ثاني أكسيد الكربون.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "stormy معناها:",
+     "o": [
+      "عاصف",
+      "مشمس",
+      "بارد"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "could تعبر عن احتمال مرجح جدا.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "We may not ___ everybody there.",
+     "a": "know",
+     "acc": [
+      "know"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "تعلمنا التنبؤ بـ could للمرجح جدا وmay للمرجح وmight للضعيف",
+    "واستخرجنا صفات من أسماء بإضافة y مثل sunny وfoggy",
+    "وقرأنا عن الفرق بين الطقس والمناخ ومخاطر تغير المناخ ومبادرة السعودية الخضراء، وتعرفنا أسباب الاحتباس الحراري وطرقا عملية لحماية الكوكب"
+   ],
+   "teacher": {
+    "materials": [
+     "الكتاب المدرسي Top Goal 3",
+     "السبورة",
+     "بطاقات الكلمات المصورة",
+     "مؤقت للأنشطة",
+     "أوراق للتمثيل والكتابة"
+    ],
+    "flow": [
+     "تهيئة بسؤال البداية ومراجعة سريعة للدرس السابق (5 دقائق)",
+     "تقديم المفردات والقاعدة بالصور والأمثلة (12 دقيقة)",
+     "قراءة النص أو القصة وتمثيله (10 دقائق)",
+     "حل الأسئلة الموجهة والتدريبات (12 دقيقة)",
+     "نشاط ختامي واختبار الخروج (6 دقائق)"
+    ],
+    "misconceptions": [
+     "الخلط بين صيغ المقارنة أو الأزمنة المتشابهة؛ يعالج بجدول المقارنة والأمثلة المتدرجة",
+     "نسيان التغيير المطلوب في الفعل أو الضمير عند النقل؛ يعالج بجمل قصيرة متكررة وبطاقات التصحيح",
+     "تمارين الاستماع في الكتاب تحتاج تسجيلا صوتيا؛ يقرأ المعلم النص بدلا منه إذا لم يتوفر"
+    ],
+    "diff": [
+     "دعم: الترديد الجماعي والبطاقات المصورة والعمل مع زميل",
+     "إثراء: تكوين جمل إضافية بأنماط الدرس عن حياة الطالب"
+    ]
+   },
+   "accent": "#7c3aed",
+   "pptx": "",
+   "term": 2,
+   "term_basis": "declared"
+  },
+  "g6en2_07_01": {
+   "id": "g6en2_07_01",
+   "grade": 6,
+   "subject": "اللغة الإنجليزية",
+   "lang": "ar",
+   "unit": "الوحدة السابعة: Styles",
+   "title": "ملابس الفصول والكلام المنقول",
+   "src": "Top Goal 3 Student's Book، وزارة التعليم، الفصل الدراسي الثاني 1448، الوحدة 7 (ص 82-86)؛ needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "يسمي ملابس الفصول: stripes, spots, flip-flops, bracelet, gloves, pocket",
+    "ينقل الكلام المباشر إلى منقول مع say وtell وتغيير الضمائر والأزمنة",
+    "يقرأ قصة Reese's Surprise Gift",
+    "يمثل حوارا عن شراء هدية"
+   ],
+   "hook": {
+    "q": "ما ملابسك المفضلة في الصيف؟",
+    "a": "I like wearing my flip-flops and sunglasses in the summer!"
+   },
+   "vocab": [
+    [
+     "stripes",
+     "خطوط"
+    ],
+    [
+     "spots",
+     "نقاط"
+    ],
+    [
+     "flip-flops",
+     "شبشب"
+    ],
+    [
+     "bracelet",
+     "سوار"
+    ],
+    [
+     "gloves",
+     "قفازات"
+    ],
+    [
+     "pocket",
+     "جيب"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "ملابس لكل فصل",
+     "b": [
+      "Spring: a shirt with stripes and shorts with spots.",
+      "Summer: sunglasses, a bracelet, and flip-flops.",
+      "Fall: a coat with a pocket and sneakers.",
+      "Winter: pajamas, and don't forget to wear your gloves outside!"
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "الكلام المنقول",
+     "head": [
+      "المباشر",
+      "المنقول"
+     ],
+     "rows": [
+      [
+       "I'm hungry!",
+       "She told me (that) she was hungry."
+      ],
+      [
+       "You're not in the right place.",
+       "He told me (that) I wasn't in the right place."
+      ],
+      [
+       "We are shopping for clothes.",
+       "They said (that) they were shopping for clothes."
+      ],
+      [
+       "They can't find any sunglasses.",
+       "They said (that) they couldn't find their sunglasses."
+      ]
+     ],
+     "kind": "table"
+    },
+    {
+     "h": "أنشودة الموضة",
+     "b": [
+      "He said he was buying some new flip-flops for summer.",
+      "She told me she wanted to go shopping, too.",
+      "I told them I needed some new gloves for the fall.",
+      "They said we could all go together to the mall."
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "قصة Reese's Surprise Gift",
+     "b": [
+      "It was almost Reese's graduation, and Olivia and Luna wanted the perfect gift.",
+      "Reese said she didn't have any winter clothes, so they thought of gloves.",
+      "But she has new gloves, and she said she doesn't like wearing sunglasses.",
+      "Reese told me yesterday that her pajamas were getting old, said Olivia.",
+      "They picked out pajamas with big pockets, then Reese appeared: she was buying new pajamas herself!",
+      "We'll have to start again! said Olivia."
+     ],
+     "kind": "worked"
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "She told me she ___ hungry.",
+     "o": [
+      "was",
+      "is",
+      "am"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "gloves معناها:",
+     "o": [
+      "قفازات",
+      "نظارة",
+      "حذاء"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "عند النقل يتحول am إلى was وI إلى she/he.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ماذا قررت Reese أن تشتري لنفسها؟",
+     "o": [
+      "new pajamas",
+      "gloves",
+      "sunglasses"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "They said they ___ shopping for clothes.",
+     "a": "were",
+     "acc": [
+      "were"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "stripes معناها:",
+     "o": [
+      "خطوط",
+      "نقاط",
+      "ألوان"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "We use ___ مع المفعول به: He ___ me. (said/told)",
+     "o": [
+      "told",
+      "say",
+      "tell to"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "can't تتحول إلى couldn't في الكلام المنقول.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "He said he was buying some new",
+     "a": "flip-flops",
+     "acc": [
+      "flip-flops"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "رتب الجملة:",
+     "items": [
+      "They",
+      "said",
+      "they",
+      "were",
+      "shopping",
+      "for",
+      "clothes"
+     ],
+     "a": [
+      "They",
+      "said",
+      "they",
+      "were",
+      "shopping",
+      "for",
+      "clothes"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "لماذا أعادت الصديقتان البحث عن هدية؟",
+     "o": [
+      "لأن Reese اشترت البيجاما بنفسها",
+      "لأن المتجر أغلق",
+      "لأن الهدية ضاعت"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "I'm hungry! تصبح:",
+     "o": [
+      "She told me she was hungry.",
+      "She said me she is hungry.",
+      "She told that I am hungry."
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "pocket تعني جيب.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "bracelet معناها:",
+     "o": [
+      "سوار",
+      "خاتم",
+      "قبعة"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "نستعمل say بدون مفعول وtell مع مفعول.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "She said she ___ like wearing sunglasses.",
+     "a": "didn't",
+     "acc": [
+      "didn't"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "تعلمنا ملابس الفصول: stripes, spots, flip-flops, bracelet, gloves, pocket",
+    "ونقلنا الكلام المباشر إلى منقول: نستعمل say أو tell ونغير الضمائر والأزمنة مثل am إلى was وcan't إلى couldn't",
+    "وقرأنا قصة هدية Reese المفاجئة وكيف اشترت البيجاما بنفسها فأعادت صديقاتها التخطيط"
+   ],
+   "teacher": {
+    "materials": [
+     "الكتاب المدرسي Top Goal 3",
+     "السبورة",
+     "بطاقات الكلمات المصورة",
+     "مؤقت للأنشطة",
+     "أوراق للتمثيل والكتابة"
+    ],
+    "flow": [
+     "تهيئة بسؤال البداية ومراجعة سريعة للدرس السابق (5 دقائق)",
+     "تقديم المفردات والقاعدة بالصور والأمثلة (12 دقيقة)",
+     "قراءة النص أو القصة وتمثيله (10 دقائق)",
+     "حل الأسئلة الموجهة والتدريبات (12 دقيقة)",
+     "نشاط ختامي واختبار الخروج (6 دقائق)"
+    ],
+    "misconceptions": [
+     "الخلط بين صيغ المقارنة أو الأزمنة المتشابهة؛ يعالج بجدول المقارنة والأمثلة المتدرجة",
+     "نسيان التغيير المطلوب في الفعل أو الضمير عند النقل؛ يعالج بجمل قصيرة متكررة وبطاقات التصحيح",
+     "تمارين الاستماع في الكتاب تحتاج تسجيلا صوتيا؛ يقرأ المعلم النص بدلا منه إذا لم يتوفر"
+    ],
+    "diff": [
+     "دعم: الترديد الجماعي والبطاقات المصورة والعمل مع زميل",
+     "إثراء: تكوين جمل إضافية بأنماط الدرس عن حياة الطالب"
+    ]
+   },
+   "accent": "#7c3aed",
+   "pptx": "",
+   "term": 2,
+   "term_basis": "declared"
+  },
+  "g6en2_07_02": {
+   "id": "g6en2_07_02",
+   "grade": 6,
+   "subject": "اللغة الإنجليزية",
+   "lang": "ar",
+   "unit": "الوحدة السابعة: Styles",
+   "title": "المقاسات والأسئلة المنقولة والموضة السريعة",
+   "src": "Top Goal 3 Student's Book، وزارة التعليم، الفصل الدراسي الثاني 1448، الوحدة 7 (ص 87-93)؛ needs a teacher check",
+   "time": 45,
+   "outcomes": [
+    "يصف المقاسات: baggy, slim, oversized, tank top, tracksuit, handkerchief",
+    "ينقل الأسئلة بـ asked if للنعم/لا و asked wh- للاستفهام",
+    "يقرأ مدونة Norah عن طارئ الموضة",
+    "يناقش الموضة السريعة وهدر الملابس"
+   ],
+   "hook": {
+    "q": "كيف تعرف أن الملابس تناسب مقاسك؟",
+    "a": "I try them on: they shouldn't be too baggy or too slim!"
+   },
+   "vocab": [
+    [
+     "baggy",
+     "فضفاض"
+    ],
+    [
+     "slim",
+     "ضيق"
+    ],
+    [
+     "oversized",
+     "أكبر من المقاس"
+    ],
+    [
+     "tank top",
+     "قميص بلا أكمام"
+    ],
+    [
+     "tracksuit",
+     "بدلة رياضية"
+    ],
+    [
+     "handkerchief",
+     "منديل"
+    ]
+   ],
+   "slides": [
+    {
+     "h": "نصيحة الموضة",
+     "b": [
+      "That tracksuit is too baggy. It's the wrong size.",
+      "This tank top fits me well.",
+      "The handkerchief is cheap: only 8 riyals.",
+      "That coat is expensive: 1,500 riyals!"
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "الأسئلة المنقولة",
+     "head": [
+      "المباشر",
+      "المنقول"
+     ],
+     "rows": [
+      [
+       "Do you wear tracksuits?",
+       "He asked (me) if I wore tracksuits."
+      ],
+      [
+       "What size do you need?",
+       "She asked (me) what size I needed."
+      ],
+      [
+       "What is this?",
+       "I asked him what that was."
+      ],
+      [
+       "سؤال نعم/لا نضيف if",
+       "I asked if they sold tracksuits."
+      ]
+     ],
+     "kind": "table"
+    },
+    {
+     "h": "مدونة Norah: طارئ الموضة",
+     "b": [
+      "My sister gave me a fall outfit with baggy pants and a striped tank top.",
+      "She told me that they would fit me, so I was very excited.",
+      "My friends asked me if I needed to borrow some clothes. I was confused!",
+      "My tank top had holes in the stripes and my pants were oversized. I was so embarrassed!",
+      "My friend lent me a slim spring outfit, sneakers, and cool sunglasses. It was a perfect fit!"
+     ],
+     "kind": "worked"
+    },
+    {
+     "h": "الموضة السريعة وهدر الملابس",
+     "head": [
+      "السؤال",
+      "الجواب"
+     ],
+     "rows": [
+      [
+       "ما الموضة السريعة؟",
+       "Fast fashion: cheap, low-quality clothes that change every season."
+      ],
+      [
+       "ما المشكلة؟",
+       "A garbage truck full of textiles is thrown away every second, and tiny plastics go into the ocean."
+      ],
+      [
+       "إصلاح",
+       "Repair your clothes if they have holes. Don't throw them away!"
+      ],
+      [
+       "إعادة الاستعمال",
+       "Pass clothes on to younger family members; buy second-hand."
+      ],
+      [
+       "جودة",
+       "Buy high-quality clothes. They are durable and last longer."
+      ]
+     ],
+     "kind": "table"
+    }
+   ],
+   "guided": [
+    {
+     "t": "mc",
+     "q": "He asked me ___ I wore tracksuits.",
+     "o": [
+      "if",
+      "that",
+      "what"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "baggy معناها:",
+     "o": [
+      "فضفاض",
+      "ضيق",
+      "ثقيل"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "سؤال النعم/لا ينقل بـ asked if.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ما مشكلة ملابس Norah؟",
+     "o": [
+      "holes in the tank top and oversized pants",
+      "wrong color",
+      "too expensive"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "She asked what ___ I needed.",
+     "a": "size",
+     "acc": [
+      "size"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "quiz": [
+    {
+     "t": "mc",
+     "q": "oversized معناها:",
+     "o": [
+      "أكبر من المقاس",
+      "جديد",
+      "رخيص"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "What size do you need? تصبح:",
+     "o": [
+      "She asked what size I needed.",
+      "She asked if what size I need.",
+      "She asked me what size do I need."
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "الموضة السريعة ملابس رخيصة تتغير كل موسم.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "My friend ___ me a slim spring outfit.",
+     "a": "lent",
+     "acc": [
+      "lent"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "order",
+     "q": "رتب الجملة:",
+     "items": [
+      "I",
+      "asked",
+      "if",
+      "they",
+      "sold",
+      "tracksuits"
+     ],
+     "a": [
+      "I",
+      "asked",
+      "if",
+      "they",
+      "sold",
+      "tracksuits"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "كم هدر الملابس كل ثانية؟",
+     "o": [
+      "a garbage truck full of textiles",
+      "a small bag",
+      "one T-shirt"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "حل صديق للبيئة:",
+     "o": [
+      "buy second-hand and durable clothes",
+      "buy new clothes every week",
+      "throw old clothes in the sea"
+     ],
+     "a": 0,
+     "lvl": "صعب",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "handkerchief تعني منديل.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    }
+   ],
+   "exit": [
+    {
+     "t": "mc",
+     "q": "tracksuit معناها:",
+     "o": [
+      "بدلة رياضية",
+      "قميص نوم",
+      "معطف"
+     ],
+     "a": 0,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "fits تعني يناسب المقاس.",
+     "a": 1,
+     "lvl": "سهل",
+     "hint": ""
+    },
+    {
+     "t": "fill",
+     "q": "I asked him what that",
+     "a": "was",
+     "acc": [
+      "was"
+     ],
+     "lvl": "متوسط",
+     "hint": ""
+    }
+   ],
+   "summary": [
+    "تعلمنا وصف المقاسات: baggy, slim, oversized, tank top, tracksuit, handkerchief",
+    "ونقلنا الأسئلة: سؤال النعم/لا بـ asked if وسؤال الاستفهام بـ asked + أداة الاستفهام مع ترتيب الجملة العادية",
+    "وقرأنا مدونة Norah عن طارئ الموضة، وناقشنا الموضة السريعة وهدر الملابس وكيف نصلح ونعيد الاستعمال ونشتري الجودة"
+   ],
+   "teacher": {
+    "materials": [
+     "الكتاب المدرسي Top Goal 3",
+     "السبورة",
+     "بطاقات الكلمات المصورة",
+     "مؤقت للأنشطة",
+     "أوراق للتمثيل والكتابة"
+    ],
+    "flow": [
+     "تهيئة بسؤال البداية ومراجعة سريعة للدرس السابق (5 دقائق)",
+     "تقديم المفردات والقاعدة بالصور والأمثلة (12 دقيقة)",
+     "قراءة النص أو القصة وتمثيله (10 دقائق)",
+     "حل الأسئلة الموجهة والتدريبات (12 دقيقة)",
+     "نشاط ختامي واختبار الخروج (6 دقائق)"
+    ],
+    "misconceptions": [
+     "الخلط بين صيغ المقارنة أو الأزمنة المتشابهة؛ يعالج بجدول المقارنة والأمثلة المتدرجة",
+     "نسيان التغيير المطلوب في الفعل أو الضمير عند النقل؛ يعالج بجمل قصيرة متكررة وبطاقات التصحيح",
+     "تمارين الاستماع في الكتاب تحتاج تسجيلا صوتيا؛ يقرأ المعلم النص بدلا منه إذا لم يتوفر"
+    ],
+    "diff": [
+     "دعم: الترديد الجماعي والبطاقات المصورة والعمل مع زميل",
+     "إثراء: تكوين جمل إضافية بأنماط الدرس عن حياة الطالب"
+    ]
+   },
+   "accent": "#7c3aed",
+   "pptx": "",
+   "term": 2,
+   "term_basis": "declared"
+  }
+ },
+ "reason": "superseded by ported unit 6/7 English lessons (finer breakdown)",
+ "date": "2026-12-13",
+ "restore": "move the lesson object back into les90.json under key \"6\""
+}
