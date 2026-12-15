@@ -18,13 +18,15 @@ for f in "$@"; do
   selected[$f]=1
 done
 while IFS= read -r -d '' f; do
-  [[ ! $f =~ ^(les[0-9]+\.json|manifest\.json|g[45]\.json)$ || ${selected[$f]+yes} ]] || {
+  [[ ! $f =~ ^(les[0-9]+\.json|manifest\.json|g[1-9]\.json)$ || ${selected[$f]+yes} ]] || {
     echo "Unlisted source or bundle change: $f" >&2
     exit 1
   }
 done < <(git diff --name-only -z; git ls-files --others --exclude-standard -z)
 python3 scripts/update-grade-bundles.py
+python3 scripts/update-grade-bundles.py --grade 6
 python3 scripts/update-grade-bundles.py --check
-git add -- "$@" g4.json g5.json
+python3 scripts/update-grade-bundles.py --grade 6 --check
+git add -- "$@" g4.json g5.json g6.json
 git commit -m "$message"
 git push origin main
