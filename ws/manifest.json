@@ -265,6 +265,34 @@
    "s": "العلوم",
    "t": 2,
    "n": 5
+  },
+  {
+   "g": 3,
+   "k": "english",
+   "s": "اللغة الإنجليزية",
+   "t": 1,
+   "n": 5
+  },
+  {
+   "g": 3,
+   "k": "english",
+   "s": "اللغة الإنجليزية",
+   "t": 2,
+   "n": 5
+  },
+  {
+   "g": 3,
+   "k": "life",
+   "s": "المهارات الحياتية والأسرية",
+   "t": 1,
+   "n": 5
+  },
+  {
+   "g": 3,
+   "k": "life",
+   "s": "المهارات الحياتية والأسرية",
+   "t": 2,
+   "n": 5
   }
  ],
  "files": [
@@ -294,10 +322,14 @@
   "ws_g2sc_t2.json",
   "ws_g3ar_t1.json",
   "ws_g3ar_t2.json",
+  "ws_g3en_t1.json",
+  "ws_g3en_t2.json",
   "ws_g3is_t1.json",
   "ws_g3is_t2.json",
   "ws_g3ma_t1.json",
   "ws_g3ma_t2.json",
+  "ws_g3mh_t1.json",
+  "ws_g3mh_t2.json",
   "ws_g3sc_t1.json",
   "ws_g3sc_t2.json"
  ]
