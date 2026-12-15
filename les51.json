@@ -1883,8 +1883,8 @@
     },
     {
      "t": "tf",
-     "q": "استقرار السكان في المدن من أسباب تراجع الرعي.",
-     "a": 1,
+     "q": "استقرار السكان في المدن من أسباب ازدهار الرعي.",
+     "a": 0,
      "lvl": "سهل",
      "hint": "في الدرس."
     }
@@ -6492,12 +6492,12 @@
      "t": "mc",
      "q": "All and none refer to ____ or more people.",
      "o": [
+      "ten",
       "three",
       "two",
-      "one",
-      "ten"
+      "one"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "Three or more."
     },
@@ -6505,12 +6505,12 @@
      "t": "mc",
      "q": "Choose the correct sentence:",
      "o": [
-      "They are both teachers.",
-      "They both are teachers always.",
       "Both they teachers are.",
-      "They teachers both are."
+      "They teachers both are.",
+      "They are both teachers.",
+      "They both are teachers always."
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "After the verb be."
     }

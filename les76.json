@@ -6269,12 +6269,12 @@
      "t": "mc",
      "q": "Andy is going to go to ____.",
      "o": [
+      "Norway",
       "Brazil",
       "Egypt",
-      "Tahiti",
-      "Norway"
+      "Tahiti"
      ],
-     "a": 3,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Cold country."
     },
@@ -6282,12 +6282,12 @@
      "t": "mc",
      "q": "Andy is going to pack all his sweaters and warm ____.",
      "o": [
-      "shorts",
-      "sandals",
       "T-shirts",
-      "socks"
+      "socks",
+      "shorts",
+      "sandals"
      ],
-     "a": 3,
+     "a": 1,
      "lvl": "سهل",
      "hint": "For cold feet."
     },
@@ -6295,12 +6295,12 @@
      "t": "mc",
      "q": "put on means ____.",
      "o": [
-      "wash",
       "buy",
       "pack",
-      "wear"
+      "wear",
+      "wash"
      ],
-     "a": 3,
+     "a": 2,
      "lvl": "متوسط",
      "hint": "Real Talk."
     },
@@ -8688,12 +8688,12 @@
      "t": "mc",
      "q": "A carpenter is someone who:",
      "o": [
+      "drives races",
       "designs chairs and tables",
       "repairs cables",
-      "writes articles",
-      "drives races"
+      "writes articles"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the chant."
     },
@@ -8701,12 +8701,12 @@
      "t": "mc",
      "q": "An electrician repairs:",
      "o": [
-      "overhead cables",
-      "cars",
       "teeth",
-      "roads"
+      "roads",
+      "overhead cables",
+      "cars"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "From the chant."
     }
@@ -8994,12 +8994,12 @@
      "t": "mc",
      "q": "ثلاثية الحدود هي:",
      "o": [
+      "٤ص − ٥س ع",
       "٦س³ + ٥س + ٣",
       "٧",
-      "٣س²",
-      "٤ص − ٥س ع"
+      "٣س²"
      ],
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "ثلاثة حدود."
     },
@@ -9007,12 +9007,12 @@
      "t": "mc",
      "q": "المعامل الرئيس للصورة القياسية −٢ص⁴ − ٦ص³ + ٥ص − ٩:",
      "o": [
-      "−٢",
-      "−٩",
       "−٦",
-      "٥"
+      "٥",
+      "−٢",
+      "−٩"
      ],
-     "a": 0,
+     "a": 2,
      "lvl": "سهل",
      "hint": "معامل أول حد."
     },
