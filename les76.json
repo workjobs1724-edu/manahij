@@ -8237,12 +8237,12 @@
      "t": "mc",
      "q": "In the quiz game, you use tag questions when you are:",
      "o": [
-      "always right",
       "not sure of an answer",
       "the teacher",
-      "asleep"
+      "asleep",
+      "always right"
      ],
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "didn't it? wasn't he?"
     },
