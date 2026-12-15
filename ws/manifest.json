@@ -296,6 +296,12 @@
   }
  ],
  "files": [
+  "ws4soc1.json",
+  "ws5soc1.json",
+  "ws5math2.json",
+  "ws5soc2.json",
+  "ws6soc1.json",
+  "ws6soc2.json",
   "ws_g1ar_t1.json",
   "ws_g1ar_t2.json",
   "ws_g1en_t1.json",
