@@ -2640,7 +2640,7 @@
     {
      "t": "tf",
      "q": "Saudi Arabia helps families buy homes.",
-     "a": 0,
+     "a": 1,
      "lvl": "سهل",
      "hint": "From the text."
     }
@@ -2736,7 +2736,7 @@
     {
      "t": "tf",
      "q": "Provides means takes away.",
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "Provides = gives."
     }

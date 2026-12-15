@@ -5419,7 +5419,7 @@
     {
      "t": "tf",
      "q": "We say the Fahd when we talk about a friend.",
-     "a": 1,
+     "a": 0,
      "lvl": "سهل",
      "hint": "No the with names."
     },
@@ -5808,7 +5808,7 @@
     {
      "t": "tf",
      "q": "Uncle Ali's wife is Maha.",
-     "a": 0,
+     "a": 1,
      "lvl": "متوسط",
      "hint": "From the text."
     }
