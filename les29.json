@@ -5642,7 +5642,7 @@
     {
      "t": "tf",
      "q": "Bud saw the doctor yesterday.",
-     "a": 1,
+     "a": 0,
      "lvl": "متوسط",
      "hint": "I just did = a short time ago."
     }
