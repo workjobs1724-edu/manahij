@@ -1873,7 +1873,45 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "ending",
+     "ar": "نهاية الكلمة",
+     "ex": "The ending of played is ed.",
+     "img": "card_ed_ending.svg"
+    },
+    {
+     "en": "syllable",
+     "ar": "مقطع صوتي",
+     "ex": "University has five syllables.",
+     "img": "card_un_i_ver_si_ty_syllables.svg"
+    },
+    {
+     "en": "conversation",
+     "ar": "محادثة",
+     "ex": "We had a short conversation.",
+     "img": "tw_1f4ac.svg"
+    },
+    {
+     "en": "flip",
+     "ar": "يقلب",
+     "ex": "Flip the pancake carefully.",
+     "img": "tw_1f95e.svg"
+    },
+    {
+     "en": "batter",
+     "ar": "خليط سائل",
+     "ex": "Mix the batter in a bowl.",
+     "img": "tw_1f963.svg"
+    },
+    {
+     "en": "scoop",
+     "ar": "مغرفة / كرة",
+     "ex": "Add one scoop of ice cream.",
+     "img": "tw_1f368.svg"
+    }
+   ]
   },
   {
    "id": "g7isl_10_02",

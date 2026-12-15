@@ -5553,7 +5553,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "one of a kind",
+     "ar": "فريد من نوعه",
+     "ex": "The sun is one of a kind.",
+     "img": "card_the_sun_only_one.svg"
+    },
+    {
+     "en": "proper name",
+     "ar": "اسم علم",
+     "ex": "Fahd and Dubai are proper names.",
+     "img": "card_dubai_proper_name.svg"
+    },
+    {
+     "en": "ocean",
+     "ar": "محيط",
+     "ex": "The Pacific is a big ocean.",
+     "img": "tw_1f30a.svg"
+    },
+    {
+     "en": "mountain range",
+     "ar": "سلسلة جبال",
+     "ex": "The Alps are a mountain range.",
+     "img": "tw_1f3d4.svg"
+    },
+    {
+     "en": "monument",
+     "ar": "نصب تذكاري",
+     "ex": "The Eiffel Tower is a monument.",
+     "img": "tw_1f5ff.svg"
+    }
+   ]
   },
   {
    "id": "g7en_05_06",
@@ -5795,7 +5827,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "family tree",
+     "ar": "شجرة العائلة",
+     "ex": "Draw your family tree.",
+     "img": "tw_1f333.svg"
+    },
+    {
+     "en": "apostrophe",
+     "ar": "علامة الفاصلة العليا",
+     "ex": "Ahmed's has an apostrophe.",
+     "img": "card_apostrophe.svg"
+    },
+    {
+     "en": "possession",
+     "ar": "ملكية",
+     "ex": "The apostrophe s shows possession.",
+     "img": "card_ahmed_s_belongs_to.svg"
+    },
+    {
+     "en": "contraction",
+     "ar": "اختصار (صيغة مختصرة)",
+     "ex": "I'm is a contraction of I am.",
+     "img": "card_i_m_i_am.svg"
+    },
+    {
+     "en": "imaginary",
+     "ar": "خيالي",
+     "ex": "My imaginary friend is from a story.",
+     "img": "tw_1f984.svg"
+    }
+   ]
   },
   {
    "id": "g7en_10_07",
@@ -6079,7 +6143,45 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "intensifier",
+     "ar": "أداة توكيد",
+     "ex": "Very is an intensifier.",
+     "img": "card_very_intensifier.svg"
+    },
+    {
+     "en": "extremely",
+     "ar": "للغاية",
+     "ex": "The film was extremely good.",
+     "img": "tw_1f525.svg"
+    },
+    {
+     "en": "excited",
+     "ar": "متحمس",
+     "ex": "I am excited about the trip.",
+     "img": "tw_1f917.svg"
+    },
+    {
+     "en": "bored",
+     "ar": "يشعر بالملل",
+     "ex": "He was bored at home.",
+     "img": "tw_1f634.svg"
+    },
+    {
+     "en": "frightening",
+     "ar": "مخيف",
+     "ex": "The story was frightening.",
+     "img": "tw_1f631.svg"
+    },
+    {
+     "en": "advertisement",
+     "ar": "إعلان",
+     "ex": "I saw an advertisement for the shop.",
+     "img": "tw_1f4e3.svg"
+    }
+   ]
   },
   {
    "id": "g7en_13_04",
@@ -6316,7 +6418,45 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "pack",
+     "ar": "يحزم",
+     "ex": "Pack your clothes tonight.",
+     "img": "tw_1f9f3.svg"
+    },
+    {
+     "en": "scarf",
+     "ar": "وشاح",
+     "ex": "She wears a warm scarf.",
+     "img": "tw_1f9e3.svg"
+    },
+    {
+     "en": "gloves",
+     "ar": "قفازات",
+     "ex": "Wear gloves in the cold.",
+     "img": "tw_1f9e4.svg"
+    },
+    {
+     "en": "sunglasses",
+     "ar": "نظارة شمسية",
+     "ex": "He wears sunglasses in summer.",
+     "img": "tw_1f576.svg"
+    },
+    {
+     "en": "snow",
+     "ar": "ثلج",
+     "ex": "Snow falls in winter.",
+     "img": "tw_2744.svg"
+    },
+    {
+     "en": "joking",
+     "ar": "يمزح",
+     "ex": "I am only joking.",
+     "img": "tw_1f604.svg"
+    }
+   ]
   },
   {
    "id": "g7isl_42_01",

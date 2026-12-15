@@ -3295,7 +3295,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "comparative",
+     "ar": "اسم تفضيل (مقارنة)",
+     "ex": "Taller than is a comparative.",
+     "img": "card_taller_than_comparative.svg"
+    },
+    {
+     "en": "superlative",
+     "ar": "اسم تفضيل (الأعلى)",
+     "ex": "The tallest is a superlative.",
+     "img": "card_the_tallest_superlative.svg"
+    },
+    {
+     "en": "syllable",
+     "ar": "مقطع صوتي",
+     "ex": "University has five syllables.",
+     "img": "card_un_i_ver_si_ty_syllables.svg"
+    },
+    {
+     "en": "irregular",
+     "ar": "شاذ",
+     "ex": "Men is an irregular plural.",
+     "img": "card_men_irregular.svg"
+    },
+    {
+     "en": "brochure",
+     "ar": "كتيب",
+     "ex": "The museum brochure has pictures.",
+     "img": "tw_1f4c4.svg"
+    }
+   ]
   },
   {
    "id": "g7isl_23_01",

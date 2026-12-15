@@ -2755,7 +2755,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "values",
+     "ar": "قيم",
+     "ex": "Families teach good values.",
+     "img": "tw_2696.svg"
+    },
+    {
+     "en": "society",
+     "ar": "مجتمع",
+     "ex": "Family is the base of society.",
+     "img": "tw_1f3d8.svg"
+    },
+    {
+     "en": "vision",
+     "ar": "رؤية",
+     "ex": "Vision 2030 is a plan for the future.",
+     "img": "card_vision_2030_a_plan.svg"
+    },
+    {
+     "en": "theme",
+     "ar": "موضوع",
+     "ex": "The theme of the text is family.",
+     "img": "card_theme_topic.svg"
+    },
+    {
+     "en": "to protect",
+     "ar": "يحمي",
+     "ex": "Families protect their children.",
+     "img": "tw_1f6e1.svg"
+    }
+   ]
   },
   {
    "id": "g7isl_15_04",

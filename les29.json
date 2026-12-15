@@ -3890,7 +3890,45 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "prefer",
+     "ar": "يفضل",
+     "ex": "I prefer tea to coffee.",
+     "img": "tw_2764.svg"
+    },
+    {
+     "en": "fascinating",
+     "ar": "ساحر / ممتع جدًا",
+     "ex": "The museum is fascinating.",
+     "img": "tw_2728.svg"
+    },
+    {
+     "en": "clearly",
+     "ar": "بوضوح",
+     "ex": "Speak clearly, please.",
+     "img": "tw_1f509.svg"
+    },
+    {
+     "en": "cool",
+     "ar": "رائع (عامية)",
+     "ex": "Your new bike is cool.",
+     "img": "tw_1f60e.svg"
+    },
+    {
+     "en": "schedule",
+     "ar": "جدول مواعيد",
+     "ex": "My schedule is full today.",
+     "img": "tw_1f5d3.svg"
+    },
+    {
+     "en": "activity",
+     "ar": "نشاط",
+     "ex": "We did a group activity.",
+     "img": "tw_1f3af.svg"
+    }
+   ]
   },
   {
    "id": "g7isl_03_06",
