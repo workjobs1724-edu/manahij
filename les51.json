@@ -4939,7 +4939,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "coral reef",
+     "ar": "شعاب مرجانية",
+     "ex": "The coral reef is full of fish.",
+     "img": "tw_1f420.svg"
+    },
+    {
+     "en": "safari",
+     "ar": "رحلة سفاري",
+     "ex": "We went on a safari in Africa.",
+     "img": "tw_1f992.svg"
+    },
+    {
+     "en": "trekking",
+     "ar": "مشي طويل في الجبال",
+     "ex": "Trekking in the mountains is hard.",
+     "img": "tw_1f97e.svg"
+    },
+    {
+     "en": "ecotourism",
+     "ar": "سياحة بيئية",
+     "ex": "Ecotourism protects nature.",
+     "img": "tw_1f33f.svg"
+    },
+    {
+     "en": "archaeological site",
+     "ar": "موقع أثري",
+     "ex": "The archaeological site is very old.",
+     "img": "tw_1f3db.svg"
+    }
+   ]
   },
   {
    "id": "g8isl_18_40",
@@ -6624,7 +6656,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "both",
+     "ar": "كلاهما",
+     "ex": "Both answers are correct.",
+     "img": "card_both_two_together.svg"
+    },
+    {
+     "en": "neither",
+     "ar": "لا هذا ولا ذاك",
+     "ex": "Neither answer is correct.",
+     "img": "card_neither_not_one_not_the_other.svg"
+    },
+    {
+     "en": "none",
+     "ar": "لا شيء",
+     "ex": "None of the students was late.",
+     "img": "card_none_not_any.svg"
+    },
+    {
+     "en": "auxiliary verb",
+     "ar": "فعل مساعد",
+     "ex": "Do is an auxiliary verb.",
+     "img": "card_do_auxiliary.svg"
+    },
+    {
+     "en": "survey",
+     "ar": "استبيان",
+     "ex": "We did a class survey.",
+     "img": "tw_1f4ca.svg"
+    }
+   ]
   },
   {
    "id": "g9en_02_05",
@@ -6867,7 +6931,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "abroad",
+     "ar": "في الخارج",
+     "ex": "She studies abroad.",
+     "img": "tw_1f30d.svg"
+    },
+    {
+     "en": "humanitarian",
+     "ar": "إنساني",
+     "ex": "He does humanitarian work.",
+     "img": "tw_1f932.svg"
+    },
+    {
+     "en": "relief",
+     "ar": "إغاثة / راحة",
+     "ex": "The medicine brought relief.",
+     "img": "tw_1fa79.svg"
+    },
+    {
+     "en": "to appoint",
+     "ar": "يعيّن",
+     "ex": "They appointed him as manager.",
+     "img": "tw_1f4cb.svg"
+    },
+    {
+     "en": "metropolis",
+     "ar": "مدينة كبرى",
+     "ex": "Riyadh is a metropolis.",
+     "img": "tw_1f3d9.svg"
+    }
+   ]
   },
   {
    "id": "g9en_08_05",
@@ -7101,7 +7197,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "to investigate",
+     "ar": "يحقق",
+     "ex": "The police investigate the case.",
+     "img": "tw_1f50d.svg"
+    },
+    {
+     "en": "confusion",
+     "ar": "التباس",
+     "ex": "There was confusion about the time.",
+     "img": "tw_2753.svg"
+    },
+    {
+     "en": "to conquer",
+     "ar": "يخضع / يتغلب",
+     "ex": "They conquered the mountain.",
+     "img": "tw_1f3d4.svg"
+    },
+    {
+     "en": "custom",
+     "ar": "عرف",
+     "ex": "It is a custom to visit family at Eid.",
+     "img": "tw_1f3ee.svg"
+    },
+    {
+     "en": "trend",
+     "ar": "اتجاه",
+     "ex": "The trend is changing fast.",
+     "img": "tw_1f4c8.svg"
+    }
+   ]
   },
   {
    "id": "g9en_exp1_01",
@@ -7355,7 +7483,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "endangered",
+     "ar": "مهدد بالانقراض",
+     "ex": "The Arabian leopard is endangered.",
+     "img": "tw_26a0.svg"
+    },
+    {
+     "en": "species",
+     "ar": "نوع من الكائنات",
+     "ex": "This species lives in the desert.",
+     "img": "tw_1f43e.svg"
+    },
+    {
+     "en": "in the wild",
+     "ar": "في الطبيعة",
+     "ex": "Lions live in the wild.",
+     "img": "tw_1f33f.svg"
+    },
+    {
+     "en": "vulnerable",
+     "ar": "معرض للخطر",
+     "ex": "Young animals are vulnerable.",
+     "img": "tw_26a0.svg"
+    },
+    {
+     "en": "habitat",
+     "ar": "الموطن الطبيعي",
+     "ex": "The forest is their habitat.",
+     "img": "tw_1f333.svg"
+    }
+   ]
   },
   {
    "id": "g9isl_17_01",

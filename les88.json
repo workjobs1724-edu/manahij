@@ -4481,7 +4481,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "polite",
+     "ar": "مؤدب",
+     "ex": "Be polite to the guests.",
+     "img": "tw_1f64f.svg"
+    },
+    {
+     "en": "formal",
+     "ar": "رسمي",
+     "ex": "Good morning, Mr. Porter is formal.",
+     "img": "tw_1f3a9.svg"
+    },
+    {
+     "en": "request",
+     "ar": "طلب",
+     "ex": "Can you open the window is a request.",
+     "img": "card_can_you_request.svg"
+    },
+    {
+     "en": "registration form",
+     "ar": "نموذج تسجيل",
+     "ex": "Fill in the registration form.",
+     "img": "tw_1f4dd.svg"
+    },
+    {
+     "en": "arrival date",
+     "ar": "تاريخ الوصول",
+     "ex": "My arrival date is June 3.",
+     "img": "tw_1f4c5.svg"
+    }
+   ]
   },
   {
    "id": "g8en_06_01",
@@ -4728,7 +4760,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "exhibit",
+     "ar": "معروض",
+     "ex": "This exhibit is very old.",
+     "img": "tw_1f5bc.svg"
+    },
+    {
+     "en": "admission",
+     "ar": "سعر الدخول",
+     "ex": "Admission is ten riyals.",
+     "img": "tw_1f39f.svg"
+    },
+    {
+     "en": "discount",
+     "ar": "خصم",
+     "ex": "Students get a discount.",
+     "img": "tw_1f3f7.svg"
+    },
+    {
+     "en": "planetarium",
+     "ar": "قبة فلكية",
+     "ex": "The planetarium shows the stars.",
+     "img": "tw_1f52d.svg"
+    },
+    {
+     "en": "temporary",
+     "ar": "مؤقت",
+     "ex": "It is a temporary job for the summer.",
+     "img": "tw_23f3.svg"
+    }
+   ]
   },
   {
    "id": "g8en_16_01",
@@ -4967,7 +5031,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "experience",
+     "ar": "خبرة",
+     "ex": "He has experience in teaching.",
+     "img": "tw_1f393.svg"
+    },
+    {
+     "en": "hang gliding",
+     "ar": "طيران شراعي",
+     "ex": "Hang gliding looks exciting.",
+     "img": "tw_1fa82.svg"
+    },
+    {
+     "en": "weird",
+     "ar": "غريب جدًا",
+     "ex": "That was a weird dream.",
+     "img": "tw_1f47d.svg"
+    },
+    {
+     "en": "zorse",
+     "ar": "حمار وحشي مهجن",
+     "ex": "A zorse has a zebra mother.",
+     "img": "tw_1f993.svg"
+    },
+    {
+     "en": "cliff hanging",
+     "ar": "تعلق بالصخور",
+     "ex": "Cliff hanging is dangerous.",
+     "img": "tw_1f9d7.svg"
+    }
+   ]
   },
   {
    "id": "g8en_16_exp_03",
@@ -5219,7 +5315,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "shy",
+     "ar": "خجول",
+     "ex": "He is shy with new people.",
+     "img": "tw_1f648.svg"
+    },
+    {
+     "en": "sociable",
+     "ar": "اجتماعي",
+     "ex": "She is sociable and friendly.",
+     "img": "tw_1f465.svg"
+    },
+    {
+     "en": "talent",
+     "ar": "موهبة",
+     "ex": "He has a talent for music.",
+     "img": "tw_1f3bc.svg"
+    },
+    {
+     "en": "drop out",
+     "ar": "يترك الدراسة",
+     "ex": "He dropped out of college.",
+     "img": "tw_1f6aa.svg"
+    },
+    {
+     "en": "agreement",
+     "ar": "اتفاق",
+     "ex": "They reached an agreement.",
+     "img": "tw_1f91d.svg"
+    }
+   ]
   },
   {
    "id": "g8isl_26_56",

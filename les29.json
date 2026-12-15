@@ -5661,7 +5661,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "prescription",
+     "ar": "وصفة طبية",
+     "ex": "The doctor wrote a prescription.",
+     "img": "tw_1f4dd.svg"
+    },
+    {
+     "en": "buffet",
+     "ar": "بوفيه",
+     "ex": "Breakfast is a buffet.",
+     "img": "tw_1f37d.svg"
+    },
+    {
+     "en": "all-you-can-eat",
+     "ar": "مفتوح بلا حد",
+     "ex": "It is an all-you-can-eat restaurant.",
+     "img": "tw_1f374.svg"
+    },
+    {
+     "en": "dessert",
+     "ar": "حلوى",
+     "ex": "We had ice cream for dessert.",
+     "img": "tw_1f370.svg"
+    },
+    {
+     "en": "toast",
+     "ar": "خبز محمص",
+     "ex": "I eat toast for breakfast.",
+     "img": "tw_1f35e.svg"
+    }
+   ]
   },
   {
    "id": "g8isl_09_17",
@@ -7296,7 +7328,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "modal auxiliary",
+     "ar": "فعل مساعد ناقص",
+     "ex": "Must and should are modal auxiliaries.",
+     "img": "card_must_should.svg"
+    },
+    {
+     "en": "law",
+     "ar": "القانون",
+     "ex": "She studies law at university.",
+     "img": "tw_1f4dc.svg"
+    },
+    {
+     "en": "advice",
+     "ar": "نصيحة",
+     "ex": "He gave me good advice.",
+     "img": "card_you_should_advice.svg"
+    },
+    {
+     "en": "adverb of manner",
+     "ar": "ظرف حال",
+     "ex": "Slowly is an adverb of manner.",
+     "img": "card_slowly_how.svg"
+    },
+    {
+     "en": "license",
+     "ar": "رخصة",
+     "ex": "He got his driving license.",
+     "img": "tw_1faaa.svg"
+    }
+   ]
   },
   {
    "id": "g9en_09_06",
@@ -7529,7 +7593,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "vision",
+     "ar": "رؤية",
+     "ex": "Vision 2030 is a plan for the future.",
+     "img": "card_vision_2030_a_plan.svg"
+    },
+    {
+     "en": "resources",
+     "ar": "موارد",
+     "ex": "Oil and water are resources.",
+     "img": "tw_1f48e.svg"
+    },
+    {
+     "en": "entrepreneur",
+     "ar": "رائد أعمال",
+     "ex": "The entrepreneur started a shop.",
+     "img": "tw_1f680.svg"
+    },
+    {
+     "en": "transparent",
+     "ar": "شفاف",
+     "ex": "The rules are clear and transparent.",
+     "img": "tw_1f50d.svg"
+    },
+    {
+     "en": "to privatize",
+     "ar": "يخصخص",
+     "ex": "The company was privatized.",
+     "img": "tw_1f3e2.svg"
+    }
+   ]
   },
   {
    "id": "g9isl_25_02",

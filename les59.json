@@ -4627,7 +4627,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "awesome",
+     "ar": "رائع جدًا",
+     "ex": "That was an awesome match.",
+     "img": "tw_1f929.svg"
+    },
+    {
+     "en": "cage",
+     "ar": "قفص",
+     "ex": "The bird is in a cage.",
+     "img": "tw_1faa4.svg"
+    },
+    {
+     "en": "attract",
+     "ar": "يجذب",
+     "ex": "The park attracts many visitors.",
+     "img": "tw_1f9f2.svg"
+    },
+    {
+     "en": "knock",
+     "ar": "يطرق",
+     "ex": "Knock before you enter.",
+     "img": "tw_1f6aa.svg"
+    },
+    {
+     "en": "frequently",
+     "ar": "بشكل متكرر",
+     "ex": "He frequently visits his grandmother.",
+     "img": "tw_1f501.svg"
+    }
+   ]
   },
   {
    "id": "g8life_08_02",
@@ -6775,7 +6807,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "facility",
+     "ar": "مرفق",
+     "ex": "The mall has many facilities.",
+     "img": "tw_1f3e2.svg"
+    },
+    {
+     "en": "to conquer",
+     "ar": "يخضع / يتغلب",
+     "ex": "They conquered the mountain.",
+     "img": "tw_1f3d4.svg"
+    },
+    {
+     "en": "rapids",
+     "ar": "منحدرات نهرية",
+     "ex": "The rapids are dangerous.",
+     "img": "tw_1f30a.svg"
+    },
+    {
+     "en": "soaked",
+     "ar": "مبلل تمامًا",
+     "ex": "We were soaked after the rain.",
+     "img": "tw_1f4a7.svg"
+    },
+    {
+     "en": "accomplishment",
+     "ar": "إنجاز",
+     "ex": "Finishing the project was a big accomplishment.",
+     "img": "tw_1f3c6.svg"
+    }
+   ]
   },
   {
    "id": "g9isl_01_02",

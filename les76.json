@@ -219,7 +219,57 @@
    "accent": "#c26a12",
    "pptx": "",
    "term": 2,
-   "term_basis": "src"
+   "term_basis": "src",
+   "words": [
+    {
+     "en": "apple",
+     "ar": "تفاحة",
+     "ex": "I eat an apple every day.",
+     "img": "tw_1f34e.svg"
+    },
+    {
+     "en": "pizza",
+     "ar": "بيتزا",
+     "ex": "We eat pizza on Friday.",
+     "img": "tw_1f355.svg"
+    },
+    {
+     "en": "salad",
+     "ar": "سلطة",
+     "ex": "The salad has tomatoes.",
+     "img": "tw_1f957.svg"
+    },
+    {
+     "en": "soup",
+     "ar": "شوربة",
+     "ex": "The soup is hot.",
+     "img": "tw_1f372.svg"
+    },
+    {
+     "en": "orange",
+     "ar": "برتقالة",
+     "ex": "The orange is orange.",
+     "img": "tw_1f7e7.svg"
+    },
+    {
+     "en": "rice",
+     "ar": "أرز",
+     "ex": "We eat rice with lunch.",
+     "img": "tw_1f35a.svg"
+    },
+    {
+     "en": "sandwich",
+     "ar": "ساندويتش",
+     "ex": "I have a cheese sandwich.",
+     "img": "tw_1f96a.svg"
+    },
+    {
+     "en": "kabsa",
+     "ar": "كبسة",
+     "ex": "Kabsa is a famous Saudi dish.",
+     "img": "tw_1f35b.svg"
+    }
+   ]
   },
   {
    "id": "g1ma_12_08",
@@ -7297,7 +7347,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "count noun",
+     "ar": "اسم معدود",
+     "ex": "Two carrots uses a count noun.",
+     "img": "card_two_carrots_countable.svg"
+    },
+    {
+     "en": "noncount noun",
+     "ar": "اسم غير معدود",
+     "ex": "Rice and tea are noncount nouns.",
+     "img": "card_rice_uncountable.svg"
+    },
+    {
+     "en": "partitive",
+     "ar": "كلمة كمية",
+     "ex": "A cup of is a partitive.",
+     "img": "card_a_cup_of_amount.svg"
+    },
+    {
+     "en": "preference",
+     "ar": "تفضيل",
+     "ex": "My preference is tea.",
+     "img": "tw_2764.svg"
+    },
+    {
+     "en": "delivery",
+     "ar": "توصيل",
+     "ex": "Delivery takes thirty minutes.",
+     "img": "tw_1f6f5.svg"
+    }
+   ]
   },
   {
    "id": "g8life_05_02",
@@ -8343,7 +8425,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "volcano",
+     "ar": "بركان",
+     "ex": "The volcano erupted.",
+     "img": "tw_1f30b.svg"
+    },
+    {
+     "en": "mistaken identity",
+     "ar": "التباس في الهوية",
+     "ex": "It was a case of mistaken identity.",
+     "img": "tw_1f3ad.svg"
+    },
+    {
+     "en": "misunderstanding",
+     "ar": "سوء فهم",
+     "ex": "We had a small misunderstanding.",
+     "img": "tw_1f4ac.svg"
+    },
+    {
+     "en": "quiz",
+     "ar": "اختبار قصير",
+     "ex": "We had a quiz on unit 7.",
+     "img": "tw_1f4dd.svg"
+    },
+    {
+     "en": "to confirm",
+     "ar": "يؤكد",
+     "ex": "Please confirm the time.",
+     "img": "tw_2705.svg"
+    }
+   ]
   },
   {
    "id": "g9en_exp3_02",
@@ -8579,7 +8693,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "aptitude",
+     "ar": "قدرة طبيعية",
+     "ex": "She has an aptitude for maths.",
+     "img": "tw_1f9e0.svg"
+    },
+    {
+     "en": "beneficial",
+     "ar": "مفيد",
+     "ex": "Walking is beneficial for health.",
+     "img": "tw_2795.svg"
+    },
+    {
+     "en": "to assess",
+     "ar": "يقيّم",
+     "ex": "The teacher assesses our work.",
+     "img": "tw_1f4ca.svg"
+    },
+    {
+     "en": "average",
+     "ar": "متوسط",
+     "ex": "His mark is above average.",
+     "img": "tw_1f4c8.svg"
+    },
+    {
+     "en": "concept",
+     "ar": "مفهوم",
+     "ex": "The concept is easy to explain.",
+     "img": "tw_1f4a1.svg"
+    }
+   ]
   },
   {
    "id": "g9en_exp3_03",
@@ -8823,7 +8969,39 @@
    },
    "accent": "#7c3aed",
    "pptx": "",
-   "term_basis": "declared"
+   "term_basis": "declared",
+   "words": [
+    {
+     "en": "rewarding",
+     "ar": "مُجزٍ",
+     "ex": "Teaching is a rewarding job.",
+     "img": "tw_1f49a.svg"
+    },
+    {
+     "en": "to obtain",
+     "ar": "يحصل على",
+     "ex": "She obtained a good job.",
+     "img": "tw_1f3af.svg"
+    },
+    {
+     "en": "qualifications",
+     "ar": "مؤهلات",
+     "ex": "He has good qualifications.",
+     "img": "tw_1f4dc.svg"
+    },
+    {
+     "en": "salary",
+     "ar": "راتب",
+     "ex": "He earns a good salary.",
+     "img": "tw_1f4b5.svg"
+    },
+    {
+     "en": "guidance",
+     "ar": "إرشاد",
+     "ex": "The teacher gives guidance.",
+     "img": "tw_1f9ed.svg"
+    }
+   ]
   },
   {
    "id": "g9math_06_03",
