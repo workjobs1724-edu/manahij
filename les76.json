@@ -6442,6 +6442,26 @@
      ],
      "lvl": "سهل",
      "hint": "He's going to ..."
+    },
+    {
+     "t": "tf",
+     "q": "«pack» means: a long cloth for your neck.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "What does «pack» mean?",
+     "o": [
+      "to ask someone questions and write the answers",
+      "a land like Saudi Arabia",
+      "a big town like Riyadh",
+      "to put things in a bag for a trip"
+     ],
+     "a": 3,
+     "lvl": "متوسط",
+     "hint": ""
     }
    ],
    "exit": [

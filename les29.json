@@ -3836,6 +3836,26 @@
      ],
      "lvl": "سهل",
      "hint": "Question word first."
+    },
+    {
+     "t": "tf",
+     "q": "«prefer» means: very interesting.",
+     "a": 0,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "What does «prefer» mean?",
+     "o": [
+      "to ask someone questions and write the answers",
+      "a land like Saudi Arabia",
+      "a big town like Riyadh",
+      "to like one thing more than another"
+     ],
+     "a": 3,
+     "lvl": "متوسط",
+     "hint": ""
     }
    ],
    "exit": [
@@ -7019,6 +7039,26 @@
       "العسكرية"
      ],
      "a": 2,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "tf",
+     "q": "«درع الجزيرة» تعني: قوة عسكرية موحدة للتدخل السريع.",
+     "a": 1,
+     "lvl": "متوسط",
+     "hint": ""
+    },
+    {
+     "t": "mc",
+     "q": "ما معنى «درع الجزيرة»؟",
+     "o": [
+      "العام الذي بايع فيه الناس معاوية بن أبي سفيان بعد تنازل الحسن",
+      "قوة عسكرية موحدة للتدخل السريع",
+      "ديوان أنشأه معاوية لختم رسائل الخليفة وحفظ نسخة منها منعًا للتزوير",
+      "حملات رتبها معاوية على بلاد الروم"
+     ],
+     "a": 1,
      "lvl": "متوسط",
      "hint": ""
     }
