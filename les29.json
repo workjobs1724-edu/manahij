@@ -1060,7 +1060,8 @@
      "q": "ابتاع أبو بكر ______ استعدادًا للهجرة واعتنى بهما.",
      "a": "راحلتين",
      "acc": [
-      "الراحلتين"
+      "الراحلتين",
+      "راحلتين"
      ],
      "lvl": "سهل",
      "hint": "كان يعلفهما صباح مساء."
@@ -1083,7 +1084,8 @@
      "q": "وصف أبو بكر في الغار بأنه ______ اثنين.",
      "a": "ثاني",
      "acc": [
-      "ثاني اثنين"
+      "ثاني اثنين",
+      "ثاني"
      ],
      "lvl": "سهل",
      "hint": "ورد في سورة التوبة."
@@ -1351,7 +1353,8 @@
      "q": "اسم الآلة اسم مشتق يدل على ______ التي يؤدى بها الفعل.",
      "a": "الأداة",
      "acc": [
-      "الاداة"
+      "الاداة",
+      "الأداة"
      ],
      "lvl": "سهل",
      "hint": "كالمفتاح والمنشار."
@@ -1375,7 +1378,8 @@
      "a": "جامد",
      "acc": [
       "جامدا",
-      "سماعي"
+      "سماعي",
+      "جامد"
      ],
      "lvl": "متوسط",
      "hint": "كسكين وقلم."
@@ -2573,7 +2577,8 @@
      "acc": [
       "٣",
       "ثلاثة",
-      "3"
+      "3",
+      "ثلاث"
      ],
      "lvl": "سهل",
      "hint": ""
@@ -3786,7 +3791,8 @@
      "q": "The math teacher explains things ____.",
      "a": "clearly",
      "acc": [
-      "clear"
+      "clear",
+      "clearly"
      ],
      "lvl": "متوسط",
      "hint": "adverb."
@@ -3818,7 +3824,8 @@
      "q": "I ____ history to science. I like it more.",
      "a": "prefer",
      "acc": [
-      "Prefer"
+      "Prefer",
+      "prefer"
      ],
      "lvl": "متوسط",
      "hint": "like more."
@@ -3894,7 +3901,8 @@
      "q": "Faris loves the ____ in science class.",
      "a": "experiments",
      "acc": [
-      "experiment"
+      "experiment",
+      "experiments"
      ],
      "lvl": "سهل",
      "hint": "Science activities."
@@ -5112,7 +5120,8 @@
      "a": "١٫٢٥",
      "acc": [
       "1.25",
-      "١,٢٥"
+      "١,٢٥",
+      "١٫٢٥"
      ],
      "lvl": "متوسط",
      "hint": "اقسم على ١٠٠٠."
@@ -5646,7 +5655,8 @@
      "q": "A prescription is the doctor's paper for ____.",
      "a": "medicine",
      "acc": [
-      "Medicine"
+      "Medicine",
+      "medicine"
      ],
      "lvl": "متوسط",
      "hint": "From the doctor."
@@ -7232,7 +7242,8 @@
      "q": "He drives ____.(careful)",
      "a": "carefully",
      "acc": [
-      "Carefully"
+      "Carefully",
+      "carefully"
      ],
      "lvl": "سهل",
      "hint": "Double the l."
@@ -7290,7 +7301,8 @@
      "q": "Badr drives ____.(aggressive)",
      "a": "aggressively",
      "acc": [
-      "Aggressively"
+      "Aggressively",
+      "aggressively"
      ],
      "lvl": "متوسط",
      "hint": "Add -ly."
@@ -7322,7 +7334,8 @@
      "q": "Saeed plays really ____.(good)",
      "a": "well",
      "acc": [
-      "Well"
+      "Well",
+      "well"
      ],
      "lvl": "متوسط",
      "hint": "good → well."
@@ -7496,7 +7509,8 @@
      "q": "Culture projects will create libraries, galleries, and ____.",
      "a": "museums",
      "acc": [
-      "Museums"
+      "Museums",
+      "museums"
      ],
      "lvl": "سهل",
      "hint": "And events."
@@ -7554,7 +7568,8 @@
      "q": "The economy will offer equal ____ for all citizens.",
      "a": "opportunities",
      "acc": [
-      "Opportunities"
+      "Opportunities",
+      "opportunities"
      ],
      "lvl": "متوسط",
      "hint": "Through education."
@@ -7586,7 +7601,8 @@
      "q": "The business environment will be renewed to attract ____.",
      "a": "entrepreneurs",
      "acc": [
-      "Entrepreneurs"
+      "Entrepreneurs",
+      "entrepreneurs"
      ],
      "lvl": "متوسط",
      "hint": "People who start businesses."
