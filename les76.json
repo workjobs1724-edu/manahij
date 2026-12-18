@@ -3622,7 +3622,8 @@
      "a": "مجموع",
      "acc": [
       "جمع",
-      "مجموع عدد"
+      "مجموع عدد",
+      "مجموع"
      ],
      "lvl": "سهل",
      "hint": ""
@@ -5511,7 +5512,8 @@
      "q": "____ Red Sea (article)",
      "a": "The",
      "acc": [
-      "the"
+      "the",
+      "The"
      ],
      "lvl": "متوسط",
      "hint": "A sea."
@@ -5549,7 +5551,8 @@
      "q": "____ Nile is in Egypt.",
      "a": "The",
      "acc": [
-      "the"
+      "the",
+      "The"
      ],
      "lvl": "متوسط",
      "hint": "A river."
@@ -5603,7 +5606,8 @@
      "q": "He is in Dubai on ____. (work trip)",
      "a": "business",
      "acc": [
-      "Business"
+      "Business",
+      "business"
      ],
      "lvl": "متوسط",
      "hint": "No the here."
@@ -5835,7 +5839,8 @@
      "q": "I ____ have a sister. (short form of do not)",
      "a": "don't",
      "acc": [
-      "do not"
+      "do not",
+      "don't"
      ],
      "lvl": "سهل",
      "hint": "Contraction."
@@ -5845,7 +5850,8 @@
      "q": "Qassim's parents are Adel and ____.",
      "a": "Sahar",
      "acc": [
-      "sahar"
+      "sahar",
+      "Sahar"
      ],
      "lvl": "متوسط",
      "hint": "His mother."
@@ -6103,7 +6109,8 @@
      "q": "Faisal is quite ____ intelligent student.",
      "a": "an",
      "acc": [
-      "a"
+      "a",
+      "an"
      ],
      "lvl": "متوسط",
      "hint": "quite + an before singular noun."
@@ -6140,7 +6147,9 @@
      "t": "fill",
      "q": "Ali is an ____ active student.",
      "a": "extremely",
-     "acc": [],
+     "acc": [
+      "extremely"
+     ],
      "lvl": "سهل",
      "hint": "Intensifier adverb."
     },
@@ -6206,7 +6215,8 @@
      "q": "Football is a very ____ sport.",
      "a": "exciting",
      "acc": [
-      "excited"
+      "excited",
+      "exciting"
      ],
      "lvl": "متوسط",
      "hint": "The sport causes the feeling."
@@ -6392,7 +6402,8 @@
      "q": "Don't forget your ____!",
      "a": "sunglasses",
      "acc": [
-      "Sunglasses"
+      "Sunglasses",
+      "sunglasses"
      ],
      "lvl": "سهل",
      "hint": "For your eyes."
@@ -6424,7 +6435,8 @@
      "q": "You must be ____!",
      "a": "joking",
      "acc": [
-      "Joking"
+      "Joking",
+      "joking"
      ],
      "lvl": "متوسط",
      "hint": "Not serious."
@@ -6488,7 +6500,8 @@
      "a": "sweaters",
      "acc": [
       "Sweaters",
-      "sweater"
+      "sweater",
+      "sweaters"
      ],
      "lvl": "سهل",
      "hint": "Warm tops."
@@ -7335,7 +7348,8 @@
      "q": "Would you like ____ coffee? Yes, please. Two cups.",
      "a": "some",
      "acc": [
-      "Some"
+      "Some",
+      "some"
      ],
      "lvl": "متوسط",
      "hint": "An offer."
@@ -7360,7 +7374,8 @@
      "q": "A bottle ____ juice.",
      "a": "of",
      "acc": [
-      "Of"
+      "Of",
+      "of"
      ],
      "lvl": "سهل",
      "hint": "Partitive."
@@ -8335,7 +8350,8 @@
      "q": "____ invented the printing press.",
      "a": "Gutenberg",
      "acc": [
-      "gutenberg"
+      "gutenberg",
+      "Gutenberg"
      ],
      "lvl": "متوسط",
      "hint": "Not da Vinci."
@@ -8393,7 +8409,8 @@
      "q": "We haven't met before, ____ we?",
      "a": "have",
      "acc": [
-      "Have"
+      "Have",
+      "have"
      ],
      "lvl": "متوسط",
      "hint": "Present perfect tag."
@@ -8425,7 +8442,8 @@
      "q": "A game of questions is a ____.",
      "a": "quiz",
      "acc": [
-      "Quiz"
+      "Quiz",
+      "quiz"
      ],
      "lvl": "سهل",
      "hint": "Play with a partner."
@@ -8605,7 +8623,8 @@
      "q": "Aptitude is something you are ____ with.",
      "a": "born",
      "acc": [
-      "Born"
+      "Born",
+      "born"
      ],
      "lvl": "متوسط",
      "hint": "A natural talent."
@@ -8663,7 +8682,8 @@
      "q": "Career tests assess logical reasoning and spatial ____.",
      "a": "awareness",
      "acc": [
-      "Awareness"
+      "Awareness",
+      "awareness"
      ],
      "lvl": "متوسط",
      "hint": "Common testing areas."
@@ -8695,7 +8715,8 @@
      "q": "To assess means to measure value, importance, or ____.",
      "a": "size",
      "acc": [
-      "Size"
+      "Size",
+      "size"
      ],
      "lvl": "متوسط",
      "hint": "Vocabulary."
@@ -8878,7 +8899,8 @@
      "q": "A salary is regular ____ for work.",
      "a": "payment",
      "acc": [
-      "Payment"
+      "Payment",
+      "payment"
      ],
      "lvl": "سهل",
      "hint": "Your pay."
@@ -8936,7 +8958,8 @@
      "q": "If you attend university, you'll obtain a ____.",
      "a": "degree",
      "acc": [
-      "Degree"
+      "Degree",
+      "degree"
      ],
      "lvl": "سهل",
      "hint": "Qualifications."
@@ -8968,7 +8991,8 @@
      "q": "Please give me some ____. Help me choose the right path.",
      "a": "guidance",
      "acc": [
-      "Guidance"
+      "Guidance",
+      "guidance"
      ],
      "lvl": "متوسط",
      "hint": "Advice."
