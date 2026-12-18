@@ -1,24 +1,1182 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e6b4a">
-<title>المناهج التفاعلية</title>
-<meta name="description" content="المناهج التفاعلية: شرح مبسّط واختبارات وألعاب وتجارب لكل درس. إشراف: المشرف الأكاديمي محمد مصباح">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نماذج تدريب — غير رسمية | الرابع والخامس الابتدائي</title>
+<meta name="description" content="نماذج تدريب غير رسمية للصفين الرابع والخامس الابتدائي، الفصل الدراسي الأول — إعداد موقع المناهج التفاعلية.">
 <style>
-html,body{margin:0;height:100%;background:#0e6b4a;overflow:hidden}
-iframe{position:fixed;inset:0;width:100%;height:100%;height:100dvh;border:0;background:#f6f1e6}
+:root{--acc:#0e6b4a;--acc2:#084d35;--ink:#1f2a26;--muted:#5d6b64;--line:#dfe6e1;--bg:#f4f7f2;--card:#ffffff;--en:#2056a8;--soc:#a3542a;--navy:#16305a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Tajawal","Cairo","Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.75;-webkit-text-size-adjust:100%}
+header{background:var(--navy);color:#fff;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .brand{font-weight:800;font-size:19px}
+header .sub{font-size:12.5px;opacity:.85;font-weight:400}
+.wrap{max-width:900px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:23px;margin:6px 0 4px;color:var(--acc2)}
+.meta{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.notice{background:#fff8e6;border:1px solid #f0d9a8;border-radius:14px;padding:13px 15px;font-size:13.8px;color:#6b5520;margin:0 0 20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:700;color:var(--acc2);text-decoration:none}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.grade{margin:0 0 34px;padding:0 0 6px}
+.grade>.gtitle{font-size:20px;margin:0 0 16px;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--acc2);display:inline-block}
+.group{margin:0 0 26px}
+.group h2{font-size:17.5px;margin:0 0 12px;padding-inline-start:11px;border-inline-start:4px solid var(--c,var(--acc));color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 1px 2px rgba(20,40,30,.05)}
+.card .t{font-weight:800;font-size:16.5px;margin:0 0 3px}
+.card .s{color:var(--muted);font-size:13px;margin:0 0 13px}
+.btns{display:flex;gap:9px;flex-wrap:wrap}
+.btn{display:inline-block;padding:9px 17px;border-radius:999px;font-weight:700;font-size:13.5px;text-decoration:none;line-height:1.4}
+.pdf{background:var(--c,var(--acc));color:#fff}
+.doc{background:#eef3ef;color:var(--acc2);border:1px solid #cfe0d6}
+.btn:active{transform:translateY(1px)}
+footer{border-top:1px solid var(--line);margin-top:8px;padding-top:16px;color:var(--muted);font-size:13px}
+footer b{color:var(--ink)}
+@media(max-width:420px){h1{font-size:20px}header{padding:12px 14px}header .brand{font-size:17px}}
 </style>
 </head>
 <body>
-<iframe id="app" title="المناهج التفاعلية" allow="autoplay; fullscreen; clipboard-write" allowfullscreen></iframe>
-<noscript><p style="color:#fff;padding:20px"><a style="color:#fff" href="https://script.google.com/macros/s/AKfycbxD_6P0ilMShSwfe2zE8eGUZMGBxkK8BUvnf5jHPK-nsQOaQ1L0T7952byDKAyf4RtZ/exec">افتح المناهج التفاعلية</a></p></noscript>
-<script>
-(function(){
-  var BASE="https://script.google.com/macros/s/AKfycbxD_6P0ilMShSwfe2zE8eGUZMGBxkK8BUvnf5jHPK-nsQOaQ1L0T7952byDKAyf4RtZ/exec";
-  document.getElementById("app").src = BASE + location.search + location.hash;
-})();
-</script>
+<header>
+  <div>
+    <div class="brand">المناهج التفاعلية</div>
+    <div class="sub">إشراف: المشرف الأكاديمي محمد مصباح</div>
+  </div>
+</header>
+<div class="wrap">
+  <h1>نماذج تدريب — غير رسمية</h1>
+  <nav class="chips">
+    <a class="chip on" href="#g1">أول ابتدائي</a>
+    <a class="chip" href="#g2">ثاني ابتدائي</a>
+    <a class="chip" href="#g4">رابع ابتدائي</a>
+    <a class="chip" href="#g5">خامس ابتدائي</a>
+    <a class="chip" href="#g6">سادس ابتدائي</a>
+    <a class="chip" href="#g7">أول متوسط</a>
+    <a class="chip" href="#g8">ثاني متوسط</a>
+    <a class="chip" href="#g9">ثالث متوسط</a>
+  </nav>
+
+  <section class="grade" id="g1">
+  <h2 class="gtitle">أول ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g1-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g1-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g2">
+  <h2 class="gtitle">ثاني ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g2-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g2-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g4">
+  <h2 class="gtitle">رابع ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الاجتماعيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-ss-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-ss-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-ss-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-ss-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g5">
+  <h2 class="gtitle">خامس ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الاجتماعيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-soc-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-soc-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-soc-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-soc-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g5-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g5-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g6">
+  <h2 class="gtitle">سادس ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الدراسات الاجتماعية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-ss-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-ss-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-ss-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-ss-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g6-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g6-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g7">
+  <h2 class="gtitle">أول متوسط — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الدراسات الاجتماعية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-so-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-so-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-so-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-so-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g7-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g7-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g8">
+  <h2 class="gtitle">ثاني متوسط — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الدراسات الاجتماعية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-so-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-so-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-so-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-so-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g8-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g8-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <section class="grade" id="g9">
+  <h2 class="gtitle">ثالث متوسط — الفصل الأول</h2>
+
+  <section class="group" style="--c:#7b4b2a">
+    <h2>لغتي</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-ar-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-ar-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-ar-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-ar-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e7a6b">
+    <h2>التربية الإسلامية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-isl-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-isl-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-isl-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-isl-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#0e6b4a">
+    <h2>العلوم</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-sci-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-sci-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-sci-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-sci-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#a3542a">
+    <h2>الدراسات الاجتماعية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-so-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-so-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-so-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-so-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#b03a48">
+    <h2>المهارات الحياتية والأسرية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-life-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-life-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-life-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-life-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" style="--c:#2056a8">
+    <h2>English — اللغة الإنجليزية</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-eng-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-eng-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g9-eng-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g9-eng-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <footer>إعداد: <b>المشرف الأكاديمي محمد مصباح</b> — للتدريب والمراجعة فقط. مفتاح التصحيح يُطلب من المعلم.</footer>
+</div>
 </body>
 </html>
