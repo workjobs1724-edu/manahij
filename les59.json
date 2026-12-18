@@ -1774,7 +1774,8 @@
      "q": "Paul worked in the morning. worked = sound ____.",
      "a": "/t/",
      "acc": [
-      "t"
+      "t",
+      "/t/"
      ],
      "lvl": "متوسط",
      "hint": "After k: /t/."
@@ -1806,7 +1807,8 @@
      "q": "Alan studied French. studied = sound ____.",
      "a": "/d/",
      "acc": [
-      "d"
+      "d",
+      "/d/"
      ],
      "lvl": "متوسط",
      "hint": "study - studied."
@@ -1865,7 +1867,8 @@
      "a": "/ɪd/",
      "acc": [
       "id",
-      "ed"
+      "ed",
+      "/ɪd/"
      ],
      "lvl": "متوسط",
      "hint": "need + ed."
@@ -4634,7 +4637,8 @@
      "q": "Gansbaai is the Afrikaans word that means ____ bay.",
      "a": "goose",
      "acc": [
-      "Goose"
+      "Goose",
+      "goose"
      ],
      "lvl": "متوسط",
      "hint": "From the text."
@@ -6717,7 +6721,8 @@
      "q": "The Futaleufu River offers 40 miles of white-water ____.",
      "a": "rafting",
      "acc": [
-      "Rafting"
+      "Rafting",
+      "rafting"
      ],
      "lvl": "سهل",
      "hint": "In Chile."
@@ -6775,7 +6780,8 @@
      "q": "Patagonia's glacial lakes are connected by hundreds of kilometers of ____.",
      "a": "rivers",
      "acc": [
-      "Rivers"
+      "Rivers",
+      "rivers"
      ],
      "lvl": "متوسط",
      "hint": "The best-kept secret."
@@ -6807,7 +6813,8 @@
      "q": "Conquer your ____ and enjoy the view.",
      "a": "fear",
      "acc": [
-      "Fear"
+      "Fear",
+      "fear"
      ],
      "lvl": "متوسط",
      "hint": "Overcome it."
