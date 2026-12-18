@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>نماذج تدريب — غير رسمية | الصف الخامس الابتدائي</title>
-<meta name="description" content="نماذج تدريب غير رسمية للصف الخامس الابتدائي، الفصل الدراسي الأول: إنجليزي واجتماعيات — إعداد موقع المناهج التفاعلية.">
+<title>نماذج تدريب — غير رسمية | الرابع والخامس الابتدائي</title>
+<meta name="description" content="نماذج تدريب غير رسمية للصفين الرابع والخامس الابتدائي، الفصل الدراسي الأول — إعداد موقع المناهج التفاعلية.">
 <style>
 :root{--acc:#0e6b4a;--acc2:#084d35;--ink:#1f2a26;--muted:#5d6b64;--line:#dfe6e1;--bg:#f4f7f2;--card:#ffffff;--en:#2056a8;--soc:#a3542a;--navy:#16305a}
 *{box-sizing:border-box}
@@ -17,6 +17,11 @@ header .sub{font-size:12.5px;opacity:.85;font-weight:400}
 h1{font-size:23px;margin:6px 0 4px;color:var(--acc2)}
 .meta{color:var(--muted);font-size:14.5px;margin:0 0 14px}
 .notice{background:#fff8e6;border:1px solid #f0d9a8;border-radius:14px;padding:13px 15px;font-size:13.8px;color:#6b5520;margin:0 0 20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:700;color:var(--acc2);text-decoration:none}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.grade{margin:0 0 34px;padding:0 0 6px}
+.grade>.gtitle{font-size:20px;margin:0 0 16px;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--acc2);display:inline-block}
 .group{margin:0 0 26px}
 .group h2{font-size:17.5px;margin:0 0 12px;padding-inline-start:11px;border-inline-start:4px solid var(--c,var(--acc));color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
@@ -42,8 +47,40 @@ footer b{color:var(--ink)}
 </header>
 <div class="wrap">
   <h1>نماذج تدريب — غير رسمية</h1>
-  <p class="meta">الصف الخامس الابتدائي — الفصل الدراسي الأول</p>
+  <nav class="chips">
+    <a class="chip on" href="#g4">رابع ابتدائي</a>
+    <a class="chip" href="#g5">خامس ابتدائي</a>
+  </nav>
   <p class="notice">نماذج من إعداد الموقع للتدريب والمراجعة، مبنية على دروسنا المنشورة في هذا الفصل فقط. ليست من وزارة التعليم وليست مقياسًا رسميًا؛ الدرجة والزمن المكتوبان على الورقة محاكاة. مفتاح التصحيح لا يُنشر على الموقع — يُطلب من المعلم.</p>
+
+  <section class="grade" id="g4">
+  <h2 class="gtitle">رابع ابتدائي — الفصل الأول</h2>
+
+  <section class="group" style="--c:#8a4fa3">
+    <h2>الرياضيات</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="t">النموذج أ</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-math-t1-practice-A.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-math-t1-practice-A.docx">Word</a>
+        </div>
+      </div>
+      <div class="card">
+        <p class="t">النموذج ب</p>
+        <p class="s">٣ صفحات · ٤٠ درجة (محاكاة)</p>
+        <div class="btns">
+          <a class="btn pdf" href="g4-math-t1-practice-B.pdf" target="_blank" rel="noopener">PDF</a>
+          <a class="btn doc" href="g4-math-t1-practice-B.docx">Word</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </section>
+
+  <section class="grade" id="g5">
+  <h2 class="gtitle">خامس ابتدائي — الفصل الأول</h2>
 
   <section class="group" style="--c:#7b4b2a">
     <h2>لغتي</h2>
@@ -197,6 +234,8 @@ footer b{color:var(--ink)}
         </div>
       </div>
     </div>
+  </section>
+
   </section>
 
   <footer>إعداد: <b>المشرف الأكاديمي محمد مصباح</b> — للتدريب والمراجعة فقط. مفتاح التصحيح يُطلب من المعلم.</footer>
