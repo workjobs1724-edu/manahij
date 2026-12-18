@@ -6109,7 +6109,6 @@
      "q": "Faisal is quite ____ intelligent student.",
      "a": "an",
      "acc": [
-      "a",
       "an"
      ],
      "lvl": "متوسط",
@@ -6215,7 +6214,6 @@
      "q": "Football is a very ____ sport.",
      "a": "exciting",
      "acc": [
-      "excited",
       "exciting"
      ],
      "lvl": "متوسط",
