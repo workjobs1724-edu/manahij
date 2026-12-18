@@ -3230,7 +3230,8 @@
      "q": "The park is ____ in the spring than in the winter. (beautiful)",
      "a": "more beautiful",
      "acc": [
-      "More beautiful"
+      "More beautiful",
+      "more beautiful"
      ],
      "lvl": "متوسط",
      "hint": "Long adjective."
@@ -4888,7 +4889,8 @@
      "q": "You're going to have the ____ of your life!",
      "a": "time",
      "acc": [
-      "Time"
+      "Time",
+      "time"
      ],
      "lvl": "متوسط",
      "hint": "From the ad."
@@ -4901,7 +4903,8 @@
      "a": "nature",
      "acc": [
       "Nature",
-      "the environment"
+      "the environment",
+      "nature"
      ],
      "lvl": "متوسط",
      "hint": "Eco."
@@ -6519,7 +6522,8 @@
      "q": "Neither of them ____ a math teacher.",
      "a": "is",
      "acc": [
-      "Is"
+      "Is",
+      "is"
      ],
      "lvl": "متوسط",
      "hint": "Singular verb with neither."
@@ -6577,7 +6581,8 @@
      "q": "They can ____ speak English.",
      "a": "all",
      "acc": [
-      "All"
+      "All",
+      "all"
      ],
      "lvl": "سهل",
      "hint": "After the auxiliary can."
@@ -6609,7 +6614,8 @@
      "q": "____ of them are vegetarians. (not any of the three)",
      "a": "None",
      "acc": [
-      "none"
+      "none",
+      "None"
      ],
      "lvl": "متوسط",
      "hint": "Three people: Noura, Maha, Badria."
@@ -6852,7 +6858,8 @@
      "q": "He founded the King Salman Humanitarian Aid and ____ Centre.",
      "a": "Relief",
      "acc": [
-      "relief"
+      "relief",
+      "Relief"
      ],
      "lvl": "متوسط",
      "hint": "For global aid."
@@ -6884,7 +6891,8 @@
      "q": "A big city is a ____.",
      "a": "metropolis",
      "acc": [
-      "Metropolis"
+      "Metropolis",
+      "metropolis"
      ],
      "lvl": "سهل",
      "hint": "Riyadh today."
@@ -7059,7 +7067,8 @@
      "q": "In England, people stand on the ____ on escalators.",
      "a": "right",
      "acc": [
-      "Right"
+      "Right",
+      "right"
      ],
      "lvl": "متوسط",
      "hint": "So hurriers pass on the left."
@@ -7117,7 +7126,8 @@
      "q": "Sweden changed its laws in ____.",
      "a": "1967",
      "acc": [
-      "nineteen sixty-seven"
+      "nineteen sixty-seven",
+      "1967"
      ],
      "lvl": "متوسط",
      "hint": "Now they drive on the right."
@@ -7149,7 +7159,8 @@
      "q": "Wagon drivers held a ____ in the right hand.",
      "a": "whip",
      "acc": [
-      "Whip"
+      "Whip",
+      "whip"
      ],
      "lvl": "متوسط",
      "hint": "To control the horses."
@@ -7346,7 +7357,8 @@
      "q": "Bamboo shoots and leaves account for 99 percent of a panda's ____.",
      "a": "diet",
      "acc": [
-      "Diet"
+      "Diet",
+      "diet"
      ],
      "lvl": "متوسط",
      "hint": "What it eats."
@@ -7437,7 +7449,8 @@
      "q": "An animal in danger of disappearing forever is an ____ species.",
      "a": "endangered",
      "acc": [
-      "Endangered"
+      "Endangered",
+      "endangered"
      ],
      "lvl": "سهل",
      "hint": "Like the Siberian tiger."
