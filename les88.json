@@ -2136,7 +2136,8 @@
      "q": "التقدير بتثبيت الرقم في المنزلة اليسرى واعتبار الباقي أصفارًا يسمى التقدير للحد ______.",
      "a": "الأدنى",
      "acc": [
-      "أدنى"
+      "أدنى",
+      "الأدنى"
      ],
      "lvl": "سهل",
      "hint": ""
@@ -2714,7 +2715,8 @@
      "q": "Families care for their children and for the ____ of the country.",
      "a": "future",
      "acc": [
-      "Future"
+      "Future",
+      "future"
      ],
      "lvl": "متوسط",
      "hint": "Tomorrow."
@@ -2739,7 +2741,8 @@
      "q": "A word that means benefits is ____.",
      "a": "assets",
      "acc": [
-      "Assets"
+      "Assets",
+      "assets"
      ],
      "lvl": "متوسط",
      "hint": "Saudi Arabia has many."
@@ -4382,7 +4385,8 @@
      "q": "____ I see your passport, please?",
      "a": "May",
      "acc": [
-      "may"
+      "may",
+      "May"
      ],
      "lvl": "متوسط",
      "hint": "The most polite."
@@ -4466,7 +4470,8 @@
      "q": "I'd like to make a ____.",
      "a": "reservation",
      "acc": [
-      "Reservation"
+      "Reservation",
+      "reservation"
      ],
      "lvl": "متوسط",
      "hint": "A booking."
@@ -4715,7 +4720,8 @@
      "q": "The World of Miro is a ____ exhibit. (for a limited time)",
      "a": "temporary",
      "acc": [
-      "Temporary"
+      "Temporary",
+      "temporary"
      ],
      "lvl": "متوسط",
      "hint": "Not permanent."
@@ -4745,7 +4751,8 @@
      "q": "The price to enter a museum is the ____.",
      "a": "admission",
      "acc": [
-      "Admission"
+      "Admission",
+      "admission"
      ],
      "lvl": "متوسط",
      "hint": "The entry price."
@@ -5004,7 +5011,8 @@
      "acc": [
       "Weird",
       "strange",
-      "unusual"
+      "unusual",
+      "weird"
      ],
      "lvl": "متوسط",
      "hint": "Strange."
@@ -5016,7 +5024,8 @@
      "q": "A zorse is half zebra, half ____.",
      "a": "horse",
      "acc": [
-      "Horse"
+      "Horse",
+      "horse"
      ],
      "lvl": "سهل",
      "hint": "From the text."
@@ -5288,7 +5297,8 @@
      "q": "Gates uses his money to improve people's lives through the Bill and Melinda Gates ____.",
      "a": "Foundation",
      "acc": [
-      "foundation"
+      "foundation",
+      "Foundation"
      ],
      "lvl": "متوسط",
      "hint": "From the text."
@@ -5300,7 +5310,8 @@
      "q": "In 1973, Bill Gates went to ____ University.",
      "a": "Harvard",
      "acc": [
-      "harvard"
+      "harvard",
+      "Harvard"
      ],
      "lvl": "سهل",
      "hint": "From the text."
