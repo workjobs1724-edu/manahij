@@ -47,6 +47,7 @@ footer b{color:var(--ink)}
 </header>
 <div class="wrap">
   <h1>نماذج تدريب — غير رسمية</h1>
+  <p class="meta">الفصل الدراسي الأول · <span id="stats"></span></p>
   <nav class="chips">
     <a class="chip on" href="#g1">أول ابتدائي</a>
     <a class="chip" href="#g2">ثاني ابتدائي</a>
@@ -1771,5 +1772,16 @@ footer b{color:var(--ink)}
 
   <footer>إعداد: <b>المشرف الأكاديمي محمد مصباح</b> — للتدريب والمراجعة فقط. مفتاح التصحيح يُطلب من المعلم.</footer>
 </div>
+<script>
+(function(){
+  var n=function(x){return x.toLocaleString('ar-EG');};
+  var f=document.querySelectorAll('a[href$=".pdf"],a[href$=".docx"]').length;
+  var g=document.querySelectorAll('.group').length;
+  var gr=document.querySelectorAll('section.grade').length;
+  var el=document.getElementById('stats');
+  if(el){el.textContent=n(f)+' ملفًا · '+n(g)+' مادة/صف · '+n(gr)+' صفوف';}
+})();
+</script>
 </body>
+
 </html>
