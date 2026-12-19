@@ -45,7 +45,7 @@ footer b{color:var(--ink)}
 </header>
 <div class="wrap">
   <h1>نماذج تدريب — غير رسمية</h1>
-  <p class="meta">الفصل الدراسي الثاني · 240 ملفًا · ٦٠ مادة/صف · ٩ صفوف</p>
+  <p class="meta">الفصل الدراسي الثاني · <span id="stats"></span></p>
   <div class="notice">نماذج تدريب غير رسمية — محاكاة، مش مقياس رسمي. أُعدّت للتدريب داخل البيت أو الفصل، وليست بديلًا عن اختبارات المدرسة أو منصة عين.</div>
   <a class="back" href="../trng/">← نماذج الفصل الدراسي الأول</a>
   <nav class="chips"><a class="chip" href="#g1">الأول الابتدائي</a><a class="chip" href="#g2">الثاني الابتدائي</a><a class="chip" href="#g3">الثالث الابتدائي</a><a class="chip" href="#g4">الرابع الابتدائي</a><a class="chip" href="#g5">الخامس الابتدائي</a><a class="chip" href="#g6">السادس الابتدائي</a><a class="chip" href="#g7">الأول المتوسط</a><a class="chip" href="#g8">الثاني المتوسط</a><a class="chip" href="#g9">الثالث المتوسط</a></nav>
@@ -54,5 +54,16 @@ footer b{color:var(--ink)}
     إعداد: <b>المشرف الأكاديمي محمد مصباح</b> — موقع المناهج التفاعلية · نماذج غير رسمية للتدريب.
   </footer>
 </div>
+<script>
+(function(){
+  var n=function(x){return x.toLocaleString('ar-EG');};
+  var f=document.querySelectorAll('a[href$=".pdf"],a[href$=".docx"]').length;
+  var g=document.querySelectorAll('.group').length;
+  var gr=document.querySelectorAll('section.grade').length;
+  var el=document.getElementById('stats');
+  if(el){el.textContent=n(f)+' ملفًا · '+n(g)+' مادة/صف · '+n(gr)+' صفوف';}
+})();
+</script>
 </body>
+
 </html>
