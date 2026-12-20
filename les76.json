@@ -107,12 +107,12 @@
    "guided": [
     {
      "t": "mc",
-     "q": "معنى apple:",
+     "q": "What does apple mean?",
      "o": [
-      "عنب",
-      "برتقالة",
-      "تفاحة",
-      "موزة"
+      "grapes",
+      "an orange",
+      "an apple",
+      "a banana"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -120,12 +120,12 @@
     },
     {
      "t": "mc",
-     "q": "معنى soup:",
+     "q": "What does soup mean?",
      "o": [
-      "سلطة",
-      "شوربة",
-      "أرز",
-      "بيتزا"
+      "salad",
+      "soup",
+      "rice",
+      "pizza"
      ],
      "a": 1,
      "lvl": "سهل",
@@ -133,12 +133,12 @@
     },
     {
      "t": "mc",
-     "q": "معنى sandwich:",
+     "q": "What does sandwich mean?",
      "o": [
-      "تفاحة",
-      "شوربة",
-      "كبسة",
-      "ساندويتش"
+      "an apple",
+      "soup",
+      "kabsa",
+      "a sandwich"
      ],
      "a": 3,
      "lvl": "سهل",
@@ -148,21 +148,21 @@
    "quiz": [
     {
      "t": "tf",
-     "q": "kabsa كلمة لطعام سعودي مشهور: الكبسة.",
+     "q": "kabsa is a word for a famous Saudi food: kabsa.",
      "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
     {
      "t": "tf",
-     "q": "two apples جمع: أضفنا s.",
+     "q": "two apples is plural: we added s.",
      "a": 1,
      "lvl": "سهل",
      "hint": ""
     },
     {
      "t": "fill",
-     "q": "أكمل: one pizza, two ______.",
+     "q": "Complete: one pizza, two ______.",
      "a": "pizzas",
      "acc": [
       "pizzas",
@@ -173,12 +173,12 @@
     },
     {
      "t": "mc",
-     "q": "معنى salad:",
+     "q": "What does salad mean?",
      "o": [
-      "سلطة",
-      "أرز",
-      "بيتزا",
-      "شوربة"
+      "salad",
+      "rice",
+      "pizza",
+      "soup"
      ],
      "a": 0,
      "lvl": "سهل",
@@ -188,12 +188,12 @@
    "exit": [
     {
      "t": "mc",
-     "q": "معنى orange:",
+     "q": "What does orange mean?",
      "o": [
-      "تفاحة",
-      "موزة",
-      "برتقالة",
-      "بطيخة"
+      "an apple",
+      "a banana",
+      "an orange",
+      "a watermelon"
      ],
      "a": 2,
      "lvl": "سهل",
@@ -201,7 +201,7 @@
     },
     {
      "t": "tf",
-     "q": "rice تعني أرز.",
+     "q": "rice means rice.",
      "a": 1,
      "lvl": "سهل",
      "hint": ""
