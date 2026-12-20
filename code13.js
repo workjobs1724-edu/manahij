@@ -1,3 +1,14 @@
+/* avoid downloading the old lv bundle when a deep link asks for a grade */
+(function(){
+  try{
+    var of=window.fetch;
+    window.fetch=function(u,o){
+      var s=(typeof u==='string')?u:(u&&u.url)||'';
+      if(/^lv\d+\.json/.test(s)){return Promise.resolve(new Response('{"lessons":[]}',{status:200,headers:{'Content-Type':'application/json'}}))}
+      return of.apply(this,arguments);
+    };
+  }catch(e){}
+})();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
 var V='13a',MEM={},LSK='mh13'+V+':';
@@ -44,4 +55,22 @@ window.lesson=function(i){
     app.innerHTML='<div style="text-align:center;padding:40px"><p style="color:#b91c1c;font-weight:700">تعذّر تحميل الدرس. جرّب تاني.</p><button onclick="lesson('+i+')" style="margin-top:14px;padding:10px 24px;border:0;border-radius:12px;background:#0e6b4a;color:#fff;font-weight:700;cursor:pointer">حاول تاني</button></div>';
   });
 };
+})();
+
+/* deep-link support: ?g= / ?l= must also use the index */
+(function(){
+  function q(k){var m=new RegExp('[?&]'+k+'=([^&]+)').exec(location.search);return m?decodeURIComponent(m[1]):null}
+  var g=q('g'), l=q('l');
+  if(!g&&!l)return;
+  var t0=Date.now();
+  var iv=setInterval(function(){
+    try{
+      if(g&&D&&D.g!==+g){window.gswitch(null,+g);}
+      if(l&&(!st||!st.l)){
+        var idx=-1; for(var i=0;i<(D.lessons||[]).length;i++){if(D.lessons[i].id===l){idx=i;break}}
+        if(idx>-1){window.lesson(idx);}
+      }
+    }catch(e){}
+    if(Date.now()-t0>20000)clearInterval(iv);
+  },800);
 })();
