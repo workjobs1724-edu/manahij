@@ -164,7 +164,7 @@
      }
     }
     var txt=body.innerText||'';
-    if(!TXT[g] && g!=='6' && txt.indexOf('Track ') < 0 && txt.indexOf('استمع للتسجيل الأصلي')>=0){
+    if(!TXT[g] && txt.indexOf('Track ') < 0 && txt.indexOf('استمع للتسجيل الأصلي')>=0){
      var d=document.createElement('div');
      d.className='box'; d.dir='rtl';
      d.innerHTML='<h3>\u{1F3A7} \u0646\u0635 \u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u0635\u0648\u062a\u064a</h3><p class="hint">'+NOAUD+'</p>';
