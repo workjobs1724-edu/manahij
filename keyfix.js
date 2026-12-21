@@ -137,3 +137,41 @@
    if(OR){ window.render=function(){ try{ if(window.st&&st.l) put(st.l) }catch(e){} return OR.apply(this,arguments) }; }
  }).catch(function(){});
 })();
+
+/* per-grade caption above the audio scripts (the stock line names Top Goal 1 for every grade) */
+(function(){
+ try{
+  if(typeof window.scr!=='function') return;
+  var OS=window.scr;
+  var TXT={
+   '1':'منقول حرفيًا من «We Can 1 - Teacher\u2019s Guide» (ماكجروهيل)، قسم Student Book Audio Script. الأرقام مثل 1.4 هي أرقام المسارات في الكتاب.',
+   '2':'منقول حرفيًا من «We Can 2 - Teacher\u2019s Guide» (ماكجروهيل)، قسم Student Book Audio Script. الأرقام مثل 1.4 هي أرقام المسارات في الكتاب.',
+   '4':'منقول حرفيًا من «Top Goal 1 - Teacher\u2019s Guide» (ماكجروهيل)، قسم Student Book Audio Script، صفحات 168-176. الأرقام مثل 1.4 هي أرقام المسارات في الكتاب.',
+   '5':'منقول حرفيًا من «Top Goal 2 - Teacher\u2019s Guide» (ماكجروهيل)، قسم Student Book Audio Script، صفحات 170-177. الأرقام مثل 1.4 هي أرقام المسارات في الكتاب.'
+  };
+  var NOAUD='النص المكتوب غير متوفر: دليل المعلم المتاح لا يتضمن نصوصًا مجمّعة لمسارات هذا الصف. التسجيل الصوتي الأصلي يعمل بالضغط على زر التشغيل.';
+  window.scr=function(){
+   var r=OS.apply(this,arguments);
+   try{
+    var g=String((window.D&&D.g)||''), body=document.getElementById('body');
+    if(!body) return r;
+    var hs=body.querySelectorAll('.hint'), i, t;
+    for(i=0;i<hs.length;i++){
+     t=hs[i].textContent||'';
+     if(t.indexOf('Teacher')>=0 || t.indexOf('Audio Script')>=0){
+      if(TXT[g]) hs[i].textContent=TXT[g];
+      else hs[i].parentNode.removeChild(hs[i]);
+     }
+    }
+    var txt=body.innerText||'';
+    if(!TXT[g] && g!=='6' && txt.indexOf('Track ') < 0 && txt.indexOf('استمع للتسجيل الأصلي')>=0){
+     var d=document.createElement('div');
+     d.className='box'; d.dir='rtl';
+     d.innerHTML='<h3>\u{1F3A7} \u0646\u0635 \u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u0635\u0648\u062a\u064a</h3><p class="hint">'+NOAUD+'</p>';
+     body.insertBefore(d, body.firstChild);
+    }
+   }catch(e){}
+   return r;
+  };
+ }catch(e){}
+})();
