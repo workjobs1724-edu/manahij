@@ -56,36 +56,49 @@
  }catch(e){}
 })();
 
-/* audio fallback: on GitHub Pages there is no google.script.run, so play the
-   original Drive recording straight from AUDX[grade][code] instead. */
+/* audio fallback v2: Drive serves the mp3 with Content-Disposition: attachment,
+   so an <audio src> refuses it. Fetch the bytes (CORS is open) and play a blob. */
 (function(){
  try{
   if(typeof window.google!=='undefined') return;
   if(typeof window.audPlay!=='function') return;
   window.audPlay=function(btn){
    var c0=btn.getAttribute('data-au');
-   var k=(window.D?D.g:'')+':'+c0;
-   var au=window.AUDC?AUDC[k]:null;
+   var kk=(window.D?D.g:'')+':'+c0;
+   var au=window.AUDC?AUDC[kk]:null;
    if(au){
-    if(au.paused){au.play();btn.textContent='⏸ إيقاف مؤقت ('+c0+')'}
-    else{au.pause();btn.textContent='▶ استمع ('+c0+')'}
+    if(au.paused){au.play();btn.textContent='\u23f8 \u0625\u064a\u0642\u0627\u0641 \u0645\u0624\u0642\u062a ('+c0+')'}
+    else{au.pause();btn.textContent='\u25b6 \u0627\u0633\u062a\u0645\u0639 ('+c0+')'}
     return false;
    }
    var id=(typeof AUDX!=='undefined'&&AUDX[D.g])?AUDX[D.g][c0]:null;
-   if(!id){btn.textContent='الصوت غير متوفر ('+c0+')';return false}
-   var src='https://drive.google.com/uc?export=download&id='+id;
-   au=new Audio(src); if(window.AUDC)AUDC[k]=au;
-   au.onended=function(){btn.textContent='▶ استمع ('+c0+')'};
-   au.onerror=function(){
-    btn.textContent='تعذر التشغيل داخل الصفحة ('+c0+')';
-    var a=document.createElement('a');
-    a.href='https://drive.google.com/file/d/'+id+'/view'; a.target='_blank'; a.rel='noopener';
-    a.textContent=' افتح في درايف'; a.style.cssText='color:#fff;text-decoration:underline;margin-right:8px';
-    btn.parentNode.insertBefore(a,btn.nextSibling);
-   };
-   var pr=au.play(); if(pr&&pr.catch)pr.catch(function(){});
-   btn.textContent='⏸ إيقاف مؤقت ('+c0+')';
+   if(!id){btn.textContent='\u0627\u0644\u0635\u0648\u062a \u063a\u064a\u0631 \u0645\u062a\u0648\u0641\u0631 ('+c0+')';return false}
+   btn.disabled=true; btn.textContent='\u2026 \u062c\u0627\u0631\u064d \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0635\u0648\u062a';
+   fetch('https://drive.usercontent.google.com/download?id='+id+'&export=download')
+    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.blob()})
+    .then(function(bl){
+     au=new Audio(URL.createObjectURL(bl)); if(window.AUDC)AUDC[kk]=au;
+     au.onended=function(){btn.textContent='\u25b6 \u0627\u0633\u062a\u0645\u0639 ('+c0+')'};
+     btn.disabled=false; btn.textContent='\u23f8 \u0625\u064a\u0642\u0627\u0641 \u0645\u0624\u0642\u062a ('+c0+')';
+     var pr=au.play(); if(pr&&pr.catch)pr.catch(function(){});
+    })
+    .catch(function(){
+     btn.disabled=false; btn.textContent='\u062a\u0639\u0630\u0631 \u0627\u0644\u062a\u0634\u063a\u064a\u0644 ('+c0+')';
+     var a=document.createElement('a');
+     a.href='https://drive.google.com/file/d/'+id+'/view'; a.target='_blank'; a.rel='noopener';
+     a.textContent=' \u0627\u0641\u062a\u062d \u0641\u064a \u062f\u0631\u0627\u064a\u0641';
+     a.style.cssText='color:#fff;text-decoration:underline;margin-right:8px';
+     btn.parentNode.insertBefore(a,btn.nextSibling);
+    });
    return false;
   };
+ }catch(e){}
+})();
+/* grade 9 has no AUDX map in code12; add it so the fallback works there too */
+(function(){
+ try{
+  if(typeof AUDX==='undefined')return;
+  if(AUDX['9']&&Object.keys(AUDX['9']).length)return;
+  AUDX['9']={"CD1.02":"1ppuAczGDtaNjXNs9bpr8SarYf-89vvd7","CD1.03":"1HNMAwCh0LPBMWLQz-lgzRHnm7jSPzghh","CD1.04":"154PMU6yFxC0EwrTXF0qqccRzTcm2vbXM","CD1.05":"1XhC_D_k-S3TLZPGAfsSYEUHttdaTUttz","CD1.06":"1tFrk1F12RGoPwgxA_APn1AUL8XqmGiNp","CD1.07":"1MunvZrTqWm4aT2AlDMgbiopCFVWqXEu2","CD1.08":"1vK6P3dtGB3mO41GykYxTYgg_3cBIABa4","CD1.09":"1fS9fd1RxrT5u0bwmLnqoY1LeyhhFYekK","CD1.10":"1dvckqjqusJ9w-JucAw2GM-XogB_aikCB","CD1.11":"1dskJx5pmXXd5uHGBwU-pdS75H6lyWl5i","CD1.12":"1_EPmeZvZqvkf49MxRWlcRqHB93YWy-FD","CD1.13":"1Nps_-wMtp4XEwA7d_FWyksXyhVplBsWU","CD1.14":"1VIzOeaUNRe7PIQIlp45Z-EkWmvBN3Ucv","CD1.15":"1uCtYz63Q3S5vQIWNq2WYysHQmKvioGdI","CD1.16":"1lndju5T2H8acKBkQgqFeQpNb-6TjnCGB","CD1.17":"1um_tOdQTdwr7AjPjvVM1wj7pAFAXxa9_","CD1.18":"1RP4iRsM2-Mtzt7fPCYcaItd2HggRIv_V","CD1.19":"1PZHGn7swzNsiyuuOMBwHQHb8d9xkp3a-","CD1.20":"1Pvs5kyVXShYhwhhoC-splEy4xjvT1sba","CD1.21":"19DSKT5DzdCsHRQUfNBKpxEVjYckCG-GH","CD2.02":"1c-KI6DURxo3UV8vUFw7KQ81eVcOHj5Mg","CD2.03":"1MTHBjjrh4HE71SXdaKeoMQPGisP4mLrr","CD2.04":"1eQqDl_3g-4rnjKNGMVKPBK75Q37Qx7HN","CD2.05":"1HAmbWrV8jAKe5P7IUt4gDcniWkG1ljRY","CD2.06":"1zMI76rT_yH03gForvFUrfVkKGdJBKTfE","CD2.07":"1i-5DF9Z5Ns0Mve90iaR6PNcPm_dvTb7S","CD2.08":"1UxMAMwff-wBysx7JkkAcQo-opDEgr9aN","CD2.09":"1WBwi4SBJUS5yIl7CISoHjCMwLeIog6Kq","CD2.10":"1oIzx1A_LTU2ujvBfjdwzX8_pw_0Vt3R6","CD2.11":"1wLT65Wi-EHeiwqHZvZi66g7X4WwKYSKR","CD2.12":"1QO8UrQZcO07Kf9JtBnkcQa37waDsmiVE","CD2.13":"1jXFSU6iNlMHhidgBQww-7f5FK_XuvP8n","CD2.14":"1_s8A7cFwcSTt_zpp3Ksi8usgFCaPqNe_","CD2.15":"1sZ6uM_tIA9bZdpikrmRVi6LnAc75sfb1","CD2.16":"1EhOxQqhv3Kjy6LqFIZ4OU7Wt7uPm0p0d","CD2.17":"1GiNTGvFk1NVu3Ee1R68V-SxWDmGjvyNK","CD2.18":"1jmqk0cfLFLmWLgqdrXDQN-7QzS1mB-RT","CD2.19":"1dmI-bqk75-2OnFKycYZP57mZCy-wQEsT","CD2.20":"1RP01x43eKLhFyYpylxm6HbVzTP5EHu4s","CD2.21":"1N6zFOu6-x-WnFv5Si3_drIIU22zzsDXy","CD3.02":"1IJ3SzD05KkgeTSIDX5habpf_n2ajlzsg","CD3.03":"1BA8iIfHCcVdG04PrNAXxFoTMALNDn0H2","CD3.04":"1WWAzFehjwJFtUdnbDTuuVc-eTOAmDUAe","CD3.05":"1zn05d99DAeB3vqj8uxMHQuOus6URJc69","CD3.06":"1_VcMhve5Ziec2xYsHoP3mQaNL6hLA2b4","CD3.07":"1J_JvMgCyTn6ClJR9IpCTeAFvklNd43Wg","CD3.08":"1668SONND24Fb13xyAiG5QSsgJF3-_Wod","CD3.09":"1MSF_ADK26VzCH6T_2JGRCYBmcz1s4r-b","CD3.10":"1nO-u2oGFMDwj74tZNG6bh6vut-_4DcGC","CD3.11":"1xnMNhJ3aW_jYRlki6baHxHO5aqlqRMlz","CD3.12":"19jS_BpCGbX7Qlu1NrmSj1RelhAgRwEjQ","CD3.13":"1AOtffl2QbAtpJthAmyZRYXOVjhA0-4l3","CD3.14":"1MfGEL_VSxhZVV6r17NtCwzpTRt4pqpc9","CD3.15":"1r6vfa6X0uoPHESwhuq5v-b5YJ0zGxsBo","CD3.16":"1PiW8bo60dUCWk4GZv1Fnfbnhu4XHmpUX","CD3.17":"1z268wQG2LhUUvhWFmW_JRlNFnqNokJ0a","CD3.18":"1QNAVJFS4FhmDeAwdmA7l7rkuaVodWH_0","CD3.19":"1olKeXyALideh2BGyveMdK7qEVq-qqKmx","CD3.20":"1o0W45W0DG69vwIY5zEUpVx9-MTC2Qchu","CD3.21":"1aIzitV8-B28zOASvz17JDyhJIZafw6Gh","CD4.02":"1D1GYlJVrOTmlIrA5qzOGDnbLn9PJBtee","CD4.03":"12X-0qvIMYYqImvxspaY1TMGcEgPZmRsz","CD4.04":"1ZOcOR0f1_tzaWzg5pv_NMBNNoEAZpMEe","CD4.05":"1FJtz9kZG50sFqz-xXOqn7vhzu_OqRB69","CD4.06":"1yWz5wBnQmaNgF_NI2IAXZ4-rAUe3CsWZ","CD4.07":"10LKJaFnYcjw-8YJkdIrTqHGuO4NoQuF_","CD4.08":"1mEB53U2vRXH1ZA04dsRJsNCN2US8zO9D","CD4.09":"1vWoRg3PeLhL35b69IjC-ycATVpbZVKFD","CD4.10":"1bvZ0U1nIllxhBJnjR8-w0xqqivp5NEjm","CD4.11":"1HqTGbu69TgHjEnNR04ToweHl8ZeXs5OM","CD4.12":"1U_R8jkfwUi4pBh_H18Ner5qvfOmLgzDH","CD4.13":"19tvA8iGLGapIX9zBi3AEnDMzaZ7PtcZK","CD4.14":"1sIU0YsUbCDCZGbGtzvmqQXpNIm9Qsgoy","CD4.15":"1m73O9lH0axQEzroXyI6i651aUWus7Oe_","CD4.16":"1V0O_ROG5gnvl-cDdf6RFO-OF-sUlO4at","CD4.17":"1Og1JDmmUnlxDpFAh9FaxXyGd9UwIdFOt","CD4.18":"1ChbRd988tCNscLRRl-iQxubUb_QCKV2v","CD4.19":"1oO-CVbBiHEKZ0Mq23NEoxBkS03tcdFMg","CD4.20":"1__-WvzxA3oK1JFZI39ew-oghql37IIwW","CD4.21":"1yj4rsoLOOT68l5lo5ItzRp_Isa5QII8M"};
  }catch(e){}
 })();
