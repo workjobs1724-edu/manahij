@@ -46,3 +46,12 @@
     }
   });
 })();
+
+/* worksheet card label: real papers run 1-4 pages, so the card no longer promises one page */
+(function(){
+ try{
+  if(typeof window.warqaHTML==='function'){
+   window.warqaHTML=function(){ return " 📄 ورقة عمل PDF · اختبار من المنهج " };
+  }
+ }catch(e){}
+})();
