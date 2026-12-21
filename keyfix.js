@@ -229,3 +229,22 @@
   };
  }
 })();
+
+/* the worksheet card in code12 is plain text, not a link: insert a real anchor
+   that points at the mapped Drive PDF so the card opens in a new tab. */
+(function(){
+ if(typeof window.warqaAttach!=='function') return;
+ window.warqaAttach=function(){
+  try{
+   var app=document.getElementById('app');
+   if(!app||document.getElementById('wqcard')) return;
+   var u=(typeof window.warqaUrl==='function'&&window.st)?window.warqaUrl(st.s):null;
+   var label=(typeof window.warqaHTML==='function')?window.warqaHTML():'';
+   if(u&&String(u).indexOf('http')===0){
+    app.insertAdjacentHTML('beforeend','<a id="wqcard" href="'+u+'" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">'+label+'</a>');
+   }else{
+    app.insertAdjacentHTML('beforeend','<span id="wqcard" style="display:none">'+label+'</span>');
+   }
+  }catch(e){}
+ };
+})();
