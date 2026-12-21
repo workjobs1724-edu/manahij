@@ -12,7 +12,7 @@
   }
   function load(){
     if(LOADED)return Promise.resolve(MAP);
-    return fetch('keyfix.json?v=4',{cache:'no-cache'})
+    return fetch('keyfix.json?v=5',{cache:'no-cache'})
       .then(function(r){ if(!r.ok) throw new Error('http'); return r.json(); })
       .then(function(a){ build(a); return MAP; })
       .catch(function(){ build([]); return MAP; });
@@ -125,4 +125,15 @@
    return false;
   };
  }catch(e){}
+})();
+
+/* audio scripts for grades 4-6 live in scmap.json (too big for keyfix.json);
+   apply them to the lesson before render so the Book text tab appears. */
+(function(){
+ var SC=null;
+ function put(l){ if(!l||!l.id||!SC)return; if(l.sc)return; var v=SC[l.id]; if(!v)return; try{l.sc=v}catch(e){} }
+ fetch('scmap.json?v=1',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.json() })
+ .then(function(m){ SC=m; var OR=window.render;
+   if(OR){ window.render=function(){ try{ if(window.st&&st.l) put(st.l) }catch(e){} return OR.apply(this,arguments) }; }
+ }).catch(function(){});
 })();
