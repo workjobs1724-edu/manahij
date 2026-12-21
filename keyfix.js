@@ -47,11 +47,14 @@
   });
 })();
 
-/* worksheet card label: real papers run 1-4 pages, so the card no longer promises one page */
+/* worksheet card: keep code12's own card markup (rect card, icon, border) so it looks
+   like the other cards, but label it honestly and let it be a real link. */
 (function(){
  try{
   if(typeof window.warqaHTML==='function'){
-   window.warqaHTML=function(){ return " 📄 ورقة عمل PDF · اختبار من المنهج " };
+   window.warqaHTML=function(){
+    return '<a id="wqcard" class="scard" style="--c:#b45309;display:none;margin:12px 0;text-decoration:none;color:inherit" target="_blank" rel="noopener" href="#"><span class="ic">📄</span>ورقة عمل<small>PDF · اختبار من المنهج</small></a>';
+   };
   }
  }catch(e){}
 })();
@@ -228,23 +231,4 @@
    }catch(e){}
   };
  }
-})();
-
-/* the worksheet card in code12 is plain text, not a link: insert a real anchor
-   that points at the mapped Drive PDF so the card opens in a new tab. */
-(function(){
- if(typeof window.warqaAttach!=='function') return;
- window.warqaAttach=function(){
-  try{
-   var app=document.getElementById('app');
-   if(!app||document.getElementById('wqcard')) return;
-   var u=(typeof window.warqaUrl==='function'&&window.st)?window.warqaUrl(st.s):null;
-   var label=(typeof window.warqaHTML==='function')?window.warqaHTML():'';
-   if(u&&String(u).indexOf('http')===0){
-    app.insertAdjacentHTML('beforeend','<a id="wqcard" href="'+u+'" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">'+label+'</a>');
-   }else{
-    app.insertAdjacentHTML('beforeend','<span id="wqcard" style="display:none">'+label+'</span>');
-   }
-  }catch(e){}
- };
 })();
