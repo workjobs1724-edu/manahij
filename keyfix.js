@@ -55,3 +55,37 @@
   }
  }catch(e){}
 })();
+
+/* audio fallback: on GitHub Pages there is no google.script.run, so play the
+   original Drive recording straight from AUDX[grade][code] instead. */
+(function(){
+ try{
+  if(typeof window.google!=='undefined') return;
+  if(typeof window.audPlay!=='function') return;
+  window.audPlay=function(btn){
+   var c0=btn.getAttribute('data-au');
+   var k=(window.D?D.g:'')+':'+c0;
+   var au=window.AUDC?AUDC[k]:null;
+   if(au){
+    if(au.paused){au.play();btn.textContent='⏸ إيقاف مؤقت ('+c0+')'}
+    else{au.pause();btn.textContent='▶ استمع ('+c0+')'}
+    return false;
+   }
+   var id=(typeof AUDX!=='undefined'&&AUDX[D.g])?AUDX[D.g][c0]:null;
+   if(!id){btn.textContent='الصوت غير متوفر ('+c0+')';return false}
+   var src='https://drive.google.com/uc?export=download&id='+id;
+   au=new Audio(src); if(window.AUDC)AUDC[k]=au;
+   au.onended=function(){btn.textContent='▶ استمع ('+c0+')'};
+   au.onerror=function(){
+    btn.textContent='تعذر التشغيل داخل الصفحة ('+c0+')';
+    var a=document.createElement('a');
+    a.href='https://drive.google.com/file/d/'+id+'/view'; a.target='_blank'; a.rel='noopener';
+    a.textContent=' افتح في درايف'; a.style.cssText='color:#fff;text-decoration:underline;margin-right:8px';
+    btn.parentNode.insertBefore(a,btn.nextSibling);
+   };
+   var pr=au.play(); if(pr&&pr.catch)pr.catch(function(){});
+   btn.textContent='⏸ إيقاف مؤقت ('+c0+')';
+   return false;
+  };
+ }catch(e){}
+})();
