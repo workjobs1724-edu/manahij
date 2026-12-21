@@ -12,7 +12,7 @@
   }
   function load(){
     if(LOADED)return Promise.resolve(MAP);
-    return fetch('keyfix.json?v=2',{cache:'no-cache'})
+    return fetch('keyfix.json?v=3',{cache:'no-cache'})
       .then(function(r){ if(!r.ok) throw new Error('http'); return r.json(); })
       .then(function(a){ build(a); return MAP; })
       .catch(function(){ build([]); return MAP; });
