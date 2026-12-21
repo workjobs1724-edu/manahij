@@ -175,3 +175,37 @@
   };
  }catch(e){}
 })();
+
+/* workbook audio scripts (grades 4-5) shown under the student-book scripts */
+(function(){
+ var WB=null, PENDING=false;
+ function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+ function draw(){
+  try{
+   var L=(window.st&&st.l)||null, body=document.getElementById('body');
+   if(!L||!body||!WB) return;
+   var e=WB[L.id];
+   if(!e||!e.wb||!e.wb.length) return;
+   if(body.getAttribute('data-wb')===L.id) return;
+   var h='<div class="box" dir="rtl"><h3>\u{1F4DD} \u0646\u0635\u0648\u0635 \u0627\u0644\u0648\u0631\u0643 \u0628\u0648\u0643</h3>';
+   e.wb.forEach(function(w){
+    h+='<p class="hint" style="margin:12px 0 2px">\u062a\u0645\u0631\u064a\u0646 '+esc(w.c)+(w.page?(' \u2014 \u0635\u0641\u062d\u0629 '+esc(w.page)):'')+'</p>'+
+       '<pre style="white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.7;margin:0">'+esc(w.t)+'</pre>';
+   });
+   h+='</div>';
+   body.insertAdjacentHTML('beforeend',h);
+   body.setAttribute('data-wb',L.id);
+  }catch(e){}
+ }
+ function load(){
+  if(WB||PENDING) return; PENDING=true;
+  fetch('wbscripts.json?v=1',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()})
+   .then(function(m){WB=m; if(window.st&&st.tab==='scr'){ try{window.scr()}catch(e){} }})
+   .catch(function(){});
+ }
+ load();
+ if(typeof window.scr==='function'){
+  var OS=window.scr;
+  window.scr=function(){ var r=OS.apply(this,arguments); load(); draw(); return r };
+ }
+})();
