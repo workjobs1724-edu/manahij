@@ -1,0 +1,357 @@
+{
+ "_meta": {
+  "built": "2026-12-21",
+  "shape": "same as scmap.json: lesson id -> {wb:[{c,t,page}]}",
+  "sources": {
+   "4": "Top Goal 1 Teacher Guide — Workbook Audio Script (printed pp. 187-190)",
+   "5": "Top Goal 2 Teacher Guide — Workbook Audio Script (printed pp. 186-190)"
+  },
+  "note_ar": "نصوص تمارين الورك بوك الرسمية من دليل المعلم. المفتاح wb للتمارين، وc رقم التمرين كما في الدليل (قد يكون مزدوجًا مثل 3.1 & 3.2). التمارين التي ليس لها نص في الدليل تشير إلى مسار كتاب الطالب وتُسجّل في _refs.",
+  "counts": {
+   "4": {
+    "exercises_with_text": 11,
+    "references_to_sb": 6
+   },
+   "5": {
+    "exercises_with_text": 17,
+    "references_to_sb": 7
+   },
+   "total": {
+    "exercises_with_text": 28,
+    "references_to_sb": 13,
+    "labels": 41
+   }
+  }
+ },
+ "_refs": {
+  "g4eng_0_1": [
+   {
+    "c": "W.2",
+    "ref": "See audioscript for Student Book track W.2 on page 168.",
+    "page": 187
+   }
+  ],
+  "g4eng_04": [
+   {
+    "c": "2.2",
+    "ref": "See audio script for Student Book track 2.3 on page 169.",
+    "page": 187
+   }
+  ],
+  "g4en2_05_01": [
+   {
+    "c": "5.3",
+    "ref": "See audio script for Student Book track 5.3 on page 172.",
+    "page": 189
+   }
+  ],
+  "g4en2_06_01": [
+   {
+    "c": "6.3",
+    "ref": "See audio script for Student Book track 6.8 on page 173.",
+    "page": 189
+   }
+  ],
+  "g4en2_07_01": [
+   {
+    "c": "7.3",
+    "ref": "See audio script for Student Book track 7.3 on page 174.",
+    "page": 190
+   }
+  ],
+  "g4en2_08_01": [
+   {
+    "c": "8.3",
+    "ref": "See audio script for Student Book track 8.3 on page 175.",
+    "page": 190
+   }
+  ],
+  "g5en1_01_01": [
+   {
+    "c": "1.3",
+    "ref": "See audio script for Student Book track 1.3 on page 168.",
+    "page": 186
+   }
+  ],
+  "g5en1_02_01": [
+   {
+    "c": "2.3",
+    "ref": "See Student Book track 2.3 on page 23.",
+    "page": 186
+   }
+  ],
+  "g5en1_03_01": [
+   {
+    "c": "3.4",
+    "ref": "See Student Book track 3.3 on page 35.",
+    "page": 187
+   }
+  ],
+  "g5en1_04_01": [
+   {
+    "c": "4.3",
+    "ref": "See Student Book track 4.3 on page 49.",
+    "page": 188
+   }
+  ],
+  "g5en2_05_01": [
+   {
+    "c": "5.3",
+    "ref": "See Student Book track 5.3 on page 59.",
+    "page": 188
+   }
+  ],
+  "g5en2_06_01": [
+   {
+    "c": "6.3",
+    "ref": "See Student Book track 6.3 on page 71.",
+    "page": 189
+   }
+  ],
+  "g5en2_07_01": [
+   {
+    "c": "7.3",
+    "ref": "See audio script for Student Book track 7.3 on page 174.",
+    "page": 190
+   }
+  ]
+ },
+ "_pages": {
+  "4": {
+   "file": "TopGoal_TeachersGuide1_part2.pdf",
+   "pdf_pages": [
+    92,
+    93,
+    94,
+    95
+   ],
+   "printed_pages": [
+    187,
+    188,
+    189,
+    190
+   ]
+  },
+  "5": {
+   "file": "TopGoal_TeacherGuide2_c.pdf",
+   "pdf_pages": [
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "printed_pages": [
+    186,
+    187,
+    188,
+    189,
+    190
+   ]
+  }
+ },
+ "g4eng_01": {
+  "wb": [
+   {
+    "c": "1.1 & 1.2",
+    "t": "Boy 1:          Look, Hussain sent me this picture from last Saturday. He\nwas at Ahmed’s house.\nBoy 2:          He takes good pictures. How often does he go to\nAhmed’s house?\nBoy 1:          He usually goes every weekend. Look, can you see\nAhmed in the picture?\nBoy 2:          Yes, I can. He is catching the ball.\nBoy 1:          That’s right. He loves sports, so he’s always playing all\nsorts of ball games.\nBoy 2:          Who are the other people in the picture?\nBoy 1:          The boy with the purple T-shirt is Hussain. He’s in the\nsports club with us. He usually wins the races.\nGirl 2:         He must be really fast.\nBoy 1:          He is.\nBoy 2:          Is the boy with the orange T-shirt Saeed?\nBoy 1:          I think so. He rarely goes to Ahmed’s house.\nBoy 2:          Are Ahmed’s parents sitting on the chairs?\nBoy 1:          Yes, Ahmed’s mom makes the best lemonade. See, she’s\ndrinking some lemonade in this picture.\nBoy 2:          What is her name?\nBoy 1:          It’s Asma.\nBoy 1:          That’s his dad, Omar. He is reading the newspaper. He\nsometimes works on weekends, but he wasn’t working\nlast Saturday .\nBoy 2:          And his mom? How often does she work on weekends?\nBoy 1:          Oh, she never works on weekends.\nBoy 2:          Oh, look! The rabbit wants to play as well.\nBoy 1:          That’s Quartz, Ahmed’s rabbit. He always wants to play\nas well.1.3",
+    "page": 187
+   },
+   {
+    "c": "1.3",
+    "t": "Boy: Tell me about your family, Laura.\nGirl:     Well, my mom and dad are tall and very chatty. They never stop\ntalking! Oh, and my dad is big and strong!\nBoy:      I like chatty parents. Are your grandparents chatty too?\nGirl:     No, not very. My grandpa is a bit lazy. He likes watching TV all\nday, but he loves his granddaughter a lot and he sometimes\ntakes me to the park.\nBoy: What about your grandma?\nGirl:     She’s not lazy. She loves doing things, but she’s a bit weak and\nneeds to rest sometimes.\nBoy: Do you have any brothers and sisters?",
+    "page": 187
+   }
+  ]
+ },
+ "g4eng_04": {
+  "wb": [
+   {
+    "c": "2.1",
+    "t": "Narrator: One. What does the girl do after school?\nBoy 2:         What do you do every day after school?\nGirl 2:        I usually do my homework.\nBoy 2:         But that doesn’t take you hours! What do you do when you\nfinish it?\nGirl 2:        It depends. I often play computer games or go to the park\nwith my sister.\nNarrator: Two. What TV show is the boy watching?\nMom:           What are you doing?\nBoy 1:         I’m watching a TV show. It’s really interesting!\nMom:           What is it about?\nBoy 1:         It’s about a family and the things they do to help other people.\nNarrator: Three. What time does Penelope wake up on weekends?\nBoy 1:         Do you wake up early on weekends?\nGirl 1:        No, never! I wake up at eleven o’clock. But I like to stay in\nbed and read.\nBoy 1:         Do you stay in bed all day!\nGirl 1:        No, I don’t!\nNarrator: Four. How do the boys get home after school?\nGirl 2:        Are you and your brother catching the bus home after school?\nBoy 2:         No, we aren’t. We’re playing soccer at school after classes.\nGirl 2:        How do you get home after soccer?\nBoy 2:         My dad usually comes in the car and takes us home.\nNarrator: Five. What do the boy’s grandparents need help with?\nDad:           Can you come with me to your grandparents?\nBoy 2:         What do we need to do?\nDad:           Clean their yard. They’re getting old and it’s difficult for\nthem to do it.\nBoy 2:         Can we go after breakfast?\nDad:           Yes, that’s fine.",
+    "page": 187
+   },
+   {
+    "c": "2.3",
+    "t": "Samantha: How often do you get up at seven o‘clock?\nNathan:   Every day. I usually wake up at that time, get dressed,\nand have my breakfast.\nSamantha: Do you catch the bus to go to school every day?\nNathan:   Yes, I always catch the number 56 bus. When I get on the\nbus, I listen to music and plan my day.\nSamantha: And what do you do after school?\nNathan:   I like to ride my bike after school, but sometimes I have to\nhelp my parents with the house chores.\nSamantha: What time do you go to sleep?\nNathan:   At around nine. I always read my comic book after I get\nundressed at night. On weekends, I can stay up a bit later.",
+    "page": 188
+   }
+  ]
+ },
+ "g4eng_07": {
+  "wb": [
+   {
+    "c": "3.1 & 3.2",
+    "t": "Woman:       Let’s talk about your classmates and school yesterday.\nWhat happened yesterday?\nGirl:        Mmm, let me think.\nWoman:       For example, what did Wafa do?\nGirl:        Oh well, the teacher put some music on when we worked\non our projects yesterday, and Wafa played the piano in\nclass.\nWoman:       How much fun! Did she play well?\nGirl:        Yes! She played the piano very well. Wafa really loves\nmusic!\nWoman:       I see, and did Nouf play the piano too?\nGirl:        No, she didn’t. Poor Nouf, actually her day wasn’t very\ngood.\nWoman:       Why not? What happened?\nGirl:        Well, she dropped the teacher’s books on the ﬂoor!\nWoman:       Oh dear. Did the teacher shout at her?\nGirl:        No, she never shouts! She waited for her to collect all the\nbooks and put them on the table.\nWoman:       That’s very good. And what about Aisha? What did she\ndo in class yesterday?\nGirl:        Oh, Aisha also didn’t have a good day.\nWoman:       She didn’t? Why?\nGirl:        She cried in class!\nWoman:       Why did she cry?\nGirl:        We listened to a story from the teacher, and she cried at\nthe end of the story.\nWoman:       Poor Aisha! Did Khadija cry too?\nGirl:        No! She laughed at Aisha! Then she jumped on the chair.\nThe teacher was angry with her. She asked her to go to\nthe principal’s office. They called her parents. She was in\ntrouble.\nWoman:       Oh, boy. I think Khadija’s day wasn’t good then.\nGirl:        No, it wasn’t. Khadija also didn’t have a good day.\nWoman:       What about you, Asma? How was your day yesterday?\nGirl:        It was good fun! I didn’t make any mistakes, and the\nteacher liked my homework!\nWoman:       Oh great. I am happy your day was fun and good.",
+    "page": 188
+   },
+   {
+    "c": "3.3",
+    "t": "Man: The children ran through the forest until they came across a river.\nThere was a bridge made of rope and wood. Majid was scared to cross\nit, but Faiz and Faris helped him. They crossed the bridge together,\nshouting and laughing all the way.\nAt the end, they found a chest. Inside there was a map showing where\nto find the real treasure! They were so happy that they jumped and\nshouted for joy.",
+    "page": 188
+   }
+  ]
+ },
+ "g4eng_10": {
+  "wb": [
+   {
+    "c": "4.1 & 4.2",
+    "t": "Boy:    There’s a new after-school club, Dad.\nDad:    Is there? That’s great.\nBoy:    Yes, I went there yesterday. I took a photo. Look.\nDad:    Is that Faris making a model train?\nBoy:    The boy with the red T-shirt? No, that’s Badr.\nDad:    Who is the boy dressing up?\nBoy:    Oh that’s Adel. He loves dressing up.\nDad:    He looks funny in the clown costume.\nBoy:    Can you see the boy playing a board game?\nDad:    The one with brown hair?\nBoy:    Yes. That’s Omar. I don’t know who the other boy is.\nDad:    Who is that? The boy outside with a cell phone.\nBoy:    That’s Faris.\nDad:    What is he doing?\nBoy:    He’s vlogging. He’s making a video and commenting on it.\nBoy:    And Hashim is throwing and catching a ball.\nDad:    Oh yes! I know Hashim.\nBoy:    He’s practicing for baseball.",
+    "page": 188
+   }
+  ]
+ },
+ "g4en2_05_01": {
+  "wb": [
+   {
+    "c": "5.1 & 5.2",
+    "t": "Woman:     Did you have a good vacation, Jake?\nJake:      Yes, I did. I went to the countryside.\nWoman:     What did you do there?\nJake:      On Monday, I went swimming in a lake. I love swimming. It’s\nmy favorite activity.",
+    "page": 188
+   }
+  ]
+ },
+ "g4en2_06_01": {
+  "wb": [
+   {
+    "c": "6.1 & 6.2",
+    "t": "Narrator: One. What’s the matter with Violet?\nWoman: Are you OK, Violet?\nViolet:   No, I’m not.\nWoman: What’s the matter? Do you have a headache?\nViolet:   No, I ate a lot of pizza.\nWoman: Do you have a toothache?\nViolet:   No, I don’t. I have a bad stomachache.\nNarrator: Two. What does Kai have?\nWoman: How are you, Kai?\nKai:      I don’t feel great.\nWoman: Do you feel sick?\nKai:      No, not really.\nWoman: Do you have an earache?\nKai:      No, it’s not that. I have a bad cough.\nNarrator: Three. Where should Luna go?\nLuna:     I’m at the nurse’s office now. I have a toothache.\nWoman: Oh boy, is it bad?",
+    "page": 189
+   }
+  ]
+ },
+ "g4en2_07_01": {
+  "wb": [
+   {
+    "c": "7.1 & 7.2",
+    "t": "Seth:         Dr. Sullivan. Can you tell me about rabbits?\nDr. Sullivan: Yes, of course. What would you like to know?\nSeth:         Do rabbits like to be with other rabbits?\nDr. Sullivan: Yes, they live in big groups in holes in the ground together.\nSeth:         What kind of food do they like?\nDr. Sullivan: They eat wildﬂowers, grass, and vegetables. They love\ncarrots!\nSeth:         So they don´t eat meat?\nDr. Sullivan: No, they don´t. Did you know they make a sound like a\ncat when they are happy?\nSeth:          Pinky does that! He sounds like my mom´s kittens when\nhe’s happy. He jumps a lot, too.\nDr. Sullivan: Yes, rabbits can jump. They usually hop around when\neating, but when they are frightened and feel in danger\nthey can run fast.\nSeth:         What makes them feel frightened?\nDr. Sullivan: When they see bigger animals or big birds because these\nanimals like to eat rabbits.\nSeth:          Sometimes I see rabbits in the park. Do they live in other\nplaces?\nDr. Sullivan: Yes, rabbits are animals that usually live in lots of different\nplaces—forests, grasslands like parks, or mountains.\nSeth:         I have Pinky in a cage. Do you think he likes living there?\nDr. Sullivan: Yes, I think Pinky needs a place to call home. But you\nneed to take him out of the cage every day to get\nexercise and play with him.",
+    "page": 189
+   }
+  ]
+ },
+ "g4en2_08_01": {
+  "wb": [
+   {
+    "c": "8.1 & 8.2",
+    "t": "Man:       Would you like to color some of this picture?\nGirl:      Yes. Can I color the lake?\nMan:       Do you want to color it blue?\nGirl:      Yes. Good idea.\nMan:       Ok. Here’s a blue pencil. Color the lake.\nGirl:      Thank you!\nMan:       Can you see the boat on the lake? Miles and Alice are having\na great time there!\nGirl:      Yes! I can see them, they seem to be having a fantastic time.\nMan:       Can you see the clouds in the sky?\nGirl:      Yes, I can. Is it going to rain?\nMan:       No. It stopped raining, and now it’s sunny. Color the sun\nyellow next to the clouds.\nGirl:      OK. I’m doing that now.\nGirl:      Is Alice wearing a dress?\nMan:       Yes, she is.\nGirl:      Can I color it red?",
+    "page": 190
+   }
+  ]
+ },
+ "g5en1_01_01": {
+  "wb": [
+   {
+    "c": "1.1 & 1.2",
+    "t": "Ashley: Hi, Mila! How are you?\nMila: Hi, Ashley! I’m fine, thank you.\nAshley: What did you do on your vacation?\nMila: I went to New York to visit my cousins.\nAshley: Cool! Did you have fun?\nMila: Yes, it was wonderful!\nAshley: What did you do?\nMila:   On Monday, we went to Central Park. We had a lovely\npicnic for my cousin’s birthday. On Tuesday, we went\non a boat ride. It was a little frightening at first, but I\nhad a great time in the end. On Wednesday, we visited\nthe Statue of Liberty. It’s enormous! We took a lot of\npictures. Look! This is me and my cousins.\nAshley: You look very funny in your Liberty hats! Your cousins\nlook very friendly.\nMila:   Yes, they are.\nAshley: What did you do next?\nMila:   On Thursday, we watched a play on Broadway. It was\nexcellent! On Friday, we went to a basketball game. It\nwas very noisy! On Saturday, I came back home.",
+    "page": 186
+   },
+   {
+    "c": "1.4",
+    "t": "Jake: Hi, Robbie! What are you doing?\nRobbie: Hi, Jake! I’m getting ready for my camping trip.\nJake: I didn’t know you enjoy camping.\nRobbie: Well, I usually don’t go camping. But I joined a hiking\nclub, and we are going hiking on exciting paths.\nJake: Wow! That sounds amazing! Do you have hiking boots?\nRobbie: Yes, my mom bought them last week. Look.\nJake: These boots are excellent! I have boots, too. But\nI never use them.\nRobbie: Really? Why don’t you join the hiking club? It’s very\ninteresting and fun.\nJake: That sounds wonderful!\nRyan: No need! I’ll invite you over all the time.\nMatt: Thanks, Ryan! I’m sure you’ll be very happy there.\nRyan: Thank you, Matt!",
+    "page": 186
+   }
+  ]
+ },
+ "g5en1_02_01": {
+  "wb": [
+   {
+    "c": "2.1 & 2.2",
+    "t": "Ryan: Hello, Matt!\nMatt: Hi, Ryan!\nRyan: I have good news!\nMatt: What?\nRyan: My parents are going to build a new house. It’ll be much\nbigger than the house we live in now.\nMatt: That’s awesome! Do you have any idea what it will be\nlike?\nRyan: Yes. The architect showed us the layout yesterday. The\nentrance will be through a large gate, and there’ll be a\nbig yard around the house.\nMatt: That sounds nice! How many floors will the house have?\nRyan: Two floors and a basement. All five bedrooms will be on\nthe second floor. The first floor has the living room with an\nopen view of the dining room and the large kitchen. Mom\nsaid she will buy two ovens and the largest fridge she\ncan find.\nMatt: My mom is obsessed with large fridges, too! What about\nthe basement?\nRyan: Oh, that’s my favorite floor! There will be a home theater\nroom with a large screen and a game room. My parents’\nhome office will be there, too.\nMatt: It sounds like the dream house!\nRyan: It does. But I didn’t tell you the best part yet.\nMatt: Really? What is it?\nRyan: We’ll have a swimming pool!\nMatt: Wow! Now I envy you!",
+    "page": 186
+   },
+   {
+    "c": "2.4",
+    "t": "Grace: When I think about my dream home, I see a small\napartment in the city center. I think it won't have much\nspace, but it will have a lot of color. The living room\nwill be lovely with a nice couch and a big screen. The\nkitchen will be small but very modern. My perfect small\napartment will be an example of who I am.\nMateo: When I imagine my dream home, I see a large and\nbeautiful house with at least two floors. It will have a\nlarge entrance and wide stairs, which will be beautiful.\nInside, there will be enough space for a big games room.\nOutside, there will be a pool and a beautiful yard which\nwill be perfect for summer parties. It will be a place for\nthe family to grow.\nEmily: \nWhen I think about my dream home, I see a lovely tiny\nhouse. I like the idea of having a simple life without too\nmany things. My tiny house will be very small, but it will\nbe comfortable because it will be designed to use every\ncorner. The furniture will fit the space and have many\nuses, and everything will be eco-friendly. Small stairs will\nlead to my small bedroom in the space above the living\nroom. My tiny house will show who I really am and allow\nme to work on the things that are really important to me.",
+    "page": 186
+   }
+  ]
+ },
+ "g5en1_03_01": {
+  "wb": [
+   {
+    "c": "3.1 & 3.2",
+    "t": "Teacher:     OK, everyone. Quiet down. Thank you. We have a\nguest today. Maybe you already saw him at the\nshow-and-tell last weekend. He’s Robert Thomson,\nand he’s going to tell us about his job and answer\nsome of your questions.\nRobert:      OK, guys. As you know, I’m Robert Thomson, that’s\nT-H-O-M-S-O-N. Can you guess what I do for a\nliving?\nSam:         You're wearing nice pants, a shirt, and a coat.\nYou may be a businessman?\nRobert:      Sorry, no. What’s your name?\nSam:          Sam.\nRobert:      Nice to meet you, Sam. I’m not a businessman, but I\nsometimes work in an office. I also draw for my job.\nI show my drawings to my clients and the people\nthat work with me.\nJulian:       Oh, me, me, please!\nRobert:       Ha ha. Go ahead! What’s your name?\nJulian:      I’m Julian. If you draw, you might be an artist,\ncorrect?\nRobert:      I might be, but I’m not. Listen. I work in an office, but\nI also work in buildings that are being built, and my\njob can be dangerous, so I wear a helmet.\nSam:          Oh, I know, I know!\nRobert:       Ha ha. OK, tell me. What do I do?\nSam:         So, you work in an office, but you can work outside\non buildings. Your job may also be dangerous, so\nyou wear a helmet, right?\nRobert:       That’s all true.\nSam:          Then you are a firefighter!\nAll children: Of course!\nRobert:       I’m sorry, I’m not.\nAll children: What?\nRobert:      Firefighters don’t draw, and they don’t wear suits!\nI’m going to give you another clue. I help build\nthings like houses and buildings.\nJulian:       I know! You're an engineer. My dad is one, too.\nRobert:       Well done, Julian!",
+    "page": 187
+   },
+   {
+    "c": "3.3",
+    "t": "1 They may work in a news studio.\n2 They may work in an office.\n3 They may work in a factory.",
+    "page": 187
+   },
+   {
+    "c": "3.5",
+    "t": "Boy:    I don’t really know what I might do when I grow up.\nWoman: Well, that’s all right. I can help you decide.\nBoy:   OK. Well, I think I might like to be an actor. What do I\nneed to be a good one?\nWoman: You are going to need to practice lots and meet other\nactors. And it’s important to communicate well.\nBoy:   OK. And what about managers? They need to\ncommunicate well, too, don’t they?\nWoman: Yes. But most importantly, managers need to be good\nleaders in teams.\nBoy:   Right. My cousin is going to be a pilot. What may I\nneed to be a good pilot?\nWoman: Pilots need years of training before they can fly. You\ncan join a flying club now and fly with professional\npilots to get some practice. After high school, you may\njoin the Air Force, too.\nBoy:   What do businesswomen and businessmen need?\nWoman: If you want to be a businessman, you are going to\nneed experience with teamwork as well. You might\nhave some now. I am sure at your school you do lots\nof teamwork with your classmates.\nBoy:   Yes, we do. I like that. My teacher says I’m good at\npainting. I might be an artist in the future.\nWoman: For sure! As an artist, you are going to learn about\nwhich colors combine well so you can make beautiful\nartwork.\nBoy:   And what about a flight attendant? My aunt is one.\nWoman: Your aunt had to learn how to work in small and\nunstable spaces.\nBoy:    Why?\nWoman: Flight attendants need to have the ability to work in\nthe small kitchens and between the seats in airplanes.\nThey must also make sure that they stay calm when\npassengers get frightened.\nBoy:    I can also stay calm when scary things happen.\nWoman: That’s excellent!\nDr. Lee: Children use a lot of energy. So they should have\nthree big meals—breakfast, lunch, and dinner. They\nshould also have three snacks during the day to keep\ntheir energy up.\nTeacher: That makes sense. What should children eat for\nbreakfast?\nDr. Lee: Pancakes with a topping of fruit and honey is a healthy\nmeal full of energy to start the day.\nTeacher: Yummy! What about lunch and dinner?",
+    "page": 187
+   }
+  ]
+ },
+ "g5en1_04_01": {
+  "wb": [
+   {
+    "c": "4.1 & 4.2",
+    "t": "Teacher: Quiet down, kids. Thank you. This is Susan Lee. She’s\na doctor, and she’s here to talk to us about good\neating habits. Thanks for joining us, Dr. Lee.\nDr. Lee: Good morning, kids!\nAll kids: Good morning!\nTeacher: Let’s start with a simple question. How many meals\nand snacks should children have each day?",
+    "page": 187
+   },
+   {
+    "c": "4.4",
+    "t": "Father: It’s snack time, kids! But you should wash your\nhands first!\nChildren: OK, Dad!\nFather: What would you like for your snack, Ella?\nElla:     I want some yogurt with honey, please.\nFather: OK, Ella. What about you, Caleb?\nCaleb:    Can I have cookies and milk?\nFather: Sure, Caleb. And you, Maya? What would you like?\nMaya:     I’d love some fruit with yogurt, Dad.\nFather: All right, Maya. How about you, Nathan?\nNathan: Can I have toast with butter and honey?\nFather: Great choices, everyone!\nJoha said to his son, “If you try to please everyone, you will\nplease no one!” Joha and his son didn’t listen to anyone else for\nthe rest of their trip.",
+    "page": 188
+   }
+  ]
+ },
+ "g5en2_05_01": {
+  "wb": [
+   {
+    "c": "5.1 & 5.2",
+    "t": "Hi, kids! I’m Emma Brookbank. Today, I’m going to tell you a\nstory called Joha and the Donkey. That’s J-O-H-A, Joha and\nthe Donkey. It’s a folk tale. There are many versions of the tale.\nPeople told the story to each other, but didn’t write it down at\nfirst, so it doesn’t have an author. The first book where the story\nappears is very old – it’s from more than 1,000 years ago!\nLet’s get started! Once upon a time, there was a man named\nJoha. One day, he needed to go to a market far away with his\nson. Joha had a donkey. Joha and his son got the donkey ready\nand began their journey. Joha and his son rode on the donkey. In\nthe first village they passed, some people stopped and watched\nJoha and his son. One of the people said, “How terrible for the\ndonkey! It's too much for the donkey to carry two people.” Other\npeople said, “Yes, that’s true!” “Poor donkey!”\nJoha and his son felt bad about what the people said. The son\ngot off the donkey and let his father ride. In the next village they\npassed, some people stopped and watched Joha and his son.\nOne of the people said, “How can the father ride the donkey, and\nlet his son walk? His son will be tired!” Other people said, “Yes,\nthat’s true!” “Poor boy!”\nJoha felt bad about what the people said. He got off the donkey\nand let his son ride. In the next village they passed, some people\nstopped and watched Joha and his son. One of them said, “How\ncan the son ride the donkey, and let his father walk? His father\nwill be tired!” Other people said, “Yes, that’s true!” “Poor man!”\nJoha’s son felt bad about what the people said. He got off the\ndonkey. Joha and his son walked next to the donkey. In the next\nvillage they passed, some people stopped and watched Joha\nand his son. One of them said, “Why don’t they ride the donkey?\nHow silly to walk when they could ride their donkey!”",
+    "page": 188
+   },
+   {
+    "c": "5.4",
+    "t": "Isaiah:    Hi! My name’s Isaiah. I love comedies because they\nmake me laugh until my tummy aches. They have\nfunny characters and situations that bring a smile to\nmy face. Watching or reading comedies helps me\nforget about my problems and reminds me not to\ntake life too seriously.\nValentina: Hi there! I’m Valentina. I love animated movies. I think\nI like them because they bring stories and characters\nto life in a wonderful way. Colorful animations and\nfun adventures capture my imagination and take me\nto a world of fantasy. Animation movies fill my heart\nwith joy.\nMadison: Hello! Madison here. I enjoy sci-fi stories because\nthey take me on exciting adventures to unknown\nplaces. It’s fascinating to see how technology and\ncreativity can work together to create fantastic\nstories. Robots and aliens make everything so cool.\nSci-fi movies make me dream big about the future.\nThomas: Hey! I’m Thomas. My favorite stories are westerns.\nI like them because they transport me to a different\nplace and time. Brave cowboys and cowgirls riding\nhorses and wearing cowboy hats give me a sense\nof adventure. Westerns teach me about bravery,\nfriendship, and standing up for what’s right.",
+    "page": 188
+   }
+  ]
+ },
+ "g5en2_06_01": {
+  "wb": [
+   {
+    "c": "6.1 & 6.2",
+    "t": "Ms. Taylor: Last time I asked you to write an essay about a\ncamping adventure you had. Who wants to be the\nfirst to read their essay?\nNaomi:       Me!\nMs. Taylor: OK, Naomi. What is your essay about?\nNaomi: It’s about a camping adventure I had that didn’t go\nwell. In fact, it was a disaster.\nMs. Taylor: I’m sure your classmates can’t wait to hear all about\nit. Could you read your essay, please?\nNaomi: OK! My mom and I decided to go camping for a\nweekend in Yellowstone National Park. We were\nvery excited about visiting the park.\nWe arrived at the park on Saturday morning and put\nup our tent. Later, when we were having lunch, we\nsaw that the sky was cloudy. We didn’t worry about\nit. But when we were putting on our hiking boots, it\nstarted raining.\nMom said, “No problem! Let’s go hiking anyway!”\nWe put on our coats and off to the forest we went.\nBut the rain became a storm, and the ground\nbecame wet and muddy. We continued hiking, but\nwe fell a few times and got dirty from head to toe.\nA few hours later, we got lost. We were looking at\nthe map when we saw a bear. It was eating some\nred berries and seemed not to see us. I was scared,\nbut Mom told me to back away silently and not call\nhis attention. We were glad to get away from it.\nAfter a while, we found our way back to our tent.\nWe bathed, changed our dirty clothes, and had a\nhot meal. Inside our dry tent, we laughed about the\nwhole situation. Finally, the rain stopped, and we",
+    "page": 189
+   },
+   {
+    "c": "6.4",
+    "t": "I’m Samuel. Let me tell you about the best camping trip I ever\nhad. When I was ten, my parents, two sisters, and I stayed at\nLake Tahoe for a whole week during the summer. The weather\nwas perfect, and the sun was shining brightly every single day!\nMy family and I did so many fun outdoor activities together.\nWe went canoeing on the lake every day. Fishing there was\nfun, too. We just sat by the water, relaxing and waiting for the\nfish to bite. I remember that we also went rock climbing in\nthe mountains that surround the lake. It was my first climbing\nadventure, and I loved it. But my mom didn’t like it much. My\nsisters and I could hear our mom shouting at us to come down\nwhile we were climbing even the smallest rocks. We went\nhiking in the forest, too.\nAt night, we sat around the campfire while roasting hot dogs.\nThey tasted so good!\nThat camping trip had everything: sunshine, fun activities, and\ndelicious food. I’m sure I’ll never forget it!\nWhat has Hazel lost?\nHazel:       Oh, no! Mom, I can’t find it!\nMom:         What can’t you find? Your ticket? It’s in your bag.\nHazel:       No, my passport. I think I’ve lost it!\nMom:        Oh, no! You’ve left it at home. Sorry, Sir, but we have\nto go back home.\nTaxi driver: No problem!\nWhere has she found it?\nMom:         Go inside quickly and get your passport.\nHazel:       I think I know where it is.\nMom:         Did you find it?\nHazel:       Yes.\nMom:         Was it in the drawer?\nHazel: No. I thought it was on the desk next to the laptop,\nbut it was on my bed.\nMom:         Gee! We can go now.\nTaxi driver: OK!\nHow much is the ride?\nTaxi driver:       We’ve arrived.\nMom:               How much does the ride cost?",
+    "page": 189
+   }
+  ]
+ },
+ "g5en2_07_01": {
+  "wb": [
+   {
+    "c": "7.1 & 7.2",
+    "t": "Where are Hazel and her mom?\nMom: Hurry up, Hazel! Or we won’t arrive at the airport on\ntime.\nHazel: I’m almost ready, Mom! I just need to print the ticket.\nMom: Do it quickly, please! I’ve called the taxi, and it’ll be\nhere any minute now.\nHazel: It’s printed. I’ll put it in my bag.\nMom:         The taxi has arrived. Let’s go!\nWhat terminal does Hazel’s flight depart from?\nMom: Good morning! Could you please take us to the\nairport?\nTaxi driver: Sure! What terminal does your flight depart from?\nMom:          Terminal 4.\nTaxi driver: Are you sure? There’s no Terminal 4.\nMom:          Are you certain about that?\nTaxi driver: Yes.\nMom:          Oh, I see. It’s Gate 4 in Terminal 3.\nTaxi driver: Off we go, then.",
+    "page": 189
+   },
+   {
+    "c": "7.4 & 7.5",
+    "t": "Announcement 1\nYour attention please on platform eight. We are sorry to\nannounce that the train to London has been canceled.",
+    "page": 190
+   }
+  ]
+ },
+ "g5en2_08_01": {
+  "wb": [
+   {
+    "c": "8.1",
+    "t": "Connor: Welcome to the Young Designer competition! We have\nsix young designers here today. What’s your name?\nCamila: Camila.\nConnor: What have you brought, Camila?\nCamila: A pretty necklace that I’ve made by hand. It looks\nlovely on simple clothes.\nConnor: It’s beautiful! How long have you made necklaces?\nCamila: For a few years.\nConnor: Thanks, Camila! Hi there! What’s your name?\nJulian: I’m Julian.\nConnor: What are you going to show us, Julian?\nJulian: This amazing spotted tie with a red background and\nbright colors.\nConnor: Why have you decided to make ties?\nJulian: When my sister got married, I had to wear a tie. But\nI couldn’t find one I liked. So, I decided to make my\nown, and here I am!\nConnor: It’s an impressive tie, Julian! Thank you. And you are …\nKeiko: Keiko.\nConnor: Hello, Keiko! What do you want to show us?\nKeiko: These pretty colorful earrings.\nConnor: They look wonderful! Why do you enjoy making\nearrings?\nKeiko: Because they help girls show their own style.\nConnor: Thanks, Keiko! Hi there! What’s your name?\nLaila:   My name’s Laila.\nConnor: What do you want to show us?\nLaila:   This amazing bracelet made of natural materials.\nConnor: It’s really nice! How long have you made bracelets?\nLaila:   For about a year now.\nConnor: Thanks, Laila! Hello! What’s your name?\nJayden: I’m Jayden.\nConnor: What have you brought to show us, Jayden?\nJayden: This painted leather belt.\nConnor: What gave you the idea for it?\nJayden: Girls have lots of belts to match their clothes. So I’ve\nthought of putting a lot of colors in one belt.\nConnor: That’s very creative! Thanks, Jayden! Let’s see what\nthe judges think of these fantastic creations.",
+    "page": 190
+   },
+   {
+    "c": "8.2",
+    "t": "Anna:  Hey there! I’m Anna. Can I ask you some questions\nabout favorite items?\nClare: Sure! Go ahead!\nAnna: What’s your name?\nClare: I’m Clare.\nAnna: Do you have a favorite item?\nClare: Yeah! It’s a necklace.\nAnna: That’s cool! How long have you had it?\nClare: For a year. My dad bought it for me.\nAnna: Can you tell me more about your necklace?\nClare: It’s made of black leather, and it has a silver pendant.\nAnna: Thanks for answering my questions!\nClare: No problem!\nAnna:  Hi! My name’s Anna. Can I ask you a few questions\nabout favorite items?\nGianna: Of course!\nAnna: What’s your name?\nGianna: I’m Gianna.\nAnna: What’s your favorite item?\nGianna: It’s a belt that my mom made for me.\nAnna: That’s cool! What’s it made of?\nGianna: It’s made of cotton, and the buckle is metal.\nAnna: And what color is it?\nGianna: It’s a striped belt, and it’s pink and white.\nAnna: How long have you had it?\nGianna: For six months.\nAnna: Thanks for answering my questions!\nGianna: You’re welcome!",
+    "page": 190
+   }
+  ]
+ }
+}
