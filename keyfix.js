@@ -12,7 +12,7 @@
   }
   function load(){
     if(LOADED)return Promise.resolve(MAP);
-    return fetch('keyfix.json?v=1',{cache:'no-cache'})
+    return fetch('keyfix.json?v=2',{cache:'no-cache'})
       .then(function(r){ if(!r.ok) throw new Error('http'); return r.json(); })
       .then(function(a){ build(a); return MAP; })
       .catch(function(){ build([]); return MAP; });
@@ -34,15 +34,3 @@
     var list=MAP[l.id];
     if(!list)return;
     for(var i=0;i<list.length;i++){ try{ setPath(l,list[i].path,list[i].value) }catch(e){} }
-    l.__kf=1;
-  }
-  load().then(function(){
-    var OR=window.render;
-    if(OR){
-      window.render=function(){
-        try{ if(st&&st.l) apply(st.l) }catch(e){}
-        return OR.apply(this,arguments);
-      };
-    }
-  });
-})();
