@@ -34,3 +34,15 @@
     var list=MAP[l.id];
     if(!list)return;
     for(var i=0;i<list.length;i++){ try{ setPath(l,list[i].path,list[i].value) }catch(e){} }
+    l.__kf=1;
+  }
+  load().then(function(){
+    var OR=window.render;
+    if(OR){
+      window.render=function(){
+        try{ if(st&&st.l) apply(st.l) }catch(e){}
+        return OR.apply(this,arguments);
+      };
+    }
+  });
+})();
