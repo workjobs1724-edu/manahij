@@ -154,6 +154,9 @@
   };
   var NOAUD='النص المكتوب غير متوفر: دليل المعلم المتاح لا يتضمن نصوصًا مجمّعة لمسارات هذا الصف. التسجيل الصوتي الأصلي يعمل بالضغط على زر التشغيل.';
   window.scr=function(){
+   /* code12's scr() reads st.l.sc.as directly; lessons with no sc at all threw a
+      TypeError and left the Script tab empty. Give it an empty object. */
+   try{ if(window.st&&st.l&&!st.l.sc) st.l.sc={}; }catch(e){}
    var r=OS.apply(this,arguments);
    try{
     var g=String((window.D&&D.g)||''), body=document.getElementById('body');
