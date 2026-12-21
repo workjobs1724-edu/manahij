@@ -176,6 +176,15 @@
      d.innerHTML='<h3>\u{1F3A7} \u0646\u0635 \u0627\u0644\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u0635\u0648\u062a\u064a</h3><p class="hint">'+NOAUD+'</p>';
      body.insertBefore(d, body.firstChild);
     }
+    /* an empty Script tab reads as a broken site: say so plainly when the lesson
+       has neither a script nor a recording. */
+    var bx=body.querySelectorAll('.box'), pl=(body.innerText||'').replace(/\s+/g,' ').trim();
+    if(!bx.length && pl.length<130){
+     var d2=document.createElement('div');
+     d2.className='box'; d2.dir='rtl';
+     d2.innerHTML='<h3>🎧 نص التسجيل الصوتي</h3><p class="hint">مفيش نص أو تسجيل متاح لهذا الدرس.</p>';
+     body.insertBefore(d2, body.firstChild);
+    }
    }catch(e){}
    return r;
   };
