@@ -460,5 +460,11 @@
   "size": 157099,
   "sha256": "3333a925c44908f9a11d05c0ec190cc5da56a00c1ee3b29d902834127d03e255",
   "b64": "warqa/src/g4-t1-math-placevalue.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/add-props-estimate.pdf",
+  "size": 134205,
+  "sha256": "c7b5e12bf87885f40fa420e0d3043dd03150dd905ef6be72253552e0f989fce6",
+  "b64": "warqa/src/g4-t1-math-addprops.pdf.b64"
  }
 ]
