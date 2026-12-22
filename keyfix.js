@@ -135,7 +135,7 @@
 (function(){
  var SC=null;
  function put(l){ if(!l||!l.id||!SC)return; if(l.sc)return; var v=SC[l.id]; if(!v)return; try{l.sc=v}catch(e){} }
- fetch('scmap.json?v=1',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.json() })
+ fetch('scmap.json?v=2',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.json() })
  .then(function(m){ SC=m; var OR=window.render;
    if(OR){ window.render=function(){ try{ if(window.st&&st.l) put(st.l) }catch(e){} return OR.apply(this,arguments) }; }
  }).catch(function(){});
