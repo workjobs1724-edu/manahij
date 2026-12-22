@@ -64,5 +64,71 @@
   "drive_id": "1lRUuSpLznBcuzW-gBQIQk5JHcLBy634p",
   "size": 442726,
   "sha256": "d55d526da4cd40009b576cdb75623a080a86329cd35738df3586b10ba1430c05"
+ },
+ {
+  "path": "warqa/g6/t1/science-cell.pdf",
+  "size": 174756,
+  "sha256": "8142776f09416eaf9528f1eb0700e941e076a7c10ea0e269677b1b7e0f007dce",
+  "b64": "warqa/src/g6-t1-science-cell.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science-plant-animal.pdf",
+  "size": 171257,
+  "sha256": "e024fc8a5a2d424f556e1fff6e8cc744190fba8bc68d2ce2a5ba9627b1cadd88",
+  "b64": "warqa/src/g6-t1-science-plant-animal.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science-heredity.pdf",
+  "size": 162193,
+  "sha256": "d97193974acaa06487e4650c5b8beca3a5f71b5534367bff9666936f9b744be3",
+  "b64": "warqa/src/g6-t1-science-heredity.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science-plants.pdf",
+  "size": 169523,
+  "sha256": "a3f3aa1afc9effc7fc8fa37da794ea937e53ddf823ca173a6b81ed1fdccf1172",
+  "b64": "warqa/src/g6-t1-science-plants.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science-digest.pdf",
+  "size": 158336,
+  "sha256": "26aed770117cd5deb8e8b0927ec76b2a69fd8b090305e4da05b3c6dda7457ab3",
+  "b64": "warqa/src/g6-t1-science-digest.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-gcf.pdf",
+  "size": 158947,
+  "sha256": "1a40c83c317dc4f9c494a48607c4d78c30d88207362107296de168de9652f9f2",
+  "b64": "warqa/src/g6-t1-math-gcf.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-equivalent.pdf",
+  "size": 156040,
+  "sha256": "95916a72dc1964e0ac6d262696ae1ea8256abdb0e979c1747f965ce7e693a066",
+  "b64": "warqa/src/g6-t1-math-equivalent.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-order-ops.pdf",
+  "size": 94608,
+  "sha256": "f0104a37f0a23dc470f1d140dc61e63dd366f90665b520b41f531a1ea907dc42",
+  "b64": "warqa/src/g6-t1-math-order-ops.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-expressions.pdf",
+  "size": 112471,
+  "sha256": "af510cf92f12de3c714a1cfba5e8e8f3324fa70e3663b63da00d0465fefeb73c",
+  "b64": "warqa/src/g6-t1-math-expressions.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-functions.pdf",
+  "size": 118355,
+  "sha256": "a233e520f0048c2ab0b80a6a1c899eaedd2b3982eb86071d4854a8bba8e2f10d",
+  "b64": "warqa/src/g6-t1-math-functions.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-stats.pdf",
+  "size": 120262,
+  "sha256": "3632c9894a75f639b778fa7fef092bc4819ed9b71e649757b7e2f7e2351a78bf",
+  "b64": "warqa/src/g6-t1-math-stats.pdf.b64"
  }
 ]
