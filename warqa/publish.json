@@ -352,5 +352,11 @@
   "size": 217739,
   "sha256": "06fec8b154e0e911a7ae74a8ebc7d8e1bd5ef3ae4f269e2225bf5bcc83621c37",
   "b64": "warqa/src/g4-t1-science-infection.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/place-value.pdf",
+  "size": 198696,
+  "sha256": "7403e74be0f05dcd4b5d908098409e6e176f3a17df162cafc3c6f555d5f05eb1",
+  "b64": "warqa/src/g4-t1-math-place-value.pdf.b64"
  }
 ]
