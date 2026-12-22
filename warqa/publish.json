@@ -784,5 +784,101 @@
   "drive_id": "1R9jgxRoF-Ln0D5zKYxPzTsFtAIzhTqbA",
   "size": 423680,
   "sha256": "75595b57205f38913bd7e78a11497d05932ad82cfeb4f9f29e4f3be6696016ba"
+ },
+ {
+  "path": "warqa/en/g8/t1/01-01.pdf",
+  "drive_id": "1Zi7cE74Eg6Zpb9bNjs9whnOhL9H06eth",
+  "size": 122438,
+  "sha256": "0d25c315e9c627227bc5b9ef63e8466cee731d51d17f763195ac249b6a2701c5"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-01.pdf",
+  "drive_id": "1Yql-ChzqiQjeqDV5XkcGvgQmGUp7aRau",
+  "size": 138670,
+  "sha256": "53425cd50a699c7ca5d976e9dd9d48f4fb5ef0faded8b582cc7619f45f55dd59"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-02.pdf",
+  "drive_id": "1dtdFsOm5Es7eOpcPCWUJgIZEhrm-tL_r",
+  "size": 126112,
+  "sha256": "83f4fcd3f4b7bd9beb356e8ae0ed40094494e2cf79d0e4c10ac794e177f4a31b"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-03.pdf",
+  "drive_id": "1qx8MxWgaTciKVbFx8RYc8m5Da-WIsiwb",
+  "size": 123601,
+  "sha256": "bd12385ad880c58528e3b0aa9e63c7b11264656473af6f66a4584df330925c82"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-04.pdf",
+  "drive_id": "1BgNw-rKmji2oH_LJCA0xGEq2Tv20xprt",
+  "size": 121143,
+  "sha256": "d09235ff911bb041e1980ba0c429a0420050ca4d528f4bcf2992ef71deaa799e"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-05.pdf",
+  "drive_id": "1Xo7fTu2Sxv7FOUZIv9Dn6qnkeffUX3_q",
+  "size": 116018,
+  "sha256": "f03c90732189aaef71705db750c99b3408107afdb9adfa77cf9586464e6b0bc2"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-06.pdf",
+  "drive_id": "1mU2fvrKuMJYLHawoq540eP5XmEnhzlYQ",
+  "size": 121027,
+  "sha256": "6b986de4137750f7749029ed85bb21febbe1f152a81ab5b4348a3dd6bcf9df6a"
+ },
+ {
+  "path": "warqa/en/g8/t1/02-07.pdf",
+  "drive_id": "1x0lYyYn8Ci8oD8zxeLtVFwhN5iKC7wDA",
+  "size": 116903,
+  "sha256": "51a0f2ab65692f86c1d13fff579113c0fadca3a640c6965aa24b2954308e2664"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-01.pdf",
+  "drive_id": "1sCqRu99wez265QxMEc7u2wY5_tq5EcMP",
+  "size": 121193,
+  "sha256": "e909c12b7e3f48dfe3165ead7a0d33c3c9a7a104e36f5b1be5a6691fec7997b4"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-02.pdf",
+  "drive_id": "16m4otrmocu-q36WwXzF-CdwSLSZ0NB6b",
+  "size": 122459,
+  "sha256": "2f17b807caec73ae22ec88a8d070d030958c90232171af09cde34420e45d9f47"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-03.pdf",
+  "drive_id": "1bG7NWlcFpMbFGUsind_E9vd1YzNI1hYB",
+  "size": 134677,
+  "sha256": "12dcfbf4ab35649d4e1177140818a10309a9ad30db4a566267b762f01d5f75a2"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-04.pdf",
+  "drive_id": "13WDOxzGQsF6_xSx2NX0fE4voRoAIwvTe",
+  "size": 113920,
+  "sha256": "66adebc7bcc85063bdb561b236bd25ba9e475d0e23d0b810bfe5cb05d1b02aff"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-05.pdf",
+  "drive_id": "1nvEHQIR_Vrd-DgsvWHRXLMT23J44X08J",
+  "size": 131359,
+  "sha256": "93e8eab59e5c3bfe67e2771a844f5fc08039943c2add79de30257f9a0d68f239"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-06.pdf",
+  "drive_id": "1zCJ0cElErkd9pLdb3O4rK7QnEgPh39_2",
+  "size": 123829,
+  "sha256": "c8a663edfcadaef8faef7ade472107a5f7f173e4b97460458bd5e82378235aac"
+ },
+ {
+  "path": "warqa/en/g9/t1/01-07.pdf",
+  "drive_id": "1rEEtq3tcawTjv2neK-_16SxIbqywJ5sN",
+  "size": 117700,
+  "sha256": "9efdb86936b25970c2b7199580d6f67e13dfaa6ba55b418f4649a66fecdda66b"
+ },
+ {
+  "path": "warqa/en/g9/t1/02-01.pdf",
+  "drive_id": "1O6yhgWYBb1oGXJdAjKj3gdbtLAzV_9AW",
+  "size": 125429,
+  "sha256": "dae655ef9ee3593aa8f7d99cd91915c4f281f8de82206298441543e7bc48c621"
  }
 ]
