@@ -258,5 +258,35 @@
    "title": "تمثيل الكسور العشرية",
    "pdf": "warqa/g5/t1/math/decimals-represent.pdf"
   }
+ ],
+ "g5/t1/science": [
+  {
+   "title": "تصنيف المخلوقات الحية",
+   "pdf": "warqa/g5/t1/science/classify.pdf"
+  },
+  {
+   "title": "النباتات",
+   "pdf": "warqa/g5/t1/science/plants.pdf"
+  },
+  {
+   "title": "الآباء والأبناء",
+   "pdf": "warqa/g5/t1/science/parents-offspring.pdf"
+  },
+  {
+   "title": "العلاقات في الأنظمة البيئية",
+   "pdf": "warqa/g5/t1/science/ecosystem-relations.pdf"
+  },
+  {
+   "title": "الدورات والتغيرات في الأنظمة البيئية",
+   "pdf": "warqa/g5/t1/science/cycles-changes.pdf"
+  },
+  {
+   "title": "معالم سطح الأرض",
+   "pdf": "warqa/g5/t1/science/landforms.pdf"
+  },
+  {
+   "title": "حماية الموارد",
+   "pdf": "warqa/g5/t1/science/resources.pdf"
+  }
  ]
 }
