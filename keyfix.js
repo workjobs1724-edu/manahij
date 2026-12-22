@@ -379,19 +379,23 @@
 })();
 
 /* deep link: ?g=<grade>&subj=<index> opens that subject directly, so a subject page
-   (and its curriculum-distribution tab) can be shared as one URL. */
+   (and its curriculum-distribution tab) can be shared as one URL. The app re-renders
+   the grade view after load, so we re-apply until the subject page sticks. */
 (function(){
  try{
   var m=location.search.match(/[?&]subj=(\d+)/); if(!m) return;
-  var k=+m[1], tries=0;
+  var k=+m[1], ticks=0;
+  var want="";
+  try{ want=(typeof SUBJ!=='undefined'&&SUBJ[k])?SUBJ[k].n:""; }catch(e){}
   var iv=setInterval(function(){
-   tries++;
+   ticks++;
    try{
-    if(typeof D!=='undefined'&&D&&D.lessons&&D.lessons.length&&typeof subj==='function'){
-      clearInterval(iv); subj(k);
-    }
+    if(typeof D==='undefined'||!D||!D.lessons||!D.lessons.length||typeof subj!=='function') return;
+    var head=(document.querySelector('#app h2')||{}).textContent||"";
+    if(want && head.indexOf(want)>=0){ clearInterval(iv); return; }
+    subj(k);
    }catch(e){}
-   if(tries>60) clearInterval(iv);
-  },250);
+   if(ticks>40) clearInterval(iv);
+  },350);
  }catch(e){}
 })();
