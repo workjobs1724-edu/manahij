@@ -110,6 +110,7 @@ table.spec tr.tot td{background:#f6faf7;font-weight:800}
     <p class="hint" id="note" style="margin:8px 0 0"></p>
   </div>
 
+  <div id="pdfs" class="card" style="display:none"></div>
   <div id="paper" style="display:none"></div>
 </main>
 <footer class="site" style="text-align:center;padding:18px 10px 28px;color:#0b6b4d;font-weight:800;font-size:15px;border-top:3px solid var(--gold);margin-top:20px;background:#fff">
@@ -416,7 +417,8 @@ function bankItemsFor(g,subject,sel){
           if(!q) return;
           out.push({q:q, lid:q.__lesson||("bank:"+(mine[e].file||e)), ltitle:q.__lesson||bankEntryLesson(mine[e])||"ورقة عمل",
             unit:mine[e].unit||"", lang:mine[e].lang||(subject==="English"?"en":"ar"),
-            bloom:bloomOf(q), type:q.t, diff:diffOf(q), marks:q.marks||0});
+            bloom:bloomOf(q), type:q.t, diff:diffOf(q), marks:q.marks||0,
+            pdf:mine[e].pdf||mine[e].worksheet||""});
         });
       });
       return out;
@@ -618,6 +620,16 @@ function draw(spec){
   h+='<div class="pfoot">المناهج التفاعلية - إعداد: المشرف الأكاديمي محمد مصباح · من بنك أسئلة الموقع</div>';
   var p=$("paper"); p.innerHTML=h; p.style.display="block"; $("print").disabled=false;
   p.scrollIntoView({behavior:"smooth",block:"start"});
+  try{
+   var pdfs={}; spec.items.forEach(function(it){ if(it.pdf) pdfs[it.pdf]=1 });
+   var keys=Object.keys(pdfs), box=$("pdfs");
+   if(keys.length){
+    box.style.display="block";
+    box.innerHTML='<b style="color:#084d35">ورقة الطالب المطبوعة (PDF):</b><div style="margin-top:6px">'+keys.map(function(p){
+      return '<a href="'+esc(ROOT+p)+'" target="_blank" rel="noopener" style="display:inline-block;margin:2px 6px 2px 0;color:#0b6b4d;font-weight:700">⬇ '+esc(p.split("/").pop())+'</a>';
+    }).join("")+'</div><p class="hint" style="margin:6px 0 0">دي الورقة الأصلية اللي الطالب بياخدها. اللي فوق توليفة تدريبية من نفس الأسئلة.</p>';
+   } else { box.style.display="none"; box.innerHTML=""; }
+  }catch(e){}
   var cov={}; spec.items.forEach(function(it){ cov[it.ltitle]=(cov[it.ltitle]||0)+1 });
   var covTxt=Object.keys(cov).map(function(k){return k+" ("+cov[k]+")"}).join(" · ");
   $("note").textContent="تغطية الدروس: "+covTxt+(spec.short?(" — ملاحظة: "+spec.short+" سؤال بره توزيع بلوم المطلوب لأن المستويات المطلوبة مش متوفرة."):"");
