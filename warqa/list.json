@@ -288,5 +288,55 @@
    "title": "حماية الموارد",
    "pdf": "warqa/g5/t1/science/resources.pdf"
   }
+ ],
+ "g6/t2/science": [
+  {
+   "title": "نظام الأرض والشمس",
+   "pdf": "warqa/g6/t2/science/earth-sun.pdf"
+  },
+  {
+   "title": "نظام الأرض والشمس والقمر",
+   "pdf": "warqa/g6/t2/science/earth-sun-moon.pdf"
+  },
+  {
+   "title": "النظام الشمسي",
+   "pdf": "warqa/g6/t2/science/solar-system.pdf"
+  },
+  {
+   "title": "النجوم والمجرات",
+   "pdf": "warqa/g6/t2/science/stars-galaxies.pdf"
+  },
+  {
+   "title": "الخصائص الفيزيائية للمادة",
+   "pdf": "warqa/g6/t2/science/physical-properties.pdf"
+  },
+  {
+   "title": "الماء والمخاليط",
+   "pdf": "warqa/g6/t2/science/water-mixtures.pdf"
+  },
+  {
+   "title": "التغيرات الكيميائية",
+   "pdf": "warqa/g6/t2/science/chemical-changes.pdf"
+  },
+  {
+   "title": "الخصائص الكيميائية",
+   "pdf": "warqa/g6/t2/science/chemical-properties.pdf"
+  },
+  {
+   "title": "الحركة",
+   "pdf": "warqa/g6/t2/science/motion.pdf"
+  },
+  {
+   "title": "القوى والحركة",
+   "pdf": "warqa/g6/t2/science/forces-motion.pdf"
+  },
+  {
+   "title": "الكهرباء",
+   "pdf": "warqa/g6/t2/science/electricity.pdf"
+  },
+  {
+   "title": "المغناطيسية",
+   "pdf": "warqa/g6/t2/science/magnetism.pdf"
+  }
  ]
 }
