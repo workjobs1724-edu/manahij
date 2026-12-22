@@ -436,5 +436,17 @@
   "size": 181443,
   "sha256": "51322c5018ed26ae40395928bb9df0c845f0511bebbeafa2c07a272025c50f7e",
   "b64": "warqa/src/g6-t1-math-funcs.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/nafs-alg.pdf",
+  "size": 174867,
+  "sha256": "395ff444e8471d4af7efc2781587597ed14c57130773664b7979d964d939cab4",
+  "b64": "warqa/src/g6-t1-math-nafs-alg.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/equations.pdf",
+  "size": 109438,
+  "sha256": "f7f3e200139146ff2b1a11de98ca1b493a5973cf4ae0bc7b492cfca81587650b",
+  "b64": "warqa/src/g6-t1-math-equations.pdf.b64"
  }
 ]
