@@ -399,3 +399,51 @@
   },350);
  }catch(e){}
 })();
+
+/* worksheet PDF per lesson: if warqa/index.json has an entry {lesson, pdf} for the
+   lesson being viewed, show a download link on the lesson page. No index or no
+   entry → nothing is added and nothing else changes. */
+(function(){
+ var PDFS=null, TRIED=false;
+ function normList(j){
+  if(!j) return [];
+  if(Array.isArray(j)) return j;
+  var k=["papers","items","files","sheets","worksheets","sets"];
+  for(var i=0;i<k.length;i++){ if(Array.isArray(j[k[i]])) return j[k[i]]; }
+  return [];
+ }
+ function load(){
+  if(TRIED) return; TRIED=true;
+  fetch("warqa/index.json?t="+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json() })
+   .then(function(j){
+    var list=normList(j), m={};
+    list.forEach(function(e){
+     if(!e||typeof e!=="object") return;
+     var id=e.lesson||e.lesson_id||e.lid||"";
+     var pdf=e.pdf||e.worksheet||"";
+     if(id&&pdf) m[String(id)]=String(pdf);
+    });
+    PDFS=m;
+   }).catch(function(){});
+ }
+ function attach(){
+  try{
+   if(!PDFS||!window.st||!st.l) return;
+   var p=PDFS[String(st.l.id)]; if(!p) return;
+   if(document.getElementById("wqpdf")) return;
+   var tabs=document.querySelector("#app .tabs"); if(!tabs) return;
+   var a=document.createElement("a");
+   a.id="wqpdf"; a.href=p; a.target="_blank"; a.rel="noopener";
+   a.textContent=(st.l.lang==="ar"?"📄 ورقة العمل (PDF)":"📄 Worksheet (PDF)");
+   a.style.cssText="display:inline-block;margin:10px 0 0;padding:7px 14px;border-radius:10px;background:#0b6b4d;color:#fff;font-weight:800;font-size:13.5px;text-decoration:none";
+   tabs.parentNode.insertBefore(a, tabs.nextSibling);
+  }catch(e){}
+ }
+ try{
+  if(typeof window.render==="function"){
+   var OR=window.render;
+   window.render=function(){ var r=OR.apply(this,arguments); setTimeout(attach,0); return r; };
+  }
+ }catch(e){}
+ load(); setTimeout(attach,1500);
+})();
