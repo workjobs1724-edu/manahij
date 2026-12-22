@@ -18,61 +18,120 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Download the 11 approved worksheets from Drive
-        shell: bash
+      - name: Validate warqa/publish.json
+        shell: python3 {0}
         run: |
-          set -euo pipefail
-          fetch() {
-            local id="$1" path="$2"
-            mkdir -p "$(dirname "$path")"
-            curl -fsSL --retry 3 --retry-delay 2 \
-              "https://drive.usercontent.google.com/download?id=${id}&export=download" \
-              -o "$path"
-          }
-          fetch 1mETFstK-q5fzt0Ymxkbjdu9Pn11CJICV warqa/g1/t1/science.pdf
-          fetch 1ejywkNRDjPiwliv0urbJ1BHWAapOuftH warqa/g1/t1/math.pdf
-          fetch 15tuNnLvk1tthY0s3HaW0uNOuXkKEUTg1 warqa/g1/t1/islamic.pdf
-          fetch 1byJSwgV7Q4cYDVwvhw5iZh1EbtmjAY1S warqa/g1/t1/arabic.pdf
-          fetch 1-9NLYKWj65dTEKaor5S6qKKJh-LOk63o warqa/g1/t1/english.pdf
-          fetch 1xqPcA4cfB2LncWR4bMamVk7y_kA3lDjY warqa/g1/t2/life.pdf
-          fetch 1iFUryQ4ZT7VdIUWG6jZKjzmsiGBmRK9d warqa/g2/t1/arabic.pdf
-          fetch 1Dncf9Y2Zrr7Mkmvf4HgaqCujzDee2mSF warqa/g2/t1/islamic.pdf
-          fetch 1lGmWtLIjHsh9WQrkE3QkwR9VphgfJuMT warqa/g2/t1/english.pdf
-          fetch 1QGPXoRkBMoJkD_LxklHYhqmUQ9icoolV warqa/g2/t1/life.pdf
-          fetch 1lRUuSpLznBcuzW-gBQIQk5JHcLBy634p warqa/g2/t2/math.pdf
+          import json, os, re, sys
 
-      - name: Verify size and SHA-256 (stop without committing on any mismatch)
-        shell: bash
+          LIST = "warqa/publish.json"
+          MAX_FILES = 50
+          MAX_BYTES = 5 * 1024 * 1024
+
+          if not os.path.isfile(LIST):
+              sys.exit("::error::%s not found" % LIST)
+          try:
+              data = json.load(open(LIST, encoding="utf-8"))
+          except Exception as e:
+              sys.exit("::error::%s is not valid JSON: %s" % (LIST, e))
+          if isinstance(data, dict):
+              data = data.get("files") or data.get("items") or []
+          if not isinstance(data, list) or not data:
+              sys.exit("::error::%s has no entries" % LIST)
+          if len(data) > MAX_FILES:
+              sys.exit("::error::%d entries, the limit is %d per run" % (len(data), MAX_FILES))
+
+          errors, plan = [], []
+          for i, e in enumerate(data):
+              where = "entry %d" % i
+              if not isinstance(e, dict):
+                  errors.append("%s is not an object" % where); continue
+              path = e.get("path"); did = e.get("drive_id")
+              size = e.get("size"); sha = e.get("sha256")
+              missing = [k for k, v in (("path", path), ("drive_id", did), ("size", size), ("sha256", sha)) if v in (None, "")]
+              if missing:
+                  errors.append("%s (%s): missing %s" % (where, path or "?", ", ".join(missing))); continue
+              path = str(path)
+              if not path.startswith("warqa/"):
+                  errors.append("%s: path must start with warqa/ (got %s)" % (where, path)); continue
+              if path.startswith("/") or ".." in path.split("/"):
+                  errors.append("%s: absolute paths and .. are not allowed (got %s)" % (where, path)); continue
+              if not path.lower().endswith(".pdf"):
+                  errors.append("%s: only .pdf files are allowed (got %s)" % (where, path)); continue
+              try:
+                  size = int(size)
+              except Exception:
+                  errors.append("%s: size must be an integer (got %r)" % (where, e.get("size"))); continue
+              if size <= 0 or size > MAX_BYTES:
+                  errors.append("%s: size %d is outside 1..%d bytes" % (where, size, MAX_BYTES)); continue
+              sha = str(sha).strip().lower()
+              if not re.fullmatch(r"[0-9a-f]{64}", sha):
+                  errors.append("%s: sha256 must be 64 hex characters (got %r)" % (where, sha)); continue
+              did = str(did).strip()
+              if not re.fullmatch(r"[A-Za-z0-9_-]{10,}", did):
+                  errors.append("%s: drive_id looks wrong (got %r)" % (where, did)); continue
+              if any(p[0] == path for p in plan):
+                  errors.append("%s: duplicate path %s" % (where, path)); continue
+              plan.append((path, did, size, sha))
+
+          if errors:
+              for x in errors:
+                  print("::error::%s" % x)
+              sys.exit("validation failed: %d problem(s), nothing was downloaded or committed" % len(errors))
+
+          with open("/tmp/plan.tsv", "w", encoding="utf-8") as f:
+              for p in plan:
+                  f.write("%s\t%s\t%d\t%s\n" % p)
+          print("validated %d entr%s" % (len(plan), "y" if len(plan) == 1 else "ies"))
+
+      - name: Download and verify (size + sha256)
+        shell: python3 {0}
         run: |
-          set -euo pipefail
-          fail=0
-          check() {
-            local path="$1" size="$2" sha="$3" got_size got_sha
-            if [ ! -f "$path" ]; then echo "MISSING  $path"; fail=1; return; fi
-            got_size=$(stat -c%s "$path")
-            got_sha=$(sha256sum "$path" | cut -d' ' -f1)
-            if [ "$got_size" != "$size" ] || [ "$got_sha" != "$sha" ]; then
-              echo "MISMATCH $path  size=$got_size (want $size)  sha=$got_sha (want $sha)"
-              fail=1
-            else
-              echo "ok       $path  $got_size bytes"
-            fi
-          }
-          check warqa/g1/t1/science.pdf 437593 c6a48de98383451a8025d7aa048744e90c8098e0ae747c25a2ff1933383219f5
-          check warqa/g1/t1/math.pdf 411419 1be10518d38c88396bf516d01a2653c14a90e4d5d5c37dbba97285b5cae758cf
-          check warqa/g1/t1/islamic.pdf 440587 92e2e419e07bd9f155576be67db6cbca498f8c6edd08d41a6afdd22101351c91
-          check warqa/g1/t1/arabic.pdf 445769 572dc6237fa5737f616da6e9bee7ae6145dcbe700bb9d6cf8128e2829aa022ac
-          check warqa/g1/t1/english.pdf 267774 70918c2ee68921e64c336a484cf56ac551b64d006cfb83321dce57e115270c04
-          check warqa/g1/t2/life.pdf 204570 eacb073e89c6420a995506e8512ee36fb79cd7c99869e86621d97f66371e7119
-          check warqa/g2/t1/arabic.pdf 444985 1e46b6b63e017bf0b61fca0a6d78668fbda02801f1fbccb2966fea33c6d64c6e
-          check warqa/g2/t1/islamic.pdf 433419 9c1b34f2bb9d0acaf14385770afa50f759b4cb645614f5dce6c39d167b60dcd3
-          check warqa/g2/t1/english.pdf 246293 b87375d1c4b2e0404cdc08f1286754254d547f1bdf202060da477d7101f53392
-          check warqa/g2/t1/life.pdf 432815 867d2c9f3e57b698dd3f865903c9bf2ea05c29cb0488fcf84a1cf0b8e3a9b72d
-          check warqa/g2/t2/math.pdf 442726 d55d526da4cd40009b576cdb75623a080a86329cd35738df3586b10ba1430c05
-          if [ "$fail" -ne 0 ]; then
-            echo "::error::verification failed — nothing was committed"
-            exit 1
-          fi
+          import hashlib, os, sys, time, urllib.request
+
+          plan = [l.rstrip("\n").split("\t") for l in open("/tmp/plan.tsv", encoding="utf-8") if l.strip()]
+          written, skipped, failed = [], [], []
+
+          for path, did, size, sha in plan:
+              size = int(size)
+              if os.path.isfile(path):
+                  h = hashlib.sha256(open(path, "rb").read()).hexdigest()
+                  if h == sha and os.path.getsize(path) == size:
+                      print("skip     %s (already in the repo, same sha256)" % path)
+                      skipped.append(path); continue
+
+              url = "https://drive.usercontent.google.com/download?id=%s&export=download" % did
+              tmp = "/tmp/dl_" + hashlib.sha1(path.encode()).hexdigest()[:12]
+              ok = False
+              for attempt in range(1, 4):
+                  try:
+                      with urllib.request.urlopen(url, timeout=60) as r, open(tmp, "wb") as f:
+                          f.write(r.read())
+                      ok = True; break
+                  except Exception as e:
+                      print("retry %d for %s: %s" % (attempt, path, e))
+                      time.sleep(3)
+              if not ok:
+                  failed.append("%s: download failed" % path); continue
+
+              got_size = os.path.getsize(tmp)
+              got_sha = hashlib.sha256(open(tmp, "rb").read()).hexdigest()
+              if got_size != size or got_sha != sha:
+                  failed.append("%s: size %d (want %d) / sha %s (want %s)" % (path, got_size, size, got_sha, sha))
+                  os.remove(tmp); continue
+
+              os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+              os.replace(tmp, path)
+              print("write    %s  %d bytes  sha256 ok" % (path, got_size))
+              written.append(path)
+
+          print("")
+          print("summary: %d written, %d skipped (already present), %d failed" % (len(written), len(skipped), len(failed)))
+          if skipped:
+              print("skipped: " + ", ".join(skipped))
+          if failed:
+              for x in failed:
+                  print("::error::%s" % x)
+              sys.exit("verification failed: nothing was committed")
 
       - name: Commit and push
         shell: bash
@@ -80,10 +139,10 @@ jobs:
           set -euo pipefail
           git config user.name  "worksheet-publisher"
           git config user.email "actions@users.noreply.github.com"
-          git add warqa/g1/t1 warqa/g1/t2 warqa/g2/t1 warqa/g2/t2
+          git add warqa
           if git diff --cached --quiet; then
-            echo "nothing to commit — files already up to date"
+            echo "nothing to commit — every file in the list is already in the repo"
             exit 0
           fi
-          git commit -m "warqa: publish the 11 approved worksheet PDFs (size + sha256 verified)"
+          git commit -m "warqa: publish worksheet PDFs from warqa/publish.json (size + sha256 verified)"
           git push
