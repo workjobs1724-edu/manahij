@@ -139,63 +139,69 @@
  },
  {
   "path": "warqa/g6/t1/math/5-4-convert.pdf",
-  "size": 194390,
-  "sha256": "b170fee5508616dd010dcd118a9deacd8abb60f6b346feeb66d240b5c2e01c11",
-  "b64": "warqa/src/g6-t1-math-convert2.pdf.b64"
+  "size": 551002,
+  "sha256": "f197b96e52ac39ad58786db6be48f6c6e4dc7b520b8bbe1261a41fd8b8c2261e",
+  "drive_id": "1w7OPu8GVH0PujCBNoGunslYmmdq44EA7"
  },
  {
   "path": "warqa/g6/t1/math/5-2-mass.pdf",
-  "size": 178598,
-  "sha256": "697031f45f673f2f25d39dae7369afa9939960c8a36a88e230d608191e2ce6cc",
-  "b64": "warqa/src/g6-t1-math-mass2.pdf.b64"
+  "size": 491769,
+  "sha256": "c7e811509d9199dc5a2398eb94827640a6857fe53e1efda4b3f59184770d6726",
+  "drive_id": "19opZo6U-eUT0E-qu0ZFnhaZeSxoYHQqt"
  },
  {
   "path": "warqa/g6/t1/math/mean-median.pdf",
-  "size": 203721,
-  "sha256": "f8eb1d4ad9ff998dc7465c397195399da4d6bcaf1e2a38439726899bfbd97bf8",
-  "b64": "warqa/src/g6-t1-math-stats2.pdf.b64"
+  "size": 535288,
+  "sha256": "17d4c40681b53fe1924e1ec2a57e3a4202525086016941ca1ea16922f924d8b8",
+  "drive_id": "1gPMzu18wE5iPM_zV6T9IQEtnG4qRdFX1"
  },
  {
   "path": "warqa/g6/t1/math/decimal-division.pdf",
-  "size": 168596,
-  "sha256": "69a0afc1777356ad97b8ea1f462c2909b3c796a2a37d3474e1f74e0c17331e6d",
-  "b64": "warqa/src/g6-t1-math-decdiv.pdf.b64"
+  "size": 449013,
+  "sha256": "e68a7e0d33eb3a2092f4bf301c1d02734f414112e62d9bd0cc0cd43e82bb9557",
+  "drive_id": "1rofpelmJx8OMZvIIsk6y34bzz2A9NNVb"
  },
  {
   "path": "warqa/g6/t1/math/stats-rep.pdf",
-  "size": 182822,
-  "sha256": "ca87316b0bfcf0b8d5f2f6ed4f75a308ad1e082bab57c690280ee445cfd5d251",
-  "b64": "warqa/src/g6-t1-math-graphs-rep.pdf.b64"
+  "size": 522748,
+  "sha256": "b0297f9f5a55309e4d2cfb144588c7c7182dedf2b0c9b2256fddaf87f011dc16",
+  "drive_id": "18kDV8EzNBMXB6_PMmCgYnZVHTqf5Ke7R"
  },
  {
   "path": "warqa/g6/t1/math/order-ops2.pdf",
-  "size": 107323,
-  "sha256": "9a71d9eb4b8b37d6d9878cede68a281e4c0d16301b07b68e729c408ce571668c",
-  "b64": "warqa/src/g6-t1-math-orderops2.pdf.b64"
+  "size": 320436,
+  "sha256": "ac1383295d2498167801542777b42756acbe80a3825250467e81ac80f9cdf341",
+  "drive_id": "1wpnIAPzOLPV52_Z5TXqHOr4zPxPwPbyJ"
  },
  {
   "path": "warqa/g6/t1/math/dec-write.pdf",
-  "size": 164252,
-  "sha256": "6103f830a9ae276e9223a65f1d3ad6c270ccaa682d1764d1b30b4b444966fe50",
-  "b64": "warqa/src/g6-t1-math-decwrite.pdf.b64"
+  "size": 489143,
+  "sha256": "5f25a3f2e8ccf42941c0e6380629511407763dc1acb229b2053b49f3de6ee54a",
+  "drive_id": "1hvNfrqhkDsk24VAzLA-LMly2EPUw8rsq"
  },
  {
   "path": "warqa/g6/t1/math/dec-compare.pdf",
-  "size": 155908,
-  "sha256": "500eb04d17375b60224de4f1a539af688d36513d312655b5882dbd03d87703d0",
-  "b64": "warqa/src/g6-t1-math-deccompare.pdf.b64"
+  "size": 444864,
+  "sha256": "4ba7a588ba6ca7a3b063cdaa769fd85eba6abe3b40647261c14587cf25331ed4",
+  "drive_id": "1DjZ-4Ny-0Ny4r0Mv-ZN-2DGk5F1doWv8"
  },
  {
   "path": "warqa/g6/t1/math-gcf2.pdf",
-  "size": 135565,
-  "sha256": "2ec1a5cce906929fa3b2ce046b10964cc13b0b9d48642375cc5bffa9bc557734",
-  "b64": "warqa/src/g6-t1-math-gcf-rep.pdf.b64"
+  "size": 386569,
+  "sha256": "aad05c57c48b1f57eda43775dadcdb2bd126790c8cfabc5b2349dd41a070b493",
+  "drive_id": "1gA8xMIqX3YBfisJ1_Z2evAWh7q7mAukz"
+ },
+ {
+  "path": "warqa/g6/t1/math/dotplot.pdf",
+  "drive_id": "1n48FiXN42sZqSBA5FZ8kiVPUMjH1ewJG",
+  "size": 433215,
+  "sha256": "736f0b7e198e98ab7d45942f50edea1fdad2032bfd47ad36866803e1841f88b8"
  },
  {
   "path": "warqa/g6/t1/math-fractions.pdf",
-  "size": 130078,
-  "sha256": "89aeb0316441b018f8cda0f899ca28b3dbec1d36e38437aa97930f436eb59642",
-  "b64": "warqa/src/g6-t1-math-fractions2.pdf.b64"
+  "size": 392956,
+  "sha256": "b45721037ffabeef9422231a3a1b6c6c851c6489160cffa0f50846510b34b280",
+  "drive_id": "1T0FLo5DwrXfX_21eFRFmQVaXZY3SvixL"
  },
  {
   "path": "warqa/g6/t1/science/cell-theory.pdf",
@@ -391,33 +397,33 @@
  },
  {
   "path": "warqa/g6/t1/math/vars.pdf",
-  "size": 179063,
-  "sha256": "5094fb294a2f68ba519fd1175decc2d896a78003c35c552c15b69003473d8479",
-  "b64": "warqa/src/g6-t1-math-vars.pdf.b64"
+  "size": 450204,
+  "sha256": "f348daf239706a509568ba015756476b01cf0403c978c4210ab3cb613e3cdad9",
+  "drive_id": "1qGEYKby3_3ze885gw-PJrWlcYss8_A4p"
  },
  {
   "path": "warqa/g6/t1/math/length2.pdf",
-  "size": 197617,
-  "sha256": "83555bdc6e708adabc080518d8c5d2c93f94e23345c07584f3dcdc291c37415b",
-  "b64": "warqa/src/g6-t1-math-length2.pdf.b64"
+  "size": 558865,
+  "sha256": "b7b350a2b1eab873d0c4359a822a4e0cda528ec2a10a153c2a6c2f9bc658f7eb",
+  "drive_id": "1yjpagEIxS5qp7LIFdSTYCCctJlzonWw5"
  },
  {
   "path": "warqa/g6/t1/math/funcs.pdf",
-  "size": 181443,
-  "sha256": "51322c5018ed26ae40395928bb9df0c845f0511bebbeafa2c07a272025c50f7e",
-  "b64": "warqa/src/g6-t1-math-funcs.pdf.b64"
+  "size": 529833,
+  "sha256": "127359a43550fdb3bacca93f23d304bb3f45371721c8b4b18a6bb10af8a7880f",
+  "drive_id": "1SdxfkOwdwNzeoIVimwhtO4BYDlFvUPS9"
  },
  {
   "path": "warqa/g6/t1/math/nafs-alg.pdf",
-  "size": 174867,
-  "sha256": "395ff444e8471d4af7efc2781587597ed14c57130773664b7979d964d939cab4",
-  "b64": "warqa/src/g6-t1-math-nafs-alg.pdf.b64"
+  "size": 484316,
+  "sha256": "5990cfffc2748cadf3794246765158bf227e213de73c8fcad637b227935dd3fc",
+  "drive_id": "1-rja2U8hr2WtcQmATBa4Dr6x04t444uj"
  },
  {
   "path": "warqa/g6/t1/math/equations.pdf",
-  "size": 109438,
-  "sha256": "f7f3e200139146ff2b1a11de98ca1b493a5973cf4ae0bc7b492cfca81587650b",
-  "b64": "warqa/src/g6-t1-math-equations.pdf.b64"
+  "size": 313957,
+  "sha256": "808aa0a8d10c56b00b999ef6403ba3b0650add8d1f6b38b8c8791fe325b0445a",
+  "drive_id": "1ISH2lLyJl-smwC5XhlPdV2h-piIgOm68"
  },
  {
   "path": "warqa/g4/t1/math/divisors.pdf",
@@ -451,21 +457,21 @@
  },
  {
   "path": "warqa/g6/t1/math/nafs-stats.pdf",
-  "size": 175720,
-  "sha256": "ae635406d6efeb048cf8d25b0c626c4ce28cb50f297c59f5ad954762310d278e",
-  "b64": "warqa/src/g6-t1-math-nafsstats-v2.pdf.b64"
+  "size": 489689,
+  "sha256": "20ddb0746a8f6044233d26c93cdef33de28be767245511bf73d59fe72b736353",
+  "drive_id": "1YzVFrCyiDaGFfjLUqHFKxRZUkF_clwsx"
  },
  {
   "path": "warqa/g6/t1/math/round-dec.pdf",
-  "size": 150832,
-  "sha256": "a023bf6ac6eeddf8e964ed8643a3055465259c0202f0af4170a25488f3345559",
-  "b64": "warqa/src/g6-t1-math-rounddec-v2.pdf.b64"
+  "size": 414166,
+  "sha256": "1c7eebf2dadd98bf4900707424c310122f101d7f4b6873f96c01e33c04605284",
+  "drive_id": "1aXQQf8Lc40HPD2SDmrH6pkNxmJT5SJrd"
  },
  {
   "path": "warqa/g6/t1/math/nafs-dec.pdf",
-  "size": 171065,
-  "sha256": "e3f2322acece96e16bc9342c69d3e7ae4cf176ab14fec6b91277303574a7e21a",
-  "b64": "warqa/src/g6-t1-math-nafsdec-v2.pdf.b64"
+  "size": 471758,
+  "sha256": "3fe66a8b50a9183b2e4f1b55a5a8ea9b8a07e2e57c42e0671c4a4a686775ae91",
+  "drive_id": "1FIWQ7iP54Fc6Kugt4Dd4NWcs_HJZpP2F"
  },
  {
   "path": "warqa/g5/t1/math/place-value-billions.pdf",
