@@ -454,5 +454,11 @@
   "size": 153195,
   "sha256": "7d86f717a8d90261870885de7032081cfc4ee668c449748c3e4409e29b12b0ec",
   "b64": "warqa/src/g4-t1-math-divisors.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/place-value-forms.pdf",
+  "size": 157099,
+  "sha256": "3333a925c44908f9a11d05c0ec190cc5da56a00c1ee3b29d902834127d03e255",
+  "b64": "warqa/src/g4-t1-math-placevalue.pdf.b64"
  }
 ]
