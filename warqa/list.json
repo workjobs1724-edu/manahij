@@ -522,5 +522,55 @@
    "title": "Unit 2: Life Stories — Listen and Discuss: People in the News",
    "pdf": "warqa/en/g9/t1/02-01.pdf"
   }
+ ],
+ "g4/t2/science": [
+  {
+   "title": "المعادن والصخور",
+   "pdf": "warqa/g4/t2/science/rocks.pdf"
+  },
+  {
+   "title": "الماء",
+   "pdf": "warqa/g4/t2/science/water.pdf"
+  },
+  {
+   "title": "الأرض والشمس والقمر",
+   "pdf": "warqa/g4/t2/science/earth-sun-moon.pdf"
+  },
+  {
+   "title": "النظام الشمسي",
+   "pdf": "warqa/g4/t2/science/solar-system.pdf"
+  },
+  {
+   "title": "القياس",
+   "pdf": "warqa/g4/t2/science/measurement.pdf"
+  },
+  {
+   "title": "كيف تتغير المادة",
+   "pdf": "warqa/g4/t2/science/changes.pdf"
+  },
+  {
+   "title": "المخاليط",
+   "pdf": "warqa/g4/t2/science/mixtures.pdf"
+  },
+  {
+   "title": "القوى والحركة",
+   "pdf": "warqa/g4/t2/science/forces-motion.pdf"
+  },
+  {
+   "title": "تغيير الحركة",
+   "pdf": "warqa/g4/t2/science/change-motion.pdf"
+  },
+  {
+   "title": "الحرارة",
+   "pdf": "warqa/g4/t2/science/heat.pdf"
+  },
+  {
+   "title": "الكهرباء",
+   "pdf": "warqa/g4/t2/science/electricity.pdf"
+  },
+  {
+   "title": "المغناطيسية",
+   "pdf": "warqa/g4/t2/science/magnetism.pdf"
+  }
  ]
 }
