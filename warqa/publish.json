@@ -295,9 +295,9 @@
  },
  {
   "path": "warqa/g4/t1/math/mult-10.pdf",
-  "size": 178219,
-  "sha256": "b4d527690fa3d01dc8f84709499d5f3cdd42cbccf04d079da3f101a638e54f62",
-  "b64": "warqa/src/g4-t1-math-mult-10.pdf.b64"
+  "size": 145634,
+  "sha256": "d2e8695e80d6c98757a5468af1527dbb20735fdbc4aed6af1e7b2b2f04f750f2",
+  "b64": "warqa/src/g4-t1-math-mult10.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/math/factors.pdf",
@@ -448,5 +448,11 @@
   "size": 109438,
   "sha256": "f7f3e200139146ff2b1a11de98ca1b493a5973cf4ae0bc7b492cfca81587650b",
   "b64": "warqa/src/g6-t1-math-equations.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/divisors.pdf",
+  "size": 153195,
+  "sha256": "7d86f717a8d90261870885de7032081cfc4ee668c449748c3e4409e29b12b0ec",
+  "b64": "warqa/src/g4-t1-math-divisors.pdf.b64"
  }
 ]
