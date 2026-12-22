@@ -562,3 +562,82 @@
   }catch(e){}
  };
 })();
+
+/* ===== قائمة أوراق العمل لكل مادة (٢٢ ديسمبر ٢٠٢٦) =====
+   لو warqa/list.json فيه مدخل للمادة الحالية (مفتاحه g<صف>/t<فصل>/<مادة>)،
+   نعرض عنوان + كارت لكل ورقة بعنوانها، ونخفي الكارت المفرد القديم.
+   مفيش مدخل أو مفيش ملف → مفيش أي تغيير على السلوك القديم. */
+(function(){
+ var LISTS=null, TRIED=false;
+ function slug(s){ try{ return (typeof WSLUG!=="undefined")?WSLUG[s]:null }catch(e){ return null } }
+ function keyOf(){
+  try{
+   var g=(window.D&&D.g)||"", t=(typeof NT!=="undefined"?NT:1), k=slug(window.st&&st.s);
+   if(!g||!k) return null;
+   return "g"+g+"/t"+t+"/"+k;
+  }catch(e){ return null }
+ }
+ function itemsFor(k){ try{ var v=LISTS&&LISTS[k]; return Array.isArray(v)?v:null }catch(e){ return null } }
+ function hideSingle(){
+  var c=document.getElementById("wqcard");
+  if(c){ c.style.display="none"; c.href="#"; }
+ }
+ function load(){
+  if(TRIED) return; TRIED=true;
+  fetch("warqa/list.json?t="+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json() })
+   .then(function(j){ LISTS=(j&&typeof j==="object"&&!Array.isArray(j))?j:{} })
+   .catch(function(){ LISTS={} });
+ }
+ function draw(){
+  try{
+   var old=document.getElementById("wqlist"); if(old&&old.parentNode) old.parentNode.removeChild(old);
+   var k=keyOf(); if(!k) return;
+   var items=itemsFor(k); if(!items||!items.length) return;
+   hideSingle();
+   var vis=items.filter(function(it){
+    return it&&it.pdf&&!(window.warqaBlocked&&window.warqaBlocked(it.pdf));
+   });
+   if(!vis.length) return;
+   var app=document.getElementById("app"); if(!app) return;
+   var box=document.createElement("div");
+   box.id="wqlist";
+   box.style.cssText="margin:18px 0 6px;text-align:right";
+   var head=document.createElement("div");
+   head.style.cssText="font-weight:800;color:#0b6b4d;font-size:17px;margin:0 0 10px";
+   head.textContent="\ud83d\udcc4 \u0623\u0648\u0631\u0627\u0642 \u0639\u0645\u0644 "+(st.s||"")+" \u2014 \u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062f\u0631\u0627\u0633\u064a "+((typeof NT!=="undefined")?NT:1);
+   box.appendChild(head);
+   var row=document.createElement("div");
+   row.style.cssText="display:flex;flex-wrap:wrap;gap:10px";
+   for(var i=0;i<vis.length;i++){
+    var it=vis[i];
+    var a=document.createElement("a");
+    a.className="scard";
+    a.href=String(it.pdf); a.target="_blank"; a.rel="noopener";
+    a.style.cssText="--c:#b45309;width:auto;min-width:250px;margin:0;padding:12px 16px;display:inline-block;text-decoration:none;color:inherit";
+    var ic=document.createElement("span"); ic.className="ic"; ic.textContent="\ud83d\udcc4";
+    a.appendChild(ic);
+    a.appendChild(document.createTextNode(String(it.title||"\u0648\u0631\u0642\u0629 \u0639\u0645\u0644")));
+    var sm=document.createElement("small"); sm.textContent="PDF \u00b7 \u0648\u0631\u0642\u0629 \u0639\u0645\u0644";
+    a.appendChild(sm);
+    row.appendChild(a);
+   }
+   box.appendChild(row);
+   app.appendChild(box);
+  }catch(e){}
+ }
+ var oc=window.warqaCheck;
+ window.warqaCheck=function(s){
+  try{
+   var k=keyOf(); var it=itemsFor(k);
+   if(it&&it.length){ hideSingle(); return; }
+  }catch(e){}
+  return (typeof oc==="function")?oc.apply(this,arguments):undefined;
+ };
+ try{
+  if(typeof window.render==="function"){
+   var OR=window.render;
+   window.render=function(){ var r=OR.apply(this,arguments); setTimeout(draw,40); return r; };
+  }
+ }catch(e){}
+ load(); setTimeout(draw,2000);
+})();
