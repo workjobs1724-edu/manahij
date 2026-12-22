@@ -292,5 +292,35 @@
   "size": 227900,
   "sha256": "d7f76d26da563cf2425ff22f2627d4877bc5fa19b129004bcdc6630446752667",
   "b64": "warqa/src/g6-t1-social-tasis1.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/mult-10.pdf",
+  "size": 178219,
+  "sha256": "b4d527690fa3d01dc8f84709499d5f3cdd42cbccf04d079da3f101a638e54f62",
+  "b64": "warqa/src/g4-t1-math-mult-10.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/factors.pdf",
+  "size": 184279,
+  "sha256": "aac51f4dba565b3a3bfc8b32c27833594d52c5e9679f99a0c107ed229af50fc9",
+  "b64": "warqa/src/g4-t1-math-factors.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/science/cells.pdf",
+  "size": 223484,
+  "sha256": "0f530b48f0c064196d5f73832f2775817031a85f96286a083d023ac1f2abf038",
+  "b64": "warqa/src/g4-t1-science-cells.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/english/welcome-unit.pdf",
+  "size": 135287,
+  "sha256": "b8f42b505387aed8b360c46083f834cd962845bc35ce2da25c3e5a422460fd9c",
+  "b64": "warqa/src/g4-t1-english-welcome-unit.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/science/classify.pdf",
+  "size": 225089,
+  "sha256": "5c049780d5eccd72335eb1e9a809c6d78da954ea2bf32098c33732ca36f43d75",
+  "b64": "warqa/src/g4-t1-science-classify.pdf.b64"
  }
 ]
