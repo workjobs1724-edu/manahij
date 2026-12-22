@@ -139,15 +139,15 @@
  },
  {
   "path": "warqa/g6/t1/math/5-4-convert.pdf",
-  "size": 194390,
-  "sha256": "b170fee5508616dd010dcd118a9deacd8abb60f6b346feeb66d240b5c2e01c11",
-  "b64": "warqa/src/g6-t1-math-convert2.pdf.b64"
+  "size": 190822,
+  "sha256": "2fa7da01ab513384f4b726b5005ca68db3edb14c9e6553443ba776bbe5dbb33b",
+  "b64": "warqa/src/g6-t1-math-5-4-convert.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/5-2-mass.pdf",
-  "size": 209709,
-  "sha256": "6ceb0abdaaa9d6638d91c4c0315a9e23155974e533fed7f818cc84527d447d2b",
-  "b64": "warqa/src/g6-t1-math-5-2-mass.pdf.b64"
+  "size": 178598,
+  "sha256": "697031f45f673f2f25d39dae7369afa9939960c8a36a88e230d608191e2ce6cc",
+  "b64": "warqa/src/g6-t1-math-mass2.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/mean-median.pdf",
