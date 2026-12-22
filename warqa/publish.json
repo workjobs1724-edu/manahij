@@ -715,75 +715,75 @@
  },
  {
   "path": "warqa/g5/t2/science/atmosphere.pdf",
-  "drive_id": "1-9itGiiHKC2Pbx56UVeeQ0YUsdBImazU",
-  "size": 465749,
-  "sha256": "d8d89f63848cf891c0e1f2ab19e1400ae364e8225dd61de88bb922568029271e"
+  "drive_id": "1XjwYlI605Ky9WRmvH7oMkcxJ2xpGaiNi",
+  "size": 545819,
+  "sha256": "8826ae57aa820193136db8821b6b901b759674de6a7679dfccea30e4f5f21fb8"
  },
  {
   "path": "warqa/g5/t2/science/clouds.pdf",
-  "drive_id": "1CaS8RzBzShzohppCWWl1dhOHb29aa2c0",
-  "size": 467119,
-  "sha256": "a58e642af044dddef09a132b314fd0266b9d1e8442b298589dca35cbddb64a5a"
+  "drive_id": "1DI2VNYKNRR4cuy5CTAXYk_oHq8UZCgvq",
+  "size": 530252,
+  "sha256": "3baee056bb0143475ad5100be0f049985f4df243c8ddc7ab323b4b87c616e88c"
  },
  {
   "path": "warqa/g5/t2/science/storms.pdf",
-  "drive_id": "1uRip1STUdngMfQYjvBef522396cq4Ctb",
-  "size": 317213,
-  "sha256": "0c3cf6062c6f90c6fca7f9fa59e0e137001603d394f3023f29bc8477df3cfad9"
+  "drive_id": "1EQxhG91ElXiffcRn6v_MJrXll-qmmjhn",
+  "size": 527941,
+  "sha256": "ed50ee0906d081385924132a717113f2d49b3961e9b4f4ec6393b07bd9c1b7da"
  },
  {
   "path": "warqa/g5/t2/science/climate.pdf",
-  "drive_id": "1ej7sSGxbWISZtnu-Wlf8A_TimLMrskYf",
-  "size": 376768,
-  "sha256": "7b3de70897c2fc8d29eab67e191aa7dc05124edc8d09e6916120a2b2dbe3372a"
+  "drive_id": "1UhjknSo3982biYtNFmGMbUd0Vkc7szwR",
+  "size": 557271,
+  "sha256": "8cfb08342dc6405161ebbef0ed10c0c15bccd463a9750ad15059cf69ce197216"
  },
  {
   "path": "warqa/g5/t2/science/elements.pdf",
-  "drive_id": "1cqvO4FCbQSxzewycOBik3k9r9h_PjXJS",
-  "size": 289678,
-  "sha256": "bb3ffb0f37943c857f66a7dacc86d4c7f8f03720eb7db117b0497d28fb463194"
+  "drive_id": "1s2CiUJ03OLWlm7dtUNg2Lo4U5xrSRcaY",
+  "size": 517757,
+  "sha256": "cd097664abb52eed309724fb2dbaf0818f4b4839ca58141ff375d6554f47c764"
  },
  {
   "path": "warqa/g5/t2/science/metals.pdf",
-  "drive_id": "1lim6Tor10M8itlLXefWBEsi7Ze47pQn9",
-  "size": 431631,
-  "sha256": "279f6c3e23ff0c8bd6b18fefba3c5bb850dc6a54b177c8501fbca55df4697734"
+  "drive_id": "1iFF1C8lbTpU3NRAE1FKvDCL0HLyJEbwY",
+  "size": 523981,
+  "sha256": "55c02df20c3468668495c62380cae26104d17c041a0cb2f1d083eff4419dd98e"
  },
  {
   "path": "warqa/g5/t2/science/state-changes.pdf",
-  "drive_id": "1OpnXUu3zo-Sa4tPNGC8oFls4PzqeLJaA",
-  "size": 497110,
-  "sha256": "378a73a8db3c8b6c85572468c1c5aa8b311a3cccc5646921554020931b12fc8e"
+  "drive_id": "1ndwzHdLqrpNxJNeJXmePavtyPJUJIq22",
+  "size": 613158,
+  "sha256": "a459c889175510961fbeb69fd4b037269589c6b8e4e849399b4ec3f573df59db"
  },
  {
   "path": "warqa/g5/t2/science/compounds.pdf",
-  "drive_id": "1zrbL4sWs0UHNv90Ht-72usVM1TDQ5PV2",
-  "size": 323244,
-  "sha256": "c15e231821a3b8e10d3e581916dbaafc459d4ae8a59a966fe400ea153f34a895"
+  "drive_id": "1X2x9e6OrEaNflQd51AuR9FQPUzkMC8zZ",
+  "size": 567316,
+  "sha256": "bcda54a7115433dfa512864f740821abfc8a0a3ef1e3eeb64a7b3ebe7e256354"
  },
  {
   "path": "warqa/g5/t2/science/work-energy.pdf",
-  "drive_id": "11JkWSSH7Hll7JfmiLTsojSzngtyuxqJP",
-  "size": 423048,
-  "sha256": "caeece4be3411deec60ea1349d7243191214a539e8af20eebf21a0366b6a3eda"
+  "drive_id": "1sxVdb3F9qvL7RLB7OzKD6X72Cl95b9Mi",
+  "size": 543489,
+  "sha256": "c39272e1ec91fb6a0980bc7e023d612c49fe00b2b70bb55b5765b67e15e8f33e"
  },
  {
   "path": "warqa/g5/t2/science/simple-machines.pdf",
-  "drive_id": "1DOpg5KsjKYYGQP9CnWC8AOnDgpGKtJOI",
-  "size": 455757,
-  "sha256": "45b21a186cc8e894b3a072cbb18adbded74915036e8e604681fddfaa9dd90beb"
+  "drive_id": "1sq9S9rl4wmSGSf9qbZ_1hcA61E0zVAKF",
+  "size": 595349,
+  "sha256": "223b3c61e2cd187d3d149b6cf9691d35019b8ea284fe5110be6364ec197fba1d"
  },
  {
   "path": "warqa/g5/t2/science/sound.pdf",
-  "drive_id": "1WBsTuBs4HMbDZAM5K-gSU_TQcoih8kAS",
-  "size": 445991,
-  "sha256": "65c44cde730eb265a799c04108fb0c8a37cee39183acea8ae95adc1a8a26e316"
+  "drive_id": "11wz3y7dz_bkohaHjSnwJQkd4QuZglQCL",
+  "size": 502376,
+  "sha256": "f26b114a8c869d70e603071ad97c14c18de46ec6280b267e408d88f34718b8ff"
  },
  {
   "path": "warqa/g5/t2/science/light.pdf",
-  "drive_id": "1R9jgxRoF-Ln0D5zKYxPzTsFtAIzhTqbA",
-  "size": 423680,
-  "sha256": "75595b57205f38913bd7e78a11497d05932ad82cfeb4f9f29e4f3be6696016ba"
+  "drive_id": "1hGB5RSuxkWQpRPfK4Zm7SiLN7N4qKj1A",
+  "size": 509830,
+  "sha256": "907b000298175820fb55bda0bef8770217fdb58e7afdb801b290c1b8d1ea70a0"
  },
  {
   "path": "warqa/en/g8/t1/01-01.pdf",
