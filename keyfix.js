@@ -377,3 +377,21 @@
   };
  }catch(e){}
 })();
+
+/* deep link: ?g=<grade>&subj=<index> opens that subject directly, so a subject page
+   (and its curriculum-distribution tab) can be shared as one URL. */
+(function(){
+ try{
+  var m=location.search.match(/[?&]subj=(\d+)/); if(!m) return;
+  var k=+m[1], tries=0;
+  var iv=setInterval(function(){
+   tries++;
+   try{
+    if(typeof D!=='undefined'&&D&&D.lessons&&D.lessons.length&&typeof subj==='function'){
+      clearInterval(iv); subj(k);
+    }
+   }catch(e){}
+   if(tries>60) clearInterval(iv);
+  },250);
+ }catch(e){}
+})();
