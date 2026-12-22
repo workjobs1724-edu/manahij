@@ -880,5 +880,77 @@
   "drive_id": "1O6yhgWYBb1oGXJdAjKj3gdbtLAzV_9AW",
   "size": 125429,
   "sha256": "dae655ef9ee3593aa8f7d99cd91915c4f281f8de82206298441543e7bc48c621"
+ },
+ {
+  "path": "warqa/g4/t2/science/rocks.pdf",
+  "drive_id": "1_kLdY0-fX5BnERfzwVLn7XomeiG7efBD",
+  "size": 606443,
+  "sha256": "7fc19827c6779fe9dfe34d0bb7fb519deb7cc5d2c8b08ea634fea029fee8393f"
+ },
+ {
+  "path": "warqa/g4/t2/science/water.pdf",
+  "drive_id": "1piiAms3D09kn2rF2B6siHQ3rz1q1xjNd",
+  "size": 575919,
+  "sha256": "74ec711cd838cd2739b85eca5ff3168e5380188df9d43776c45e2295d4882f6c"
+ },
+ {
+  "path": "warqa/g4/t2/science/earth-sun-moon.pdf",
+  "drive_id": "1PIm9yE0TPGmU8cUv7fmW1-pbVOmE8uzZ",
+  "size": 489255,
+  "sha256": "8875d5ddd2b1fc5151862cff30d577c76cd7d5f7f8c5782e2c14cc73da643a0c"
+ },
+ {
+  "path": "warqa/g4/t2/science/solar-system.pdf",
+  "drive_id": "1EVNTwM_uIlEMi6wplPWwLzhF2mwNCv1L",
+  "size": 518129,
+  "sha256": "dc0827e18028082b779563041db7d08da622f29228829ccfe7ac677cbb085d31"
+ },
+ {
+  "path": "warqa/g4/t2/science/measurement.pdf",
+  "drive_id": "1eexjIjsvkntCl88b-wveIuX13FHWr5YT",
+  "size": 555775,
+  "sha256": "d0edb28251771bac3b4f571e212098a0f1fb3612423bcce70182ef4d10ac0897"
+ },
+ {
+  "path": "warqa/g4/t2/science/changes.pdf",
+  "drive_id": "1Uw2qkhIYBt_z8pGxYvxM56FVsb7Fnxw2",
+  "size": 566662,
+  "sha256": "490d5ba1d045d6e3126e8213d43cf583ad0f9e627f2f416cd8c5e470e72812ca"
+ },
+ {
+  "path": "warqa/g4/t2/science/mixtures.pdf",
+  "drive_id": "1ccpXZ8PA3ms2_9ES_WaLPB1rQAriVtej",
+  "size": 508302,
+  "sha256": "7892468f6a8f487bb985ae29e7a67ca6b60b7b5712b341fad92987cd6a0efa10"
+ },
+ {
+  "path": "warqa/g4/t2/science/forces-motion.pdf",
+  "drive_id": "1fPCrGOY3v70IdgxgIYgiS-sspNEs6rwg",
+  "size": 528463,
+  "sha256": "7452377c73775e445a89cb390e63d94df53bde88607478d200b0b6574cac02bf"
+ },
+ {
+  "path": "warqa/g4/t2/science/change-motion.pdf",
+  "drive_id": "1o9O0x_a8XsMhgc1AN1HxYM-RLrPsCoYV",
+  "size": 591977,
+  "sha256": "c68779755a64d6fc22665a7b4b4a7faf1fbe9a7b856683c4615f977dddadfe68"
+ },
+ {
+  "path": "warqa/g4/t2/science/heat.pdf",
+  "drive_id": "1svtyuQCUxSSce48P__9BXZDNaFNKau5R",
+  "size": 527462,
+  "sha256": "5aacc51b6fa6f38a40389ad82b1f0b5103d4f40b49df0c34a25e856aafdf5a46"
+ },
+ {
+  "path": "warqa/g4/t2/science/electricity.pdf",
+  "drive_id": "1NxIUlPxWwOBN2JtNRZAHKzoer0B8Gmbh",
+  "size": 475920,
+  "sha256": "f4c3899434f8c7592f5dea3daa443f2c119ba8158d58e84dc11220da0e2a6748"
+ },
+ {
+  "path": "warqa/g4/t2/science/magnetism.pdf",
+  "drive_id": "1yOQ-6zlhaEiZJzMNufhgSA3mm0LNCUqa",
+  "size": 536293,
+  "sha256": "ddbf06170a7191252f970e6c4373bbcc980c1883dfa20a29b7940472f9af35ea"
  }
 ]
