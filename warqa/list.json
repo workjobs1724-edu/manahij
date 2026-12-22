@@ -404,5 +404,55 @@
    "title": "جمع الأعداد الكسرية وطرحها",
    "pdf": "warqa/g6/t2/maths/fractions-mixed.pdf"
   }
+ ],
+ "g5/t2/science": [
+  {
+   "title": "الغلاف الجوي والطقس",
+   "pdf": "warqa/g5/t2/science/atmosphere.pdf"
+  },
+  {
+   "title": "الغيوم والهطول",
+   "pdf": "warqa/g5/t2/science/clouds.pdf"
+  },
+  {
+   "title": "العواصف",
+   "pdf": "warqa/g5/t2/science/storms.pdf"
+  },
+  {
+   "title": "المناخ",
+   "pdf": "warqa/g5/t2/science/climate.pdf"
+  },
+  {
+   "title": "العناصر",
+   "pdf": "warqa/g5/t2/science/elements.pdf"
+  },
+  {
+   "title": "الفلزات واللافلزات وأشباه الفلزات",
+   "pdf": "warqa/g5/t2/science/metals.pdf"
+  },
+  {
+   "title": "تغيرات حالة المادة",
+   "pdf": "warqa/g5/t2/science/state-changes.pdf"
+  },
+  {
+   "title": "المركبات والتغيرات الكيميائية",
+   "pdf": "warqa/g5/t2/science/compounds.pdf"
+  },
+  {
+   "title": "الشغل والطاقة",
+   "pdf": "warqa/g5/t2/science/work-energy.pdf"
+  },
+  {
+   "title": "الآلات البسيطة",
+   "pdf": "warqa/g5/t2/science/simple-machines.pdf"
+  },
+  {
+   "title": "الصوت",
+   "pdf": "warqa/g5/t2/science/sound.pdf"
+  },
+  {
+   "title": "الضوء",
+   "pdf": "warqa/g5/t2/science/light.pdf"
+  }
  ]
 }
