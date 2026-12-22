@@ -320,3 +320,60 @@
  try{ var hdr=document.querySelector('header .hdr'); if(hdr&&!document.getElementById('tchToolsLink')){ var a=document.createElement('a'); a.id='tchToolsLink'; a.href='tools/quiz/'; a.target='_blank'; a.rel='noopener'; a.textContent='🧰 أدوات المعلم'; a.style.cssText='color:#fff;background:#0b6b4d;border:1px solid rgba(255,255,255,.5);padding:6px 12px;border-radius:10px;font-weight:800;font-size:13.5px;text-decoration:none;margin-inline-start:auto'; hdr.appendChild(a);} }catch(e){}
  setTimeout(add,1200);
 })();
+
+/* curriculum distribution tab: show it for every subject. Where a distribution
+   entry exists in tawzee.json we keep it exactly as it is; where none exists we
+   show the site's own teaching order with a plain notice — never invented weeks. */
+(function(){
+ try{
+  if(typeof window.tzTab!=='function'||typeof window.tzView!=='function') return;
+  var OTZ=window.tzView;
+  window.tzTab=function(k){
+   try{
+    var row=document.getElementById('tzRow'); if(!row) return;
+    row.innerHTML='<span class="tab" onclick="tzView('+k+')">توزيع المنهج</span>';
+   }catch(e){}
+  };
+  window.tzOrderView=function(k){
+   var sj=(typeof SUBJ!=='undefined')?SUBJ[k]:null; if(!sj) return;
+   var name=sj.n, rows={}, order=[];
+   (D.lessons||[]).forEach(function(L,i){
+    if(String(L.subject||'')!==String(name)) return;
+    if(L.term && typeof NT!=='undefined' && +L.term!==+NT) return;
+    var u=L.unit||'—';
+    if(!rows[u]){ rows[u]=[]; order.push(u); }
+    rows[u].push({i:i, t:L.title||L.id});
+   });
+   var body='';
+   if(!order.length){
+    body='<p class="note">مفيش دروس منشورة لهذه المادة في هذا الفصل لحد الآن.</p>';
+   } else {
+    order.forEach(function(u){
+     body+='<tr><td style="padding:6px;border:1px solid #dfe7e2;font-weight:700;white-space:nowrap">'+h(u)+'</td>'+
+       '<td style="padding:6px;border:1px solid #dfe7e2">'+rows[u].map(function(x){
+         return '<div style="margin:3px 0"><span onclick="lesson('+x.i+')" style="color:var(--acc);font-weight:700;cursor:pointer">'+h(x.t)+'</span></div>';
+       }).join('')+'</td>'+
+       '<td style="padding:6px;border:1px solid #dfe7e2;text-align:center">'+rows[u].length+'</td></tr>';
+    });
+   }
+   var tot=0; order.forEach(function(u){ tot+=rows[u].length });
+   var o='<button class="back" onclick="subj('+k+')">‹ رجوع للمادة</button>'+
+    '<h2 style="color:var(--acc)">توزيع المنهج — '+h(name)+'</h2>'+
+    '<p class="hint">'+h(GT?GT():'')+' — '+h(TN[NT])+'</p>'+
+    '<p class="note" style="background:#fff8e6;border:1px solid #f0d9a8;border-radius:12px;padding:10px 12px">'+
+    'التوزيع الأسبوعي الرسمي لهذه المادة لم يصل بعد. اللي تحت هو <b>ترتيب الدروس في موقعنا</b> حسب الوحدات، '+
+    'وليس توزيعًا على أسابيع. اعتمد توزيع مدرستك أو إدارة التعليم.</p>'+
+    (order.length?'<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;background:#fff;border-radius:12px;font-size:14px"><thead><tr style="background:var(--acc);color:#fff"><th style="padding:8px 6px;border:1px solid #dfe7e2">الوحدة</th><th style="padding:8px 6px;border:1px solid #dfe7e2">الدروس بالترتيب</th><th style="padding:8px 6px;border:1px solid #dfe7e2">العدد</th></tr></thead><tbody>'+body+'</tbody></table></div>':'')+
+    '<p class="note">إجمالي دروس المادة في هذا الفصل: '+tot+' · <span onclick="window.print()" style="color:var(--acc);font-weight:700;cursor:pointer">🖨 طباعة القائمة</span></p>';
+   document.getElementById('app').innerHTML=o; window.scrollTo(0,0);
+  };
+  window.tzView=function(k){
+   tzLoad(function(d){
+    var e=null;
+    try{ e=tzFind(k,d) }catch(x){}
+    if(e){ try{ return OTZ(k) }catch(x){} }
+    try{ window.tzOrderView(k) }catch(x){}
+   });
+  };
+ }catch(e){}
+})();
