@@ -157,9 +157,9 @@
  },
  {
   "path": "warqa/g6/t1/math/decimal-division.pdf",
-  "size": 177903,
-  "sha256": "74ab191b5639b14c46ccf5d0ad4a624c0e2d1cd8de6e33ecb9a0ae10895e90ba",
-  "b64": "warqa/src/g6-t1-math-decimal-division.pdf.b64"
+  "size": 168596,
+  "sha256": "69a0afc1777356ad97b8ea1f462c2909b3c796a2a37d3474e1f74e0c17331e6d",
+  "b64": "warqa/src/g6-t1-math-decdiv.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/stats-rep.pdf",
@@ -175,15 +175,15 @@
  },
  {
   "path": "warqa/g6/t1/math/dec-write.pdf",
-  "size": 182136,
-  "sha256": "fe1921822534fcffad448dfe0fd524416900a8ff28d0af9949a93a02ce198330",
-  "b64": "warqa/src/g6-t1-math-dec-write.pdf.b64"
+  "size": 164252,
+  "sha256": "6103f830a9ae276e9223a65f1d3ad6c270ccaa682d1764d1b30b4b444966fe50",
+  "b64": "warqa/src/g6-t1-math-decwrite.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/dec-compare.pdf",
-  "size": 202579,
-  "sha256": "d59372e05f59017729466670b2a4817902498546db4ec3f0e3ca88e01f47b5f7",
-  "b64": "warqa/src/g6-t1-math-dec-compare.pdf.b64"
+  "size": 155908,
+  "sha256": "500eb04d17375b60224de4f1a539af688d36513d312655b5882dbd03d87703d0",
+  "b64": "warqa/src/g6-t1-math-deccompare.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math-gcf2.pdf",
