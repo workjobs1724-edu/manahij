@@ -409,6 +409,7 @@
   try{
    if(!PDFS||!window.st||!st.l) return;
    var p=PDFS[String(st.l.id)]; if(!p) return;
+   if(window.warqaBlocked&&window.warqaBlocked(p)) return;  /* مخفي بالمفتاح تحت */
    if(document.getElementById("wqpdf")) return;
    var tabs=document.querySelector("#app .tabs"); if(!tabs) return;
    var a=document.createElement("a");
@@ -425,4 +426,139 @@
   }
  }catch(e){}
  load(); setTimeout(attach,1500);
+})();
+
+/* ===== أوراق العمل: مفتاح إظهار/إخفاء واحد (٢٢ ديسمبر ٢٠٢٦) =====
+   WQ_HIDE_ON = false  →  كل كروت أوراق العمل ترجع تظهر زي الأول، من غير أي تعديل تاني.
+   القائمة = الأوراق اللي اتأكد إن محتواها فيه سطر «أكتب بخط النسخ» أو وسم «بلوم» ظاهر.
+   الملفات نفسها باقية في الريبو زي ما هي؛ ده إخفاء كارت/لينك بس. */
+(function(){
+ var WQ_HIDE_ON = true;              /* ← الفلاج الوحيد */
+ var WQ_HIDDEN = {
+  "warqa/g1/t2/arabic.pdf":1,
+  "warqa/g1/t2/english.pdf":1,
+  "warqa/g1/t2/islamic.pdf":1,
+  "warqa/g1/t2/math.pdf":1,
+  "warqa/g1/t2/science.pdf":1,
+  "warqa/g2/t1/math.pdf":1,
+  "warqa/g2/t1/science.pdf":1,
+  "warqa/g2/t2/arabic.pdf":1,
+  "warqa/g2/t2/english.pdf":1,
+  "warqa/g2/t2/islamic.pdf":1,
+  "warqa/g2/t2/life.pdf":1,
+  "warqa/g2/t2/science.pdf":1,
+  "warqa/g3/t1/arabic.pdf":1,
+  "warqa/g3/t1/english.pdf":1,
+  "warqa/g3/t1/islamic.pdf":1,
+  "warqa/g3/t1/life.pdf":1,
+  "warqa/g3/t1/math.pdf":1,
+  "warqa/g3/t1/science.pdf":1,
+  "warqa/g3/t2/arabic.pdf":1,
+  "warqa/g3/t2/english.pdf":1,
+  "warqa/g3/t2/islamic.pdf":1,
+  "warqa/g3/t2/life.pdf":1,
+  "warqa/g3/t2/math.pdf":1,
+  "warqa/g3/t2/science.pdf":1,
+  "warqa/g4/t1/arabic.pdf":1,
+  "warqa/g4/t1/english.pdf":1,
+  "warqa/g4/t1/islamic.pdf":1,
+  "warqa/g4/t1/math.pdf":1,
+  "warqa/g4/t1/science.pdf":1,
+  "warqa/g4/t1/social.pdf":1,
+  "warqa/g4/t2/arabic.pdf":1,
+  "warqa/g4/t2/english.pdf":1,
+  "warqa/g4/t2/islamic.pdf":1,
+  "warqa/g4/t2/life.pdf":1,
+  "warqa/g4/t2/math.pdf":1,
+  "warqa/g4/t2/science.pdf":1,
+  "warqa/g4/t2/social.pdf":1,
+  "warqa/g5/t1/arabic.pdf":1,
+  "warqa/g5/t1/english.pdf":1,
+  "warqa/g5/t1/islamic.pdf":1,
+  "warqa/g5/t1/math.pdf":1,
+  "warqa/g5/t1/science.pdf":1,
+  "warqa/g5/t1/social.pdf":1,
+  "warqa/g5/t2/arabic.pdf":1,
+  "warqa/g5/t2/english.pdf":1,
+  "warqa/g5/t2/islamic.pdf":1,
+  "warqa/g5/t2/life.pdf":1,
+  "warqa/g5/t2/math.pdf":1,
+  "warqa/g5/t2/science.pdf":1,
+  "warqa/g5/t2/social.pdf":1,
+  "warqa/g6/t1/arabic.pdf":1,
+  "warqa/g6/t1/english.pdf":1,
+  "warqa/g6/t1/islamic.pdf":1,
+  "warqa/g6/t1/math.pdf":1,
+  "warqa/g6/t1/science.pdf":1,
+  "warqa/g6/t1/social.pdf":1,
+  "warqa/g6/t2/arabic.pdf":1,
+  "warqa/g6/t2/english.pdf":1,
+  "warqa/g6/t2/islamic.pdf":1,
+  "warqa/g6/t2/life.pdf":1,
+  "warqa/g6/t2/math.pdf":1,
+  "warqa/g6/t2/science.pdf":1,
+  "warqa/g6/t2/social.pdf":1,
+  "warqa/g7/t1/arabic.pdf":1,
+  "warqa/g7/t1/islamic.pdf":1,
+  "warqa/g7/t1/life.pdf":1,
+  "warqa/g7/t1/math.pdf":1,
+  "warqa/g7/t1/science.pdf":1,
+  "warqa/g7/t1/social.pdf":1,
+  "warqa/g7/t2/arabic.pdf":1,
+  "warqa/g7/t2/english.pdf":1,
+  "warqa/g7/t2/islamic.pdf":1,
+  "warqa/g7/t2/life.pdf":1,
+  "warqa/g7/t2/math.pdf":1,
+  "warqa/g7/t2/science.pdf":1,
+  "warqa/g7/t2/social.pdf":1,
+  "warqa/g8/t1/arabic.pdf":1,
+  "warqa/g8/t1/english.pdf":1,
+  "warqa/g8/t1/islamic.pdf":1,
+  "warqa/g8/t1/life.pdf":1,
+  "warqa/g8/t1/math.pdf":1,
+  "warqa/g8/t1/science.pdf":1,
+  "warqa/g8/t1/social.pdf":1,
+  "warqa/g8/t2/arabic.pdf":1,
+  "warqa/g8/t2/english.pdf":1,
+  "warqa/g8/t2/islamic.pdf":1,
+  "warqa/g8/t2/life.pdf":1,
+  "warqa/g8/t2/math.pdf":1,
+  "warqa/g8/t2/science.pdf":1,
+  "warqa/g8/t2/social.pdf":1,
+  "warqa/g9/t1/arabic.pdf":1,
+  "warqa/g9/t1/english.pdf":1,
+  "warqa/g9/t1/islamic.pdf":1,
+  "warqa/g9/t1/life.pdf":1,
+  "warqa/g9/t1/math.pdf":1,
+  "warqa/g9/t1/science.pdf":1,
+  "warqa/g9/t1/social.pdf":1,
+  "warqa/g9/t2/arabic.pdf":1,
+  "warqa/g9/t2/english.pdf":1,
+  "warqa/g9/t2/islamic.pdf":1,
+  "warqa/g9/t2/life.pdf":1,
+  "warqa/g9/t2/math.pdf":1,
+  "warqa/g9/t2/science.pdf":1,
+  "warqa/g9/t2/social.pdf":1
+ };
+ function wqPath(s){
+  try{ if(typeof window.warqaUrl==="function"){ var u=window.warqaUrl(s); if(u) return u; } }catch(e){}
+  try{
+   var g=(window.D&&D.g)||"", t=(typeof NT!=="undefined"?NT:1), k=(typeof WSLUG!=="undefined")?WSLUG[s]:null;
+   if(g&&k) return "warqa/g"+g+"/t"+t+"/"+k+".pdf";
+  }catch(e){}
+  return null;
+ }
+ window.warqaBlocked=function(p){ return !!(WQ_HIDE_ON&&p&&WQ_HIDDEN[p]); };
+ window.warqaCheck=function(s){
+  try{
+   var u=wqPath(s); if(!u) return;
+   var d=document.getElementById("wqcard");
+   if(window.warqaBlocked(u)){ if(d){ d.style.display="none"; d.href="#"; } return; }
+   fetch(u,{method:"HEAD",cache:"no-store"}).then(function(r){
+    if(!r||!r.ok) return;
+    var c=document.getElementById("wqcard"); if(!c) return;
+    c.href=u; c.style.display="inline-block";
+   }).catch(function(){});
+  }catch(e){}
+ };
 })();
