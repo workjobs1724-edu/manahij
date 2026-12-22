@@ -145,20 +145,20 @@
  },
  {
   "path": "warqa/g6/t1/math/5-2-mass.pdf",
-  "size": 209496,
-  "sha256": "71ab152f602b5d7691bfa115d21fdbd4c834fc03d0257a330a836219072cdff6",
+  "size": 209709,
+  "sha256": "6ceb0abdaaa9d6638d91c4c0315a9e23155974e533fed7f818cc84527d447d2b",
   "b64": "warqa/src/g6-t1-math-5-2-mass.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/mean-median.pdf",
-  "size": 174792,
-  "sha256": "8851780e904962a3fac8439ea5193980d1f30afe5663d5bf7d7a3c0e37994427",
+  "size": 177259,
+  "sha256": "e88bd00473e90f033b950f2289d9f552ab8844b5a936bef8aa6c7616192ceff9",
   "b64": "warqa/src/g6-t1-math-mean-median.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/decimal-division.pdf",
-  "size": 174579,
-  "sha256": "18525bca8c6299d7697007410b91f3a337e0c1b7e1e4b3d912fa5a63b2fcdf45",
+  "size": 177903,
+  "sha256": "74ab191b5639b14c46ccf5d0ad4a624c0e2d1cd8de6e33ecb9a0ae10895e90ba",
   "b64": "warqa/src/g6-t1-math-decimal-division.pdf.b64"
  },
  {
@@ -166,5 +166,131 @@
   "size": 198430,
   "sha256": "036914ba168ab4b0cfc5b62d1b789b20aff467c96decf7a04f8e4de58593e63d",
   "b64": "warqa/src/g6-t1-math-stats-rep.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/order-ops2.pdf",
+  "size": 185707,
+  "sha256": "94ee3cacadb5e82e8e607225546ee3c38352bbbb8ca136be0f3a92e2073628b3",
+  "b64": "warqa/src/g6-t1-math-order-ops2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/dec-write.pdf",
+  "size": 182136,
+  "sha256": "fe1921822534fcffad448dfe0fd524416900a8ff28d0af9949a93a02ce198330",
+  "b64": "warqa/src/g6-t1-math-dec-write.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/dec-compare.pdf",
+  "size": 202579,
+  "sha256": "d59372e05f59017729466670b2a4817902498546db4ec3f0e3ca88e01f47b5f7",
+  "b64": "warqa/src/g6-t1-math-dec-compare.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-gcf2.pdf",
+  "size": 207766,
+  "sha256": "ff0580bea8944f049b35b909abdc47d01a42ec3cff3ba5e610463f0066f4970f",
+  "b64": "warqa/src/g6-t1-math-gcf2.pdf-math-gcf2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math-fractions.pdf",
+  "size": 178589,
+  "sha256": "180395f24b9192d1cce83ccdeaa05a7cedb86ea5574c060ebcf992765cff3822",
+  "b64": "warqa/src/g6-t1-math-fractions.pdf-math-fractions.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science/cell-theory.pdf",
+  "size": 232996,
+  "sha256": "efad033dce9e3739be668b47c115ca957a9045dd60921ff2e26abb757ee1239d",
+  "b64": "warqa/src/g6-t1-science-cell-theory.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science/cell-compare.pdf",
+  "size": 229141,
+  "sha256": "e2beb167a6f5fa2fd4718dfbe5cccf8f72e155a3ed6be143b67bdaf68897c560",
+  "b64": "warqa/src/g6-t1-science-cell-compare.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science/heredity.pdf",
+  "size": 231776,
+  "sha256": "70512ba6b3e4da842c9705e6d47eede07f77d133b5ef385587053aed8656eaaf",
+  "b64": "warqa/src/g6-t1-science-heredity2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science/plant-life.pdf",
+  "size": 234670,
+  "sha256": "6d7ea6515234ae97e6684dc69cdb025eeb5c11f535d494634874d6be2f200337",
+  "b64": "warqa/src/g6-t1-science-plant-life.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/science/human-systems.pdf",
+  "size": 231250,
+  "sha256": "8e705c4bf0944877d6609228920bb162c9704eff4f20969fa71d7c198e37db73",
+  "b64": "warqa/src/g6-t1-science-human-systems.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/jumua-hukm.pdf",
+  "size": 186396,
+  "sha256": "fabff6ee4e353f00792178596eddaf31b4a4fe271908b6df40e582b30f23fe39",
+  "b64": "warqa/src/g6-t1-islamic-jumua-hukm.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/jumua-mustahab.pdf",
+  "size": 204748,
+  "sha256": "16efcc236b486dd9226b29d56834641aeecb58c57a6cce291fdb7b6d34412442",
+  "b64": "warqa/src/g6-t1-islamic-jumua-mustahab.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/eid-hikma.pdf",
+  "size": 204998,
+  "sha256": "fe2d2cff66f70dc6e67bdfc1841958803211f90d045a64f51d1f8efc56083507",
+  "b64": "warqa/src/g6-t1-islamic-eid-hikma.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/eid-salah.pdf",
+  "size": 195357,
+  "sha256": "334c2f40025c18d7f17e3e077e83f15fbcdc29025fa2742dc4452fba10d3c9be",
+  "b64": "warqa/src/g6-t1-islamic-eid-salah.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/eid-sunan.pdf",
+  "size": 189307,
+  "sha256": "e77c2f9665225b39007ce6824435a484e686e47533d0ddcb900c937a237fd29e",
+  "b64": "warqa/src/g6-t1-islamic-eid-sunan.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/istisqa.pdf",
+  "size": 201389,
+  "sha256": "eed7e2e19d876f8b5df343b953a29c2823040c20b405229a8588ea18ccc3dead",
+  "b64": "warqa/src/g6-t1-islamic-istisqa.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/kusoof-hukm.pdf",
+  "size": 202736,
+  "sha256": "9222e97b58b1f6ad01d6aa278a746341dbc34987f8e59b45a05726dd8b3f9bda",
+  "b64": "warqa/src/g6-t1-islamic-kusoof-hukm.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/islamic/kusoof-sifa.pdf",
+  "size": 186592,
+  "sha256": "083c29f2d2a848c49f04692d0b104838e077fb4ec44e4125847ef6b49bf326e7",
+  "b64": "warqa/src/g6-t1-islamic-kusoof-sifa.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/unit1-terms.pdf",
+  "size": 211051,
+  "sha256": "2b4f16b577fa9f4593a4673642c466290abae37b9702272d9d7d7106e69d3dce",
+  "b64": "warqa/src/g6-t1-social-unit1-terms.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/jazira-before.pdf",
+  "size": 248494,
+  "sha256": "304d46f7f11d875949f3b27db475a320a1ec91df8984397b74f150c54f7458b4",
+  "b64": "warqa/src/g6-t1-social-jazira-before.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/tasis1.pdf",
+  "size": 227900,
+  "sha256": "d7f76d26da563cf2425ff22f2627d4877bc5fa19b129004bcdc6630446752667",
+  "b64": "warqa/src/g6-t1-social-tasis1.pdf.b64"
  }
 ]
