@@ -1,0 +1,89 @@
+name: publish-worksheets
+
+# تشغيل يدوي فقط — مش بيشتغل على push
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-worksheets
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download the 11 approved worksheets from Drive
+        shell: bash
+        run: |
+          set -euo pipefail
+          fetch() {
+            local id="$1" path="$2"
+            mkdir -p "$(dirname "$path")"
+            curl -fsSL --retry 3 --retry-delay 2 \
+              "https://drive.usercontent.google.com/download?id=${id}&export=download" \
+              -o "$path"
+          }
+          fetch 1mETFstK-q5fzt0Ymxkbjdu9Pn11CJICV warqa/g1/t1/science.pdf
+          fetch 1ejywkNRDjPiwliv0urbJ1BHWAapOuftH warqa/g1/t1/math.pdf
+          fetch 15tuNnLvk1tthY0s3HaW0uNOuXkKEUTg1 warqa/g1/t1/islamic.pdf
+          fetch 1byJSwgV7Q4cYDVwvhw5iZh1EbtmjAY1S warqa/g1/t1/arabic.pdf
+          fetch 1-9NLYKWj65dTEKaor5S6qKKJh-LOk63o warqa/g1/t1/english.pdf
+          fetch 1xqPcA4cfB2LncWR4bMamVk7y_kA3lDjY warqa/g1/t2/life.pdf
+          fetch 1iFUryQ4ZT7VdIUWG6jZKjzmsiGBmRK9d warqa/g2/t1/arabic.pdf
+          fetch 1Dncf9Y2Zrr7Mkmvf4HgaqCujzDee2mSF warqa/g2/t1/islamic.pdf
+          fetch 1lGmWtLIjHsh9WQrkE3QkwR9VphgfJuMT warqa/g2/t1/english.pdf
+          fetch 1QGPXoRkBMoJkD_LxklHYhqmUQ9icoolV warqa/g2/t1/life.pdf
+          fetch 1lRUuSpLznBcuzW-gBQIQk5JHcLBy634p warqa/g2/t2/math.pdf
+
+      - name: Verify size and SHA-256 (stop without committing on any mismatch)
+        shell: bash
+        run: |
+          set -euo pipefail
+          fail=0
+          check() {
+            local path="$1" size="$2" sha="$3" got_size got_sha
+            if [ ! -f "$path" ]; then echo "MISSING  $path"; fail=1; return; fi
+            got_size=$(stat -c%s "$path")
+            got_sha=$(sha256sum "$path" | cut -d' ' -f1)
+            if [ "$got_size" != "$size" ] || [ "$got_sha" != "$sha" ]; then
+              echo "MISMATCH $path  size=$got_size (want $size)  sha=$got_sha (want $sha)"
+              fail=1
+            else
+              echo "ok       $path  $got_size bytes"
+            fi
+          }
+          check warqa/g1/t1/science.pdf 437593 c6a48de98383451a8025d7aa048744e90c8098e0ae747c25a2ff1933383219f5
+          check warqa/g1/t1/math.pdf 411419 1be10518d38c88396bf516d01a2653c14a90e4d5d5c37dbba97285b5cae758cf
+          check warqa/g1/t1/islamic.pdf 440587 92e2e419e07bd9f155576be67db6cbca498f8c6edd08d41a6afdd22101351c91
+          check warqa/g1/t1/arabic.pdf 445769 572dc6237fa5737f616da6e9bee7ae6145dcbe700bb9d6cf8128e2829aa022ac
+          check warqa/g1/t1/english.pdf 267774 70918c2ee68921e64c336a484cf56ac551b64d006cfb83321dce57e115270c04
+          check warqa/g1/t2/life.pdf 204570 eacb073e89c6420a995506e8512ee36fb79cd7c99869e86621d97f66371e7119
+          check warqa/g2/t1/arabic.pdf 444985 1e46b6b63e017bf0b61fca0a6d78668fbda02801f1fbccb2966fea33c6d64c6e
+          check warqa/g2/t1/islamic.pdf 433419 9c1b34f2bb9d0acaf14385770afa50f759b4cb645614f5dce6c39d167b60dcd3
+          check warqa/g2/t1/english.pdf 246293 b87375d1c4b2e0404cdc08f1286754254d547f1bdf202060da477d7101f53392
+          check warqa/g2/t1/life.pdf 432815 867d2c9f3e57b698dd3f865903c9bf2ea05c29cb0488fcf84a1cf0b8e3a9b72d
+          check warqa/g2/t2/math.pdf 442726 d55d526da4cd40009b576cdb75623a080a86329cd35738df3586b10ba1430c05
+          if [ "$fail" -ne 0 ]; then
+            echo "::error::verification failed — nothing was committed"
+            exit 1
+          fi
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name  "worksheet-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add warqa/g1/t1 warqa/g1/t2 warqa/g2/t1 warqa/g2/t2
+          if git diff --cached --quiet; then
+            echo "nothing to commit — files already up to date"
+            exit 0
+          fi
+          git commit -m "warqa: publish the 11 approved worksheet PDFs (size + sha256 verified)"
+          git push
