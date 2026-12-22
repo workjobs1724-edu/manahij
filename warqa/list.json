@@ -195,6 +195,14 @@
   {
    "title": "خصائص الجمع وقواعد الطرح وتقدير المجموع والفرق",
    "pdf": "warqa/g4/t1/math/add-props-estimate.pdf"
+  },
+  {
+   "title": "الطرح مع وجود الأصفار",
+   "pdf": "warqa/g4/t1/math/sub-zeros.pdf"
+  },
+  {
+   "title": "مقارنة الأعداد وترتيبها وتقريبها",
+   "pdf": "warqa/g4/t1/math/compare-order-round.pdf"
   }
  ],
  "g4/t1/science": [
