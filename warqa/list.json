@@ -387,6 +387,22 @@
   {
    "title": "الحجم ومساحة السطح",
    "pdf": "warqa/g6/t2/maths/volume.pdf"
+  },
+  {
+   "title": "تقريب الكسور والأعداد الكسرية",
+   "pdf": "warqa/g6/t2/maths/fractions-rounding.pdf"
+  },
+  {
+   "title": "جمع الكسور وطرحها",
+   "pdf": "warqa/g6/t2/maths/fractions-add-sub.pdf"
+  },
+  {
+   "title": "ضرب الكسور وقسمتها",
+   "pdf": "warqa/g6/t2/maths/fractions-mult-div.pdf"
+  },
+  {
+   "title": "جمع الأعداد الكسرية وطرحها",
+   "pdf": "warqa/g6/t2/maths/fractions-mixed.pdf"
   }
  ]
 }
