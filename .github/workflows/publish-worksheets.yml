@@ -19,130 +19,161 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Validate warqa/publish.json
-        shell: python3 {0}
+        shell: bash
         run: |
-          import json, os, re, sys
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, re, sys
 
-          LIST = "warqa/publish.json"
+          LIST = 'warqa/publish.json'
           MAX_FILES = 50
           MAX_BYTES = 5 * 1024 * 1024
+          SHA = re.compile(r'^[0-9a-f]{64}$')
+          DRIVE = re.compile(r'^[A-Za-z0-9_-]{20,80}$')
 
-          if not os.path.isfile(LIST):
-              sys.exit("::error::%s not found" % LIST)
+          def bad(msg):
+              print('::error::' + msg)
+
           try:
-              data = json.load(open(LIST, encoding="utf-8"))
+              data = json.load(open(LIST, encoding='utf-8'))
           except Exception as e:
-              sys.exit("::error::%s is not valid JSON: %s" % (LIST, e))
-          if isinstance(data, dict):
-              data = data.get("files") or data.get("items") or []
+              sys.exit('cannot read %s: %s' % (LIST, e))
           if not isinstance(data, list) or not data:
-              sys.exit("::error::%s has no entries" % LIST)
+              sys.exit('%s must be a non-empty JSON array' % LIST)
           if len(data) > MAX_FILES:
-              sys.exit("::error::%d entries, the limit is %d per run" % (len(data), MAX_FILES))
+              sys.exit('%d entries > max %d' % (len(data), MAX_FILES))
 
-          errors, plan = [], []
-          for i, e in enumerate(data):
-              where = "entry %d" % i
+          errors, seen = 0, set()
+          for i, e in enumerate(data, 1):
+              tag = 'entry %d' % i
               if not isinstance(e, dict):
-                  errors.append("%s is not an object" % where); continue
-              path = e.get("path"); did = e.get("drive_id")
-              size = e.get("size"); sha = e.get("sha256")
-              missing = [k for k, v in (("path", path), ("drive_id", did), ("size", size), ("sha256", sha)) if v in (None, "")]
-              if missing:
-                  errors.append("%s (%s): missing %s" % (where, path or "?", ", ".join(missing))); continue
-              path = str(path)
-              if not path.startswith("warqa/"):
-                  errors.append("%s: path must start with warqa/ (got %s)" % (where, path)); continue
-              if path.startswith("/") or ".." in path.split("/"):
-                  errors.append("%s: absolute paths and .. are not allowed (got %s)" % (where, path)); continue
-              if not path.lower().endswith(".pdf"):
-                  errors.append("%s: only .pdf files are allowed (got %s)" % (where, path)); continue
-              try:
-                  size = int(size)
-              except Exception:
-                  errors.append("%s: size must be an integer (got %r)" % (where, e.get("size"))); continue
-              if size <= 0 or size > MAX_BYTES:
-                  errors.append("%s: size %d is outside 1..%d bytes" % (where, size, MAX_BYTES)); continue
-              sha = str(sha).strip().lower()
-              if not re.fullmatch(r"[0-9a-f]{64}", sha):
-                  errors.append("%s: sha256 must be 64 hex characters (got %r)" % (where, sha)); continue
-              did = str(did).strip()
-              if not re.fullmatch(r"[A-Za-z0-9_-]{10,}", did):
-                  errors.append("%s: drive_id looks wrong (got %r)" % (where, did)); continue
-              if any(p[0] == path for p in plan):
-                  errors.append("%s: duplicate path %s" % (where, path)); continue
-              plan.append((path, did, size, sha))
+                  bad('%s: not an object' % tag); errors += 1; continue
+              for f in ('path', 'size', 'sha256'):
+                  if f not in e:
+                      bad('%s: missing required field %s' % (tag, f)); errors += 1
+              p = str(e.get('path', ''))
+              tag = 'entry %d (%s)' % (i, p or '?')
+              if not p.startswith('warqa/'):
+                  bad('%s: path must start with warqa/' % tag); errors += 1
+              if p.startswith('/') or '..' in p.split('/'):
+                  bad('%s: absolute paths and .. are not allowed' % tag); errors += 1
+              if not p.lower().endswith('.pdf'):
+                  bad('%s: only .pdf files can be written' % tag); errors += 1
+              if p in seen:
+                  bad('%s: duplicate path' % tag); errors += 1
+              seen.add(p)
+
+              size = e.get('size')
+              if not isinstance(size, int) or isinstance(size, bool) or size <= 0 or size > MAX_BYTES:
+                  bad('%s: size must be an integer 1..%d' % (tag, MAX_BYTES)); errors += 1
+              sha = str(e.get('sha256', ''))
+              if not SHA.match(sha):
+                  bad('%s: sha256 must be 64 lowercase hex chars' % tag); errors += 1
+
+              has_drive = 'drive_id' in e
+              has_b64 = 'b64' in e
+              if has_drive == has_b64:
+                  bad('%s: give exactly one source — drive_id or b64' % tag); errors += 1
+              if has_drive and not DRIVE.match(str(e.get('drive_id', ''))):
+                  bad('%s: drive_id looks invalid' % tag); errors += 1
+              if has_b64:
+                  s = str(e.get('b64', ''))
+                  if not s.startswith('warqa/'):
+                      bad('%s: b64 source must start with warqa/' % tag); errors += 1
+                  if s.startswith('/') or '..' in s.split('/'):
+                      bad('%s: b64 source cannot be absolute or contain ..' % tag); errors += 1
+                  if not s.lower().endswith('.b64'):
+                      bad('%s: b64 source must end with .b64' % tag); errors += 1
 
           if errors:
-              for x in errors:
-                  print("::error::%s" % x)
-              sys.exit("validation failed: %d problem(s), nothing was downloaded or committed" % len(errors))
+              print('::error::%d problem(s) in %s — nothing was downloaded or committed' % (errors, LIST))
+              sys.exit(1)
+          print('validated %d entries' % len(data))
+          PY
 
-          with open("/tmp/plan.tsv", "w", encoding="utf-8") as f:
-              for p in plan:
-                  f.write("%s\t%s\t%d\t%s\n" % p)
-          print("validated %d entr%s" % (len(plan), "y" if len(plan) == 1 else "ies"))
-
-      - name: Download and verify (size + sha256)
-        shell: python3 {0}
+      - name: Download / decode and verify (size + sha256)
+        shell: bash
         run: |
-          import hashlib, os, sys, time, urllib.request
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, hashlib, json, os, sys, time, urllib.request
 
-          plan = [l.rstrip("\n").split("\t") for l in open("/tmp/plan.tsv", encoding="utf-8") if l.strip()]
+          LIST = 'warqa/publish.json'
+          data = json.load(open(LIST, encoding='utf-8'))
           written, skipped, failed = [], [], []
 
-          for path, did, size, sha in plan:
-              size = int(size)
-              if os.path.isfile(path):
-                  h = hashlib.sha256(open(path, "rb").read()).hexdigest()
-                  if h == sha and os.path.getsize(path) == size:
-                      print("skip     %s (already in the repo, same sha256)" % path)
-                      skipped.append(path); continue
+          def sha_of(path):
+              h = hashlib.sha256()
+              with open(path, 'rb') as f:
+                  for chunk in iter(lambda: f.read(1 << 20), b''):
+                      h.update(chunk)
+              return h.hexdigest()
 
-              url = "https://drive.usercontent.google.com/download?id=%s&export=download" % did
-              tmp = "/tmp/dl_" + hashlib.sha1(path.encode()).hexdigest()[:12]
+          for e in data:
+              path, size, sha = e['path'], e['size'], e['sha256']
+              if os.path.exists(path):
+                  if os.path.getsize(path) == size and sha_of(path) == sha:
+                      print('skip     %s (already in the repo, same sha256)' % path)
+                      skipped.append(path); continue
+                  print('replace  %s (different bytes on disk)' % path)
+
+              tmp = path + '.part'
+              os.makedirs(os.path.dirname(path) or '.', exist_ok=True)
               ok = False
-              for attempt in range(1, 4):
+
+              if 'b64' in e:
+                  src = e['b64']
                   try:
-                      with urllib.request.urlopen(url, timeout=60) as r, open(tmp, "wb") as f:
-                          f.write(r.read())
-                      ok = True; break
-                  except Exception as e:
-                      print("retry %d for %s: %s" % (attempt, path, e))
-                      time.sleep(3)
-              if not ok:
-                  failed.append("%s: download failed" % path); continue
+                      raw = open(src, 'rb').read()
+                      payload = base64.b64decode(b''.join(raw.split()), validate=True)
+                      with open(tmp, 'wb') as f:
+                          f.write(payload)
+                      ok = True
+                  except Exception as ex:
+                      failed.append('%s: cannot decode %s (%s)' % (path, src, ex)); continue
+              else:
+                  url = 'https://drive.usercontent.google.com/download?id=%s&export=download' % e['drive_id']
+                  for attempt in range(1, 4):
+                      try:
+                          with urllib.request.urlopen(url, timeout=60) as r, open(tmp, 'wb') as f:
+                              f.write(r.read())
+                          ok = True; break
+                      except Exception as ex:
+                          print('retry %d for %s: %s' % (attempt, path, ex))
+                          time.sleep(3)
+                  if not ok:
+                      failed.append('%s: download failed' % path); continue
 
               got_size = os.path.getsize(tmp)
-              got_sha = hashlib.sha256(open(tmp, "rb").read()).hexdigest()
+              got_sha = sha_of(tmp)
               if got_size != size or got_sha != sha:
-                  failed.append("%s: size %d (want %d) / sha %s (want %s)" % (path, got_size, size, got_sha, sha))
+                  failed.append('%s: size %d (want %d) / sha %s (want %s)' % (path, got_size, size, got_sha, sha))
                   os.remove(tmp); continue
 
-              os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
               os.replace(tmp, path)
-              print("write    %s  %d bytes  sha256 ok" % (path, got_size))
+              print('write    %s  %d bytes  sha256 ok' % (path, got_size))
               written.append(path)
 
-          print("")
-          print("summary: %d written, %d skipped (already present), %d failed" % (len(written), len(skipped), len(failed)))
+          print('')
+          print('summary: %d written, %d skipped (already present), %d failed' % (len(written), len(skipped), len(failed)))
           if skipped:
-              print("skipped: " + ", ".join(skipped))
+              print('skipped: ' + ', '.join(skipped))
           if failed:
               for x in failed:
-                  print("::error::%s" % x)
-              sys.exit("verification failed: nothing was committed")
+                  print('::error::%s' % x)
+              sys.exit('verification failed: nothing was committed')
+          PY
 
       - name: Commit and push
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name  "worksheet-publisher"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name  'worksheet-publisher'
+          git config user.email 'actions@users.noreply.github.com'
           git add warqa
           if git diff --cached --quiet; then
-            echo "nothing to commit — every file in the list is already in the repo"
+            echo 'nothing to commit — every file in the list is already in the repo'
             exit 0
           fi
-          git commit -m "warqa: publish worksheet PDFs from warqa/publish.json (size + sha256 verified)"
+          git commit -m 'warqa: publish worksheet PDFs from warqa/publish.json (size + sha256 verified)'
           git push
