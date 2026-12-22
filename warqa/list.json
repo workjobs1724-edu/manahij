@@ -338,5 +338,55 @@
    "title": "المغناطيسية",
    "pdf": "warqa/g6/t2/science/magnetism.pdf"
   }
+ ],
+ "g6/t2/maths": [
+  {
+   "title": "النسبة والمعدل ومعدل الوحدة",
+   "pdf": "warqa/g6/t2/maths/rate.pdf"
+  },
+  {
+   "title": "التناسب وحل المسائل",
+   "pdf": "warqa/g6/t2/maths/proportion.pdf"
+  },
+  {
+   "title": "الأنماط ومراجعة الفصل ٧",
+   "pdf": "warqa/g6/t2/maths/patterns-review.pdf"
+  },
+  {
+   "title": "النسبة المئوية والكسور والأعداد العشرية",
+   "pdf": "warqa/g6/t2/maths/percent-convert.pdf"
+  },
+  {
+   "title": "إيجاد النسبة المئوية من عدد",
+   "pdf": "warqa/g6/t2/maths/percent-of-number.pdf"
+  },
+  {
+   "title": "الاحتمال وفضاء العينة",
+   "pdf": "warqa/g6/t2/maths/probability.pdf"
+  },
+  {
+   "title": "الزوايا المتتامة والمتكاملة والمتقابلة",
+   "pdf": "warqa/g6/t2/maths/angles.pdf"
+  },
+  {
+   "title": "المثلثات وزواياها",
+   "pdf": "warqa/g6/t2/maths/triangles.pdf"
+  },
+  {
+   "title": "الأشكال الرباعية والمضلعات",
+   "pdf": "warqa/g6/t2/maths/quadrilaterals.pdf"
+  },
+  {
+   "title": "محيط الدائرة ومساحتها",
+   "pdf": "warqa/g6/t2/maths/circle.pdf"
+  },
+  {
+   "title": "مساحة متوازي الأضلاع والمثلث",
+   "pdf": "warqa/g6/t2/maths/area.pdf"
+  },
+  {
+   "title": "الحجم ومساحة السطح",
+   "pdf": "warqa/g6/t2/maths/volume.pdf"
+  }
  ]
 }
