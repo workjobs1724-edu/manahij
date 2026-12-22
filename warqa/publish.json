@@ -169,9 +169,9 @@
  },
  {
   "path": "warqa/g6/t1/math/order-ops2.pdf",
-  "size": 185707,
-  "sha256": "94ee3cacadb5e82e8e607225546ee3c38352bbbb8ca136be0f3a92e2073628b3",
-  "b64": "warqa/src/g6-t1-math-order-ops2.pdf.b64"
+  "size": 107323,
+  "sha256": "9a71d9eb4b8b37d6d9878cede68a281e4c0d16301b07b68e729c408ce571668c",
+  "b64": "warqa/src/g6-t1-math-orderops2.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/dec-write.pdf",
