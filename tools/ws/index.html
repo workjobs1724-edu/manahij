@@ -295,7 +295,7 @@ function collect(sel){
 /* ===== بنك الأسئلة الجديد (ملفات أوراق العمل) =====
    المصدر الأساسي: فهرس + ملفات JSON لكل ورقة، فيها نوع السؤال والخيارات والإجابة
    وbloom/difficulty/marks. لو الفهرس مش موجود أو فاضي، بنرجع لأسئلة الدروس (les*.json). */
-var BANKIDX=null, BANKFILES={}, BANKPATH=null;
+var BANKIDX=null, BANKFILES={}, BANKPATH=null, STIMULI={};
 function loadBankIndex(){
   if(BANKIDX!==null) return Promise.resolve(BANKIDX);
   var paths=["warqa/index.json","qbank/index.json","bank/index.json","tools/bank/index.json"];
@@ -351,7 +351,18 @@ function adaptQ(raw,e){
   }
   if(raw.acc||raw.accept||raw.accepted||raw.alternatives) o.acc=raw.acc||raw.accept||raw.accepted||raw.alternatives;
   if(t==="fill"&&!o.acc&&typeof o.a==="string") o.acc=[o.a];
+  /* إكمال بخيارات (املأ الحرف/الكلمة من الاختيارات) — الإجابة رقم الخيار */
+  if(t==="fill"&&o.o&&o.o.length&&typeof ans==="number"){
+    o.mode="choice"; o.a=ans;
+    if(raw.completed_word) o.completed_word=raw.completed_word;
+  }
   if(t==="match") o.pairs=raw.pairs||raw.match||raw.pairs_list||(raw.left&&raw.right?raw.left.map(function(l,i){return [l,(raw.right||[])[i]]}):null);
+  /* مزاوجة بشكل سؤال واحد بخيارات وإجابة رقمية — تتقرأ كاختيار من متعدد */
+  if(t==="match"&&(!o.pairs||!o.pairs.length)&&o.o&&o.o.length&&typeof ans==="number"){ o.t="mc"; t="mc"; o.a=ans; }
+  if(raw.stimulus_id) o.__stim=raw.stimulus_id;
+  if(raw.scoring_note) o.scoring_note=raw.scoring_note;
+  if(raw.rubric) o.rubric=raw.rubric;
+  if(raw.picture_ref) o.picture_ref=raw.picture_ref;
   if(t==="open") o.answer_key=raw.answer_key||raw.model_answer||raw.modelAnswer||raw.solution||(typeof ans==="string"?ans:"");
   if(raw.items&&t==="order") o.items=raw.items;
   if(raw.bloom||raw.bl||raw.level) o.bloom=raw.bloom||raw.bl||raw.level;
@@ -377,7 +388,11 @@ function bankItemsFor(g,subject,sel){
       var f=e.file||e.path||e.url; if(!f) return Promise.resolve([]);
       if(BANKFILES[f]) return Promise.resolve(BANKFILES[f]);
       return fetch(ROOT+f+"?t="+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json() })
-        .then(function(j){ BANKFILES[f]=j; return j; }).catch(function(){ BANKFILES[f]=null; return null; });
+        .then(function(j){
+          BANKFILES[f]=j;
+          try{ if(j&&j.stimuli){ for(var sk in j.stimuli){ if(j.stimuli[sk]) STIMULI[sk]=j.stimuli[sk] } } }catch(e){}
+          return j;
+        }).catch(function(){ BANKFILES[f]=null; return null; });
     });
     return Promise.all(jobs).then(function(files){
       var out=[];
@@ -526,7 +541,11 @@ function qHtml(it,idx){
     o+='<div class="q"><div class="qt" dir="'+d+'"><span class="num">'+(idx+1)+')</span> '+esc(q.q)+mk+'</div><div class="blanks">( &nbsp; ) صح &nbsp;&nbsp;&nbsp; ( &nbsp; ) خطأ</div></div>';
   } else if(t==="fill"){
     o+='<div class="q"><div class="qt" dir="'+d+'"><span class="num">'+(idx+1)+')</span> '+esc(q.q)+mk+'</div>';
-    if(mode==="ws") o+='<div class="line"></div>';
+    if(q.mode==="choice"&&q.o&&q.o.length){
+      o+='<div class="opts">';
+      q.o.forEach(function(op,i){ o+='<div dir="'+dirOf(op)+'"><span class="ol">'+(["أ","ب","ج","د","هـ"][i]||(i+1))+')</span>'+esc(op)+'</div>' });
+      o+='</div>';
+    } else if(mode==="ws") o+='<div class="line"></div>';
     o+='</div>';
   } else if(t==="order"){
     o+='<div class="q"><div class="qt" dir="'+d+'"><span class="num">'+(idx+1)+')</span> '+esc(q.q)+mk+'</div><div class="orderbox"><ol dir="'+d+'">';
@@ -556,7 +575,10 @@ function answerOf(q){
   var t=q.t;
   if(t==="mc"){ var i=+q.a; return (["أ","ب","ج","د","هـ"][i]||(i+1))+" — "+esc((q.o||[])[i]||""); }
   if(t==="tf"){ return (q.a===1||q.a===true||q.a==="1")?"صح":"خطأ"; }
-  if(t==="fill"){ return esc(q.a||q.answer_key||""); }
+  if(t==="fill"){
+    if(q.mode==="choice"&&q.o&&typeof q.a==="number") return (["أ","ب","ج","د","هـ"][q.a]||(q.a+1))+" — "+esc(q.o[q.a]||"")+(q.completed_word?(" ("+esc(q.completed_word)+")"):"");
+    return esc(q.a||q.answer_key||"");
+  }
   if(t==="order"){ return (q.a||[]).map(function(x,n){return (n+1)+". "+esc(x)}).join("  ·  "); }
   if(t==="match"){ var p=q.pairs||[]; return p.map(function(x){return esc(x[0]||x.l)+" → "+esc(x[1]||x.r)}).join(" · "); }
   if(t==="essay"){ return esc(q.a||q.answer_key||"إجابة نموذجية غير متوفرة"); }
@@ -570,10 +592,22 @@ function draw(spec){
   var h=paperHead(subject,$("grade").value,unit,term);
   h+='<h3 class="sec">التعليمات: أجب عن الأسئلة التالية في المساحة المخصصة لكل سؤال.</h3>';
   h+='<h3 class="sec">الأسئلة ('+arNum(spec.items.length)+')</h3>';
-  spec.items.forEach(function(it,i){ h+=qHtml(it,i) });
+  var shownStim={};
+  spec.items.forEach(function(it,i){
+    var st=(it.q&&it.q.__stim)?STIMULI[it.q.__stim]:null;
+    if(st&&!shownStim[it.q.__stim]){
+      shownStim[it.q.__stim]=1;
+      h+='<div class="q" style="background:#f7faf8;border:1px solid #dfe6e1;border-radius:10px;padding:10px 12px"><div class="qt">'+esc(st.title||"")+'</div><div style="font-size:13.5px;white-space:pre-wrap;direction:ltr;text-align:left">'+esc(st.text||"")+'</div></div>';
+    }
+    h+=qHtml(it,i);
+  });
   if(mode!=="ws"){
     h+='<div class="anskey"><h2>نموذج الإجابة</h2>';
-    spec.items.forEach(function(it,i){ h+='<div class="ans"><b>'+(i+1)+')</b> '+answerOf(it.q)+' <span class="mk">('+it.marks+')</span></div>' });
+    spec.items.forEach(function(it,i){
+      h+='<div class="ans"><b>'+(i+1)+')</b> '+answerOf(it.q)+' <span class="mk">('+it.marks+')</span>';
+      if(it.q&&(it.q.scoring_note||it.q.rubric)) h+='<div class="hint" style="margin-top:2px">ملاحظة تصحيح: '+esc(it.q.scoring_note||it.q.rubric)+'</div>';
+      h+='</div>';
+    });
     h+='</div>';
   }
   h+='<div class="pfoot">المناهج التفاعلية - إعداد: المشرف الأكاديمي محمد مصباح · من بنك أسئلة الموقع</div>';
