@@ -1,28 +1,12 @@
 {
  "g6/t1/math": [
   {
-   "title": "القاسم المشترك الأكبر",
-   "pdf": "warqa/g6/t1/math-gcf.pdf"
-  },
-  {
-   "title": "الكسور المتكافئة وتبسيط الكسور",
-   "pdf": "warqa/g6/t1/math-equivalent.pdf"
-  },
-  {
-   "title": "ترتيب العمليات",
-   "pdf": "warqa/g6/t1/math-order-ops.pdf"
-  },
-  {
    "title": "المتغيرات والعبارات الجبرية",
    "pdf": "warqa/g6/t1/math-expressions.pdf"
   },
   {
    "title": "الدوال",
    "pdf": "warqa/g6/t1/math-functions.pdf"
-  },
-  {
-   "title": "المتوسط الحسابي والوسيط والمنوال والمدى",
-   "pdf": "warqa/g6/t1/math-stats.pdf"
   },
   {
    "title": "٥-١ الطول في النظام المتري",
@@ -47,28 +31,96 @@
   {
    "title": "التمثيل بالأعمدة والخطوط والنقاط",
    "pdf": "warqa/g6/t1/math/stats-rep.pdf"
+  },
+  {
+   "title": "ترتيب العمليات",
+   "pdf": "warqa/g6/t1/math/order-ops2.pdf"
+  },
+  {
+   "title": "تمثيل الكسور العشرية",
+   "pdf": "warqa/g6/t1/math/dec-write.pdf"
+  },
+  {
+   "title": "مقارنة الكسور العشرية وترتيبها",
+   "pdf": "warqa/g6/t1/math/dec-compare.pdf"
+  },
+  {
+   "title": "القاسم المشترك الأكبر",
+   "pdf": "warqa/g6/t1/math-gcf2.pdf"
+  },
+  {
+   "title": "الكسور المتكافئة وتبسيطها",
+   "pdf": "warqa/g6/t1/math-fractions.pdf"
   }
  ],
  "g6/t1/science": [
   {
    "title": "نظرية الخلية ومستويات التنظيم",
-   "pdf": "warqa/g6/t1/science-cell.pdf"
+   "pdf": "warqa/g6/t1/science/cell-theory.pdf"
   },
   {
    "title": "الخلية النباتية والخلية الحيوانية",
-   "pdf": "warqa/g6/t1/science-plant-animal.pdf"
+   "pdf": "warqa/g6/t1/science/cell-compare.pdf"
   },
   {
    "title": "الوراثة والصفات ودورة الخلية",
-   "pdf": "warqa/g6/t1/science-heredity.pdf"
+   "pdf": "warqa/g6/t1/science/heredity.pdf"
   },
   {
    "title": "عمليات الحياة في النباتات والمخلوقات الدقيقة",
-   "pdf": "warqa/g6/t1/science-plants.pdf"
+   "pdf": "warqa/g6/t1/science/plant-life.pdf"
   },
   {
    "title": "الهضم والإخراج والتنفس والدوران",
-   "pdf": "warqa/g6/t1/science-digest.pdf"
+   "pdf": "warqa/g6/t1/science/human-systems.pdf"
+  }
+ ],
+ "g6/t1/islamic": [
+  {
+   "title": "حكم صلاة الجمعة وصفتها",
+   "pdf": "warqa/g6/t1/islamic/jumua-hukm.pdf"
+  },
+  {
+   "title": "مستحبات يوم الجمعة وأحكام حضورها",
+   "pdf": "warqa/g6/t1/islamic/jumua-mustahab.pdf"
+  },
+  {
+   "title": "الحكمة من مشروعية العيد وأعماله",
+   "pdf": "warqa/g6/t1/islamic/eid-hikma.pdf"
+  },
+  {
+   "title": "صلاة العيدين: أفعالها وحكمها",
+   "pdf": "warqa/g6/t1/islamic/eid-salah.pdf"
+  },
+  {
+   "title": "سنن العيدين وآدابه",
+   "pdf": "warqa/g6/t1/islamic/eid-sunan.pdf"
+  },
+  {
+   "title": "الاستسقاء: معناه وحكم صلاته",
+   "pdf": "warqa/g6/t1/islamic/istisqa.pdf"
+  },
+  {
+   "title": "الكسوف: حكمه ووقت صلاته",
+   "pdf": "warqa/g6/t1/islamic/kusoof-hukm.pdf"
+  },
+  {
+   "title": "صفة صلاة الكسوف وعدد ركعاتها",
+   "pdf": "warqa/g6/t1/islamic/kusoof-sifa.pdf"
+  }
+ ],
+ "g6/t1/social": [
+  {
+   "title": "الوحدة الأولى: المصطلحات التاريخية والعصور",
+   "pdf": "warqa/g6/t1/social/unit1-terms.pdf"
+  },
+  {
+   "title": "شبه الجزيرة العربية قبل قيام الدولة السعودية الأولى",
+   "pdf": "warqa/g6/t1/social/jazira-before.pdf"
+  },
+  {
+   "title": "تأسيس الدولة السعودية الأولى ومراحله",
+   "pdf": "warqa/g6/t1/social/tasis1.pdf"
   }
  ]
 }
