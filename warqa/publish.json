@@ -300,12 +300,6 @@
   "b64": "warqa/src/g4-t1-math-mult10.pdf.b64"
  },
  {
-  "path": "warqa/g4/t1/math/factors.pdf",
-  "size": 184279,
-  "sha256": "aac51f4dba565b3a3bfc8b32c27833594d52c5e9679f99a0c107ed229af50fc9",
-  "b64": "warqa/src/g4-t1-math-factors.pdf.b64"
- },
- {
   "path": "warqa/g4/t1/science/cells.pdf",
   "size": 223484,
   "sha256": "0f530b48f0c064196d5f73832f2775817031a85f96286a083d023ac1f2abf038",
@@ -352,24 +346,6 @@
   "size": 217739,
   "sha256": "06fec8b154e0e911a7ae74a8ebc7d8e1bd5ef3ae4f269e2225bf5bcc83621c37",
   "b64": "warqa/src/g4-t1-science-infection.pdf.b64"
- },
- {
-  "path": "warqa/g4/t1/math/place-value.pdf",
-  "size": 198696,
-  "sha256": "7403e74be0f05dcd4b5d908098409e6e176f3a17df162cafc3c6f555d5f05eb1",
-  "b64": "warqa/src/g4-t1-math-place-value.pdf.b64"
- },
- {
-  "path": "warqa/g4/t1/math/est.pdf",
-  "size": 208162,
-  "sha256": "3fb224ce244303f7ad67713e65187f5d7181dea9068d18d02e7428f287f6b8f3",
-  "b64": "warqa/src/g4-t1-math-est.pdf.b64"
- },
- {
-  "path": "warqa/g4/t1/math/zeros.pdf",
-  "size": 166931,
-  "sha256": "06c1a7eb54c01242f139a3193c876045cdb43942dbf5d54e3bf2f37f471dee9d",
-  "b64": "warqa/src/g4-t1-math-zeros.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/social/aima1-1.pdf",
