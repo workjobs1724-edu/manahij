@@ -434,112 +434,7 @@
    الملفات نفسها باقية في الريبو زي ما هي؛ ده إخفاء كارت/لينك بس. */
 (function(){
  var WQ_HIDE_ON = true;              /* ← الفلاج الوحيد */
- var WQ_HIDDEN = {
-  "warqa/g1/t2/arabic.pdf":1,
-  "warqa/g1/t2/english.pdf":1,
-  "warqa/g1/t2/islamic.pdf":1,
-  "warqa/g1/t2/math.pdf":1,
-  "warqa/g1/t2/science.pdf":1,
-  "warqa/g2/t1/math.pdf":1,
-  "warqa/g2/t1/science.pdf":1,
-  "warqa/g2/t2/arabic.pdf":1,
-  "warqa/g2/t2/english.pdf":1,
-  "warqa/g2/t2/islamic.pdf":1,
-  "warqa/g2/t2/life.pdf":1,
-  "warqa/g2/t2/science.pdf":1,
-  "warqa/g3/t1/arabic.pdf":1,
-  "warqa/g3/t1/english.pdf":1,
-  "warqa/g3/t1/islamic.pdf":1,
-  "warqa/g3/t1/life.pdf":1,
-  "warqa/g3/t1/math.pdf":1,
-  "warqa/g3/t1/science.pdf":1,
-  "warqa/g3/t2/arabic.pdf":1,
-  "warqa/g3/t2/english.pdf":1,
-  "warqa/g3/t2/islamic.pdf":1,
-  "warqa/g3/t2/life.pdf":1,
-  "warqa/g3/t2/math.pdf":1,
-  "warqa/g3/t2/science.pdf":1,
-  "warqa/g4/t1/arabic.pdf":1,
-  "warqa/g4/t1/english.pdf":1,
-  "warqa/g4/t1/islamic.pdf":1,
-  "warqa/g4/t1/math.pdf":1,
-  "warqa/g4/t1/science.pdf":1,
-  "warqa/g4/t1/social.pdf":1,
-  "warqa/g4/t2/arabic.pdf":1,
-  "warqa/g4/t2/english.pdf":1,
-  "warqa/g4/t2/islamic.pdf":1,
-  "warqa/g4/t2/life.pdf":1,
-  "warqa/g4/t2/math.pdf":1,
-  "warqa/g4/t2/science.pdf":1,
-  "warqa/g4/t2/social.pdf":1,
-  "warqa/g5/t1/arabic.pdf":1,
-  "warqa/g5/t1/english.pdf":1,
-  "warqa/g5/t1/islamic.pdf":1,
-  "warqa/g5/t1/math.pdf":1,
-  "warqa/g5/t1/science.pdf":1,
-  "warqa/g5/t1/social.pdf":1,
-  "warqa/g5/t2/arabic.pdf":1,
-  "warqa/g5/t2/english.pdf":1,
-  "warqa/g5/t2/islamic.pdf":1,
-  "warqa/g5/t2/life.pdf":1,
-  "warqa/g5/t2/math.pdf":1,
-  "warqa/g5/t2/science.pdf":1,
-  "warqa/g5/t2/social.pdf":1,
-  "warqa/g6/t1/arabic.pdf":1,
-  "warqa/g6/t1/english.pdf":1,
-  "warqa/g6/t1/islamic.pdf":1,
-  "warqa/g6/t1/math.pdf":1,
-  "warqa/g6/t1/science.pdf":1,
-  "warqa/g6/t1/social.pdf":1,
-  "warqa/g6/t2/arabic.pdf":1,
-  "warqa/g6/t2/english.pdf":1,
-  "warqa/g6/t2/islamic.pdf":1,
-  "warqa/g6/t2/life.pdf":1,
-  "warqa/g6/t2/math.pdf":1,
-  "warqa/g6/t2/science.pdf":1,
-  "warqa/g6/t2/social.pdf":1,
-  "warqa/g7/t1/arabic.pdf":1,
-  "warqa/g7/t1/islamic.pdf":1,
-  "warqa/g7/t1/life.pdf":1,
-  "warqa/g7/t1/math.pdf":1,
-  "warqa/g7/t1/science.pdf":1,
-  "warqa/g7/t1/social.pdf":1,
-  "warqa/g7/t2/arabic.pdf":1,
-  "warqa/g7/t2/english.pdf":1,
-  "warqa/g7/t2/islamic.pdf":1,
-  "warqa/g7/t2/life.pdf":1,
-  "warqa/g7/t2/math.pdf":1,
-  "warqa/g7/t2/science.pdf":1,
-  "warqa/g7/t2/social.pdf":1,
-  "warqa/g8/t1/arabic.pdf":1,
-  "warqa/g8/t1/english.pdf":1,
-  "warqa/g8/t1/islamic.pdf":1,
-  "warqa/g8/t1/life.pdf":1,
-  "warqa/g8/t1/math.pdf":1,
-  "warqa/g8/t1/science.pdf":1,
-  "warqa/g8/t1/social.pdf":1,
-  "warqa/g8/t2/arabic.pdf":1,
-  "warqa/g8/t2/english.pdf":1,
-  "warqa/g8/t2/islamic.pdf":1,
-  "warqa/g8/t2/life.pdf":1,
-  "warqa/g8/t2/math.pdf":1,
-  "warqa/g8/t2/science.pdf":1,
-  "warqa/g8/t2/social.pdf":1,
-  "warqa/g9/t1/arabic.pdf":1,
-  "warqa/g9/t1/english.pdf":1,
-  "warqa/g9/t1/islamic.pdf":1,
-  "warqa/g9/t1/life.pdf":1,
-  "warqa/g9/t1/math.pdf":1,
-  "warqa/g9/t1/science.pdf":1,
-  "warqa/g9/t1/social.pdf":1,
-  "warqa/g9/t2/arabic.pdf":1,
-  "warqa/g9/t2/english.pdf":1,
-  "warqa/g9/t2/islamic.pdf":1,
-  "warqa/g9/t2/life.pdf":1,
-  "warqa/g9/t2/math.pdf":1,
-  "warqa/g9/t2/science.pdf":1,
-  "warqa/g9/t2/social.pdf":1
- };
+ var WQ_HIDDEN = {};  /* اتشالت القائمة الحرفية — بقى فيه whitelist من warqa/list.json */
  function wqPath(s){
   try{ if(typeof window.warqaUrl==="function"){ var u=window.warqaUrl(s); if(u) return u; } }catch(e){}
   try{
@@ -648,4 +543,34 @@
   });
  }catch(e){}
  load(); setTimeout(draw,1500); setTimeout(draw,3000);
+})();
+
+/* ===== whitelist: مفيش كارت إلا لورقة موجودة في warqa/list.json (٢٢ ديسمبر ٢٠٢٦) =====
+   أي مسار قديم (warqa/gN/tM/<subject>.pdf) مش في القائمة → مفيش كارت خالص.
+   ده بيشيل أي مرجع قديم من الواجهة من غير قائمة سوداء حرفية. */
+(function(){
+ var OK=null, TRIED=false;
+ function load(){
+  if(TRIED) return; TRIED=true;
+  fetch("warqa/list.json?t="+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json() })
+   .then(function(j){
+     var s={};
+     try{ Object.keys(j||{}).forEach(function(k){ (j[k]||[]).forEach(function(it){ if(it&&it.pdf) s[String(it.pdf)]=1; }); }); }catch(e){}
+     OK=s;
+   }).catch(function(){ OK={}; });
+ }
+ window.warqaApproved=function(p){ return !!(OK && p && OK[p]); };
+ var prev=window.warqaCheck;
+ window.warqaCheck=function(s){
+  try{
+   var u=(typeof window.warqaUrl==="function")?window.warqaUrl(s):null;
+   if(!u || !window.warqaApproved(u)){
+     var c=document.getElementById("wqcard");
+     if(c){ c.style.display="none"; c.href="#"; }
+     return;
+   }
+  }catch(e){}
+  return (typeof prev==="function")?prev.apply(this,arguments):undefined;
+ };
+ load();
 })();
