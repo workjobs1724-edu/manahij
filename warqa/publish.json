@@ -151,9 +151,9 @@
  },
  {
   "path": "warqa/g6/t1/math/mean-median.pdf",
-  "size": 177259,
-  "sha256": "e88bd00473e90f033b950f2289d9f552ab8844b5a936bef8aa6c7616192ceff9",
-  "b64": "warqa/src/g6-t1-math-mean-median.pdf.b64"
+  "size": 203721,
+  "sha256": "f8eb1d4ad9ff998dc7465c397195399da4d6bcaf1e2a38439726899bfbd97bf8",
+  "b64": "warqa/src/g6-t1-math-stats2.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/decimal-division.pdf",
