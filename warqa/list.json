@@ -122,5 +122,31 @@
    "title": "تأسيس الدولة السعودية الأولى ومراحله",
    "pdf": "warqa/g6/t1/social/tasis1.pdf"
   }
+ ],
+ "g4/t1/math": [
+  {
+   "title": "الضرب في مضاعفات ١٠",
+   "pdf": "warqa/g4/t1/math/mult-10.pdf"
+  },
+  {
+   "title": "القواسم والمضاعفات",
+   "pdf": "warqa/g4/t1/math/factors.pdf"
+  }
+ ],
+ "g4/t1/science": [
+  {
+   "title": "الخلايا ووظائف المخلوقات الحية",
+   "pdf": "warqa/g4/t1/science/cells.pdf"
+  },
+  {
+   "title": "تصنيف المخلوقات الحية وممالكها",
+   "pdf": "warqa/g4/t1/science/classify.pdf"
+  }
+ ],
+ "g4/t1/english": [
+  {
+   "title": "الوحدة الترحيبية",
+   "pdf": "warqa/g4/t1/english/welcome-unit.pdf"
+  }
  ]
 }
