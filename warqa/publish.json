@@ -163,9 +163,9 @@
  },
  {
   "path": "warqa/g6/t1/math/stats-rep.pdf",
-  "size": 198430,
-  "sha256": "036914ba168ab4b0cfc5b62d1b789b20aff467c96decf7a04f8e4de58593e63d",
-  "b64": "warqa/src/g6-t1-math-stats-rep.pdf.b64"
+  "size": 182822,
+  "sha256": "ca87316b0bfcf0b8d5f2f6ed4f75a308ad1e082bab57c690280ee445cfd5d251",
+  "b64": "warqa/src/g6-t1-math-graphs-rep.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/order-ops2.pdf",
@@ -187,9 +187,9 @@
  },
  {
   "path": "warqa/g6/t1/math-gcf2.pdf",
-  "size": 207766,
-  "sha256": "ff0580bea8944f049b35b909abdc47d01a42ec3cff3ba5e610463f0066f4970f",
-  "b64": "warqa/src/g6-t1-math-gcf2.pdf-math-gcf2.pdf.b64"
+  "size": 135565,
+  "sha256": "2ec1a5cce906929fa3b2ce046b10964cc13b0b9d48642375cc5bffa9bc557734",
+  "b64": "warqa/src/g6-t1-math-gcf-rep.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math-fractions.pdf",
