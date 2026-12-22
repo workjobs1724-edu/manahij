@@ -301,9 +301,9 @@
  },
  {
   "path": "warqa/g4/t1/math/mult-10.pdf",
-  "size": 394188,
-  "sha256": "97cf9a9c2d980ea9b3d86c02f153d4e5cd3c18a2d2b64ffb07c930f7db98b89a",
-  "b64": "warqa/src/g4-t1-math-mult10-v3.pdf.b64"
+  "size": 386283,
+  "sha256": "a802930fb160f76ea743a76d717d7818060748d10acd5156690024f8b7f33d6b",
+  "drive_id": "1W6mfgrpyPD9rzzkv7ZKsosCY0z-jpKjE"
  },
  {
   "path": "warqa/g4/t1/science/cells.pdf",
@@ -427,33 +427,33 @@
  },
  {
   "path": "warqa/g4/t1/math/divisors.pdf",
-  "size": 431353,
-  "sha256": "7293042fc2c89c344d4872cc321b5cacbc9a67c506fb494c66b306b809e9e319",
-  "b64": "warqa/src/g4-t1-math-divisors-v3.pdf.b64"
+  "size": 423442,
+  "sha256": "b2be0483d0fbd2d6f96259920de1f8d2aac115b1367349f76345f0d610372c86",
+  "drive_id": "1t0yFR_BGttnBFn8rb4lYIJLTkdQfNjve"
  },
  {
   "path": "warqa/g4/t1/math/place-value-forms.pdf",
-  "size": 440177,
-  "sha256": "8367961deecaf6f9f28f2b82cb72ae721128462bfc25e41237b261c9e2939dc0",
-  "b64": "warqa/src/g4-t1-math-placevalue-v3.pdf.b64"
+  "size": 432270,
+  "sha256": "df94bc33853b4eaea44d0e8810b0f9e8de04948fcb1cf31637425ae9b5069ba4",
+  "drive_id": "1H-jbqo09CHq-_Au5rPpIIqYkg9Udugtv"
  },
  {
   "path": "warqa/g4/t1/math/add-props-estimate.pdf",
-  "size": 375138,
-  "sha256": "eb4929c63e8005112742caec3f31692ac49b58a26098bf7f64c54f42b5061b12",
-  "b64": "warqa/src/g4-t1-math-addprops-v3.pdf.b64"
+  "size": 367219,
+  "sha256": "59ceefae283c8f450e90bd5905dfc081f26268610fde94e37864c51d7af247cb",
+  "drive_id": "1uTsAGKqTT5pUDSA_xvtJI8f0U-B_mk6Y"
  },
  {
   "path": "warqa/g4/t1/math/sub-zeros.pdf",
-  "size": 385198,
-  "sha256": "06308ee8ae3355f7e187886b01ef29205a2a3078ef903c1ef291b4f5727ee736",
-  "b64": "warqa/src/g4-t1-math-subzeros-v3.pdf.b64"
+  "size": 377286,
+  "sha256": "fc862e5da7e524a1ed9c71fb1b7543fb725752653108f4a9bdb0898ee77c0cd4",
+  "drive_id": "12Le8R5SLqWrgEHD3R5vL9WjCKiFZT0GI"
  },
  {
   "path": "warqa/g4/t1/math/compare-order-round.pdf",
-  "size": 408117,
-  "sha256": "2b748ef18c8286b695849118890cf69aa0cd53d15541c5bd54302b22bef1a507",
-  "b64": "warqa/src/g4-t1-math-compare-v3.pdf.b64"
+  "size": 400222,
+  "sha256": "1745182c942c7103f51a81b627dbd2616b1bc16a1fd384810cff79e2be5c2de1",
+  "drive_id": "1Cx2o8CRpHvPJ38cL1atRyCAS3FUn1WXb"
  },
  {
   "path": "warqa/g6/t1/math/nafs-stats.pdf",
