@@ -224,27 +224,6 @@
   window.scr=function(){ var r=OS.apply(this,arguments); load(); draw(); return r };
  }
 })();
-
-/* worksheet PDFs hosted on Drive while GitHub uploads are blocked:
-   map the repo path to the Drive file so the card opens the real PDF. */
-(function(){
- var M={"warqa/g1/t1/science.pdf":"https://drive.google.com/file/d/1mETFstK-q5fzt0Ymxkbjdu9Pn11CJICV/view","warqa/g1/t1/english.pdf":"https://drive.google.com/file/d/1-9NLYKWj65dTEKaor5S6qKKJh-LOk63o/view","warqa/g1/t1/islamic.pdf":"https://drive.google.com/file/d/15tuNnLvk1tthY0s3HaW0uNOuXkKEUTg1/view","warqa/g1/t1/arabic.pdf":"https://drive.google.com/file/d/1byJSwgV7Q4cYDVwvhw5iZh1EbtmjAY1S/view","warqa/g1/t1/math.pdf":"https://drive.google.com/file/d/1ejywkNRDjPiwliv0urbJ1BHWAapOuftH/view","warqa/g1/t2/life.pdf":"https://drive.google.com/file/d/1xqPcA4cfB2LncWR4bMamVk7y_kA3lDjY/view","warqa/g2/t1/arabic.pdf":"https://drive.google.com/file/d/1iFUryQ4ZT7VdIUWG6jZKjzmsiGBmRK9d/view","warqa/g2/t1/islamic.pdf":"https://drive.google.com/file/d/1Dncf9Y2Zrr7Mkmvf4HgaqCujzDee2mSF/view","warqa/g2/t1/english.pdf":"https://drive.google.com/file/d/1lGmWtLIjHsh9WQrkE3QkwR9VphgfJuMT/view","warqa/g2/t1/life.pdf":"https://drive.google.com/file/d/1QGPXoRkBMoJkD_LxklHYhqmUQ9icoolV/view","warqa/g2/t2/math.pdf":"https://drive.google.com/file/d/1lRUuSpLznBcuzW-gBQIQk5JHcLBy634p/view"};
- if(typeof window.warqaUrl==='function'){
-  var OU=window.warqaUrl;
-  window.warqaUrl=function(s){ var u=OU.apply(this,arguments); if(!u) return u; return M[u]||u };
- }
- if(typeof window.warqaCheck==='function'){
-  window.warqaCheck=function(s){
-   try{
-    var u=window.warqaUrl(s); if(!u) return;
-    var d=document.getElementById('wqcard'); if(!d) return;
-    if(M[u]||String(u).indexOf('http')===0){ d.href=u; d.target='_blank'; d.rel='noopener'; d.style.display='inline-block'; return }
-    fetch(u,{method:'HEAD',cache:'no-store'}).then(function(r){ if(!r||!r.ok) return; d.href=u; d.style.display='inline-block' }).catch(function(){});
-   }catch(e){}
-  };
- }
-})();
-
 /* question types: the bank now carries fill (with acc alternatives) and open
    (essay, with answer_key). fill already rendered through the text-input branch;
    open had no branch and no way to show its model answer, and it must not be
