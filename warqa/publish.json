@@ -193,9 +193,9 @@
  },
  {
   "path": "warqa/g6/t1/math-fractions.pdf",
-  "size": 178589,
-  "sha256": "180395f24b9192d1cce83ccdeaa05a7cedb86ea5574c060ebcf992765cff3822",
-  "b64": "warqa/src/g6-t1-math-fractions.pdf-math-fractions.pdf.b64"
+  "size": 130078,
+  "sha256": "89aeb0316441b018f8cda0f899ca28b3dbec1d36e38437aa97930f436eb59642",
+  "b64": "warqa/src/g6-t1-math-fractions2.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/science/cell-theory.pdf",
