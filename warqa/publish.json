@@ -130,5 +130,41 @@
   "size": 120262,
   "sha256": "3632c9894a75f639b778fa7fef092bc4819ed9b71e649757b7e2f7e2351a78bf",
   "b64": "warqa/src/g6-t1-math-stats.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/5-1-length.pdf",
+  "size": 196593,
+  "sha256": "105a6b6f5789a28c2857f99f70fda5f5a5522054e0ca5514bb85e77139d656b9",
+  "b64": "warqa/src/g6-t1-math-5-1-length.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/5-4-convert.pdf",
+  "size": 190822,
+  "sha256": "2fa7da01ab513384f4b726b5005ca68db3edb14c9e6553443ba776bbe5dbb33b",
+  "b64": "warqa/src/g6-t1-math-5-4-convert.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/5-2-mass.pdf",
+  "size": 209496,
+  "sha256": "71ab152f602b5d7691bfa115d21fdbd4c834fc03d0257a330a836219072cdff6",
+  "b64": "warqa/src/g6-t1-math-5-2-mass.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/mean-median.pdf",
+  "size": 174792,
+  "sha256": "8851780e904962a3fac8439ea5193980d1f30afe5663d5bf7d7a3c0e37994427",
+  "b64": "warqa/src/g6-t1-math-mean-median.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/decimal-division.pdf",
+  "size": 174579,
+  "sha256": "18525bca8c6299d7697007410b91f3a337e0c1b7e1e4b3d912fa5a63b2fcdf45",
+  "b64": "warqa/src/g6-t1-math-decimal-division.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/stats-rep.pdf",
+  "size": 198430,
+  "sha256": "036914ba168ab4b0cfc5b62d1b789b20aff467c96decf7a04f8e4de58593e63d",
+  "b64": "warqa/src/g6-t1-math-stats-rep.pdf.b64"
  }
 ]
