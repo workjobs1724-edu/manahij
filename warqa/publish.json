@@ -625,15 +625,15 @@
  },
  {
   "path": "warqa/g6/t2/maths/proportion.pdf",
-  "drive_id": "1rNV3V00bcLF0tqccq2WpY8cY-tM_JlVV",
-  "size": 474582,
-  "sha256": "3521625a40368df0d7cad1b6991e33a1e6bd47c1f05e8cb822a1bdd6b82c8686"
+  "drive_id": "1NWH_XcPJwBb_oyRWnS5nTFmZX1W7S3qZ",
+  "size": 350440,
+  "sha256": "9e1e67168a5a76ec966b641e574174359fb32494fb0ad8c5e7f5fb1a170b5eb2"
  },
  {
   "path": "warqa/g6/t2/maths/patterns-review.pdf",
-  "drive_id": "1v47q5Sg0mL6WfJXfDS5R4nEcEC5MnSAy",
-  "size": 437618,
-  "sha256": "ae9fe229ec488c2cc9a7fb35f0b7fa62ab7d8fd6e80ac12fcbda896a1a0d64bd"
+  "drive_id": "1Y2rmJchPZNAHWzEJR0WDv_y6U3VdPY6J",
+  "size": 349033,
+  "sha256": "a8da6ff541a2e3ee0c15de4f71a27876b1395417a2732a651b473758e49fa3bb"
  },
  {
   "path": "warqa/g6/t2/maths/percent-convert.pdf",
@@ -688,5 +688,29 @@
   "drive_id": "1LvoZJBd2ZGiZYWRjtBQunNEx4TD5tuzU",
   "size": 455092,
   "sha256": "49a679d1d7cd6c6e8711c78f4ef1454fce1edfe88dd8a5a453d8cf63aaab9e29"
+ },
+ {
+  "path": "warqa/g6/t2/maths/fractions-rounding.pdf",
+  "drive_id": "1RCsb2Sly3GN2TF0zmgmexBDZCh9ElOlR",
+  "size": 381888,
+  "sha256": "ba4019bea4f9c2b14e9ee4dafb68b9de20ab9e1049c5fdfdad3a761e052bcea3"
+ },
+ {
+  "path": "warqa/g6/t2/maths/fractions-add-sub.pdf",
+  "drive_id": "1NlwUC3F8hLHXKVIOELLXy00Tw0E5wpg0",
+  "size": 325921,
+  "sha256": "844a14ec8e51cc0cbfc209f0915b931a597795b3408eaf8ca2515dbbcaf66d30"
+ },
+ {
+  "path": "warqa/g6/t2/maths/fractions-mult-div.pdf",
+  "drive_id": "1GZHRRHa1sansQwHSuDAR4e31ZyGHbjCL",
+  "size": 328660,
+  "sha256": "8c7ed47d61500ccb0cab987006486283845add31f7127d927640a2b9b29b5d1e"
+ },
+ {
+  "path": "warqa/g6/t2/maths/fractions-mixed.pdf",
+  "drive_id": "1_rY65cY4-2Pga2Jjo-reUZk9Q747IIlC",
+  "size": 340686,
+  "sha256": "0bee24dcee7c9b78e98d1f5032ccc45e9b3dd546c6ec2573d130767ed205e64b"
  }
 ]
