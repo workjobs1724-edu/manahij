@@ -1,0 +1,68 @@
+[
+ {
+  "path": "warqa/g1/t1/science.pdf",
+  "drive_id": "1mETFstK-q5fzt0Ymxkbjdu9Pn11CJICV",
+  "size": 437593,
+  "sha256": "c6a48de98383451a8025d7aa048744e90c8098e0ae747c25a2ff1933383219f5"
+ },
+ {
+  "path": "warqa/g1/t1/math.pdf",
+  "drive_id": "1ejywkNRDjPiwliv0urbJ1BHWAapOuftH",
+  "size": 411419,
+  "sha256": "1be10518d38c88396bf516d01a2653c14a90e4d5d5c37dbba97285b5cae758cf"
+ },
+ {
+  "path": "warqa/g1/t1/islamic.pdf",
+  "drive_id": "15tuNnLvk1tthY0s3HaW0uNOuXkKEUTg1",
+  "size": 440587,
+  "sha256": "92e2e419e07bd9f155576be67db6cbca498f8c6edd08d41a6afdd22101351c91"
+ },
+ {
+  "path": "warqa/g1/t1/arabic.pdf",
+  "drive_id": "1byJSwgV7Q4cYDVwvhw5iZh1EbtmjAY1S",
+  "size": 445769,
+  "sha256": "572dc6237fa5737f616da6e9bee7ae6145dcbe700bb9d6cf8128e2829aa022ac"
+ },
+ {
+  "path": "warqa/g1/t1/english.pdf",
+  "drive_id": "1-9NLYKWj65dTEKaor5S6qKKJh-LOk63o",
+  "size": 267774,
+  "sha256": "70918c2ee68921e64c336a484cf56ac551b64d006cfb83321dce57e115270c04"
+ },
+ {
+  "path": "warqa/g1/t2/life.pdf",
+  "drive_id": "1xqPcA4cfB2LncWR4bMamVk7y_kA3lDjY",
+  "size": 204570,
+  "sha256": "eacb073e89c6420a995506e8512ee36fb79cd7c99869e86621d97f66371e7119"
+ },
+ {
+  "path": "warqa/g2/t1/arabic.pdf",
+  "drive_id": "1iFUryQ4ZT7VdIUWG6jZKjzmsiGBmRK9d",
+  "size": 444985,
+  "sha256": "1e46b6b63e017bf0b61fca0a6d78668fbda02801f1fbccb2966fea33c6d64c6e"
+ },
+ {
+  "path": "warqa/g2/t1/islamic.pdf",
+  "drive_id": "1Dncf9Y2Zrr7Mkmvf4HgaqCujzDee2mSF",
+  "size": 433419,
+  "sha256": "9c1b34f2bb9d0acaf14385770afa50f759b4cb645614f5dce6c39d167b60dcd3"
+ },
+ {
+  "path": "warqa/g2/t1/english.pdf",
+  "drive_id": "1lGmWtLIjHsh9WQrkE3QkwR9VphgfJuMT",
+  "size": 246293,
+  "sha256": "b87375d1c4b2e0404cdc08f1286754254d547f1bdf202060da477d7101f53392"
+ },
+ {
+  "path": "warqa/g2/t1/life.pdf",
+  "drive_id": "1QGPXoRkBMoJkD_LxklHYhqmUQ9icoolV",
+  "size": 432815,
+  "sha256": "867d2c9f3e57b698dd3f865903c9bf2ea05c29cb0488fcf84a1cf0b8e3a9b72d"
+ },
+ {
+  "path": "warqa/g2/t2/math.pdf",
+  "drive_id": "1lRUuSpLznBcuzW-gBQIQk5JHcLBy634p",
+  "size": 442726,
+  "sha256": "d55d526da4cd40009b576cdb75623a080a86329cd35738df3586b10ba1430c05"
+ }
+]
