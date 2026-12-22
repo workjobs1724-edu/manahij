@@ -1,0 +1,50 @@
+{
+ "g6/t1/math": [
+  {
+   "title": "القاسم المشترك الأكبر",
+   "pdf": "warqa/g6/t1/math-gcf.pdf"
+  },
+  {
+   "title": "الكسور المتكافئة وتبسيط الكسور",
+   "pdf": "warqa/g6/t1/math-equivalent.pdf"
+  },
+  {
+   "title": "ترتيب العمليات",
+   "pdf": "warqa/g6/t1/math-order-ops.pdf"
+  },
+  {
+   "title": "المتغيرات والعبارات الجبرية",
+   "pdf": "warqa/g6/t1/math-expressions.pdf"
+  },
+  {
+   "title": "الدوال",
+   "pdf": "warqa/g6/t1/math-functions.pdf"
+  },
+  {
+   "title": "المتوسط الحسابي والوسيط والمنوال والمدى",
+   "pdf": "warqa/g6/t1/math-stats.pdf"
+  }
+ ],
+ "g6/t1/science": [
+  {
+   "title": "نظرية الخلية ومستويات التنظيم",
+   "pdf": "warqa/g6/t1/science-cell.pdf"
+  },
+  {
+   "title": "الخلية النباتية والخلية الحيوانية",
+   "pdf": "warqa/g6/t1/science-plant-animal.pdf"
+  },
+  {
+   "title": "الوراثة والصفات ودورة الخلية",
+   "pdf": "warqa/g6/t1/science-heredity.pdf"
+  },
+  {
+   "title": "عمليات الحياة في النباتات والمخلوقات الدقيقة",
+   "pdf": "warqa/g6/t1/science-plants.pdf"
+  },
+  {
+   "title": "الهضم والإخراج والتنفس والدوران",
+   "pdf": "warqa/g6/t1/science-digest.pdf"
+  }
+ ]
+}
