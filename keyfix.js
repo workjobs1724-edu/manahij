@@ -311,8 +311,8 @@
  function toolsHTML(){
   return '<h3 style="margin:26px 0 10px;color:#084d35;font-size:17px;border-inline-start:4px solid #e8a91c;padding-inline-start:8px">🧰 أدوات المعلم</h3>'+
    '<div class="grid">'+
-   '<div class="scard" style="--c:#0b6b4d" onclick="window.open(\'tools/quiz/\',\'_blank\')"><span class="ic">📝</span>صانع الاختبارات<small>ورقة A4 + جدول مواصفات + نموذج إجابة</small></div>'+
-   '<div class="scard" style="--c:#8a4fa3" onclick="window.open(\'tools/quiz/?mode=ws\',\'_blank\')"><span class="ic">📄</span>صانع أوراق العمل<small>ورقة عمل بدون إجابات</small></div>'+
+   '<div class="scard" style="--c:#0b6b4d" onclick="window.open(\'tools/quiz/\',\'_blank\')"><span class="ic">📝</span>صانع الاختبارات<small style="white-space:normal;max-width:92%;overflow-wrap:anywhere;line-height:1.45">اختبار A4 + نموذج إجابة</small></div>'+
+   '<div class="scard" style="--c:#8a4fa3" onclick="window.open(\'tools/ws/\',\'_blank\')"><span class="ic">📄</span>صانع أوراق العمل<small style="white-space:normal;max-width:92%;overflow-wrap:anywhere;line-height:1.45">ورقة عمل بدون إجابات</small></div>'+
    '</div>';
  }
  function add(){ try{ var app=document.getElementById('app'); if(!app||document.getElementById('tchToolsBox')) return; if(!app.querySelector('.hero')) return; var d=document.createElement('div'); d.id='tchToolsBox'; d.innerHTML=toolsHTML(); app.appendChild(d);}catch(e){} }
