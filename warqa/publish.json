@@ -139,9 +139,9 @@
  },
  {
   "path": "warqa/g6/t1/math/5-4-convert.pdf",
-  "size": 190822,
-  "sha256": "2fa7da01ab513384f4b726b5005ca68db3edb14c9e6553443ba776bbe5dbb33b",
-  "b64": "warqa/src/g6-t1-math-5-4-convert.pdf.b64"
+  "size": 194390,
+  "sha256": "b170fee5508616dd010dcd118a9deacd8abb60f6b346feeb66d240b5c2e01c11",
+  "b64": "warqa/src/g6-t1-math-convert2.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/5-2-mass.pdf",
