@@ -358,5 +358,83 @@
   "size": 198696,
   "sha256": "7403e74be0f05dcd4b5d908098409e6e176f3a17df162cafc3c6f555d5f05eb1",
   "b64": "warqa/src/g4-t1-math-place-value.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/est.pdf",
+  "size": 208162,
+  "sha256": "3fb224ce244303f7ad67713e65187f5d7181dea9068d18d02e7428f287f6b8f3",
+  "b64": "warqa/src/g4-t1-math-est.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/compare.pdf",
+  "size": 190980,
+  "sha256": "b9fdf600ba41eebc8fc5a371bc57a8b76e0791410c2600d6495315b3cc1e100e",
+  "b64": "warqa/src/g4-t1-math-compare.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/math/zeros.pdf",
+  "size": 166931,
+  "sha256": "06c1a7eb54c01242f139a3193c876045cdb43942dbf5d54e3bf2f37f471dee9d",
+  "b64": "warqa/src/g4-t1-math-zeros.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/aima1-1.pdf",
+  "size": 234074,
+  "sha256": "4e32d0e977ef13643a36c565b064f53ac9015e78efcb1ebcb62f758d39c78cb5",
+  "b64": "warqa/src/g6-t1-social-aima1-1.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/aima1-2.pdf",
+  "size": 224638,
+  "sha256": "66946067fa3b266f1d5c629ea7a9a9aa597aaffda5364aaad23206d02d14735c",
+  "b64": "warqa/src/g6-t1-social-aima1-2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/aima1-3.pdf",
+  "size": 210923,
+  "sha256": "c7c485939a397069e9888f26216de934bdc6a8851305f4bca5021fffff395359",
+  "b64": "warqa/src/g6-t1-social-aima1-3.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/maarik1.pdf",
+  "size": 225886,
+  "sha256": "e2704b2787f037d4bee4814fb23f3f42a7fdfb149de9368b4c552de2467519d8",
+  "b64": "warqa/src/g6-t1-social-maarik1.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/tasis2.pdf",
+  "size": 219370,
+  "sha256": "8a4520dd45e03e9ca9a6a8fda5e89070b4fd3db14a7c5631b4cb7faf6e946a87",
+  "b64": "warqa/src/g6-t1-social-tasis2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/aima2-1.pdf",
+  "size": 228304,
+  "sha256": "50d36149068deef5ed2e6c3f61c4ce8dee1297142bb1bb31106424bd8e49651a",
+  "b64": "warqa/src/g6-t1-social-aima2-1.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/social/aima2-2.pdf",
+  "size": 227919,
+  "sha256": "5632865361262177a7e92f7353a3c9ea5760f55fad14bed52512adbe624cdc9b",
+  "b64": "warqa/src/g6-t1-social-aima2-2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/vars.pdf",
+  "size": 179063,
+  "sha256": "5094fb294a2f68ba519fd1175decc2d896a78003c35c552c15b69003473d8479",
+  "b64": "warqa/src/g6-t1-math-vars.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/length2.pdf",
+  "size": 197617,
+  "sha256": "83555bdc6e708adabc080518d8c5d2c93f94e23345c07584f3dcdc291c37415b",
+  "b64": "warqa/src/g6-t1-math-length2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/funcs.pdf",
+  "size": 181443,
+  "sha256": "51322c5018ed26ae40395928bb9df0c845f0511bebbeafa2c07a272025c50f7e",
+  "b64": "warqa/src/g6-t1-math-funcs.pdf.b64"
  }
 ]
