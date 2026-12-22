@@ -295,9 +295,9 @@
  },
  {
   "path": "warqa/g4/t1/math/mult-10.pdf",
-  "size": 145634,
-  "sha256": "d2e8695e80d6c98757a5468af1527dbb20735fdbc4aed6af1e7b2b2f04f750f2",
-  "b64": "warqa/src/g4-t1-math-mult10.pdf.b64"
+  "size": 394188,
+  "sha256": "97cf9a9c2d980ea9b3d86c02f153d4e5cd3c18a2d2b64ffb07c930f7db98b89a",
+  "b64": "warqa/src/g4-t1-math-mult10-v3.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/science/cells.pdf",
@@ -421,33 +421,33 @@
  },
  {
   "path": "warqa/g4/t1/math/divisors.pdf",
-  "size": 153195,
-  "sha256": "7d86f717a8d90261870885de7032081cfc4ee668c449748c3e4409e29b12b0ec",
-  "b64": "warqa/src/g4-t1-math-divisors.pdf.b64"
+  "size": 431353,
+  "sha256": "7293042fc2c89c344d4872cc321b5cacbc9a67c506fb494c66b306b809e9e319",
+  "b64": "warqa/src/g4-t1-math-divisors-v3.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/math/place-value-forms.pdf",
-  "size": 157099,
-  "sha256": "3333a925c44908f9a11d05c0ec190cc5da56a00c1ee3b29d902834127d03e255",
-  "b64": "warqa/src/g4-t1-math-placevalue.pdf.b64"
+  "size": 440177,
+  "sha256": "8367961deecaf6f9f28f2b82cb72ae721128462bfc25e41237b261c9e2939dc0",
+  "b64": "warqa/src/g4-t1-math-placevalue-v3.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/math/add-props-estimate.pdf",
-  "size": 134205,
-  "sha256": "c7b5e12bf87885f40fa420e0d3043dd03150dd905ef6be72253552e0f989fce6",
-  "b64": "warqa/src/g4-t1-math-addprops.pdf.b64"
+  "size": 375138,
+  "sha256": "eb4929c63e8005112742caec3f31692ac49b58a26098bf7f64c54f42b5061b12",
+  "b64": "warqa/src/g4-t1-math-addprops-v3.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/math/sub-zeros.pdf",
-  "size": 136534,
-  "sha256": "2da82fda32af85c7dec41afcacea76ac3d56ee2c5b205d73ef5f6cd2bb9f80cd",
-  "b64": "warqa/src/g4-t1-math-subzeros.pdf.b64"
+  "size": 385198,
+  "sha256": "06308ee8ae3355f7e187886b01ef29205a2a3078ef903c1ef291b4f5727ee736",
+  "b64": "warqa/src/g4-t1-math-subzeros-v3.pdf.b64"
  },
  {
   "path": "warqa/g4/t1/math/compare-order-round.pdf",
-  "size": 149231,
-  "sha256": "bde1177747e19e304311184fb997ff52897503dba74a021bff475efa29e4d3b4",
-  "b64": "warqa/src/g4-t1-math-compare2.pdf.b64"
+  "size": 408117,
+  "sha256": "2b748ef18c8286b695849118890cf69aa0cd53d15541c5bd54302b22bef1a507",
+  "b64": "warqa/src/g4-t1-math-compare-v3.pdf.b64"
  },
  {
   "path": "warqa/g6/t1/math/nafs-stats.pdf",
@@ -466,5 +466,23 @@
   "size": 171065,
   "sha256": "e3f2322acece96e16bc9342c69d3e7ae4cf176ab14fec6b91277303574a7e21a",
   "b64": "warqa/src/g6-t1-math-nafsdec-v2.pdf.b64"
+ },
+ {
+  "path": "warqa/g5/t1/math/place-value-billions.pdf",
+  "size": 415028,
+  "sha256": "95dd8c5c11330b31e515a77825ef6ffe9a6fe968facbffaad095746b61cfb74c",
+  "b64": "warqa/src/g5-t1-math-placevalue-v1.pdf.b64"
+ },
+ {
+  "path": "warqa/g5/t1/math/compare-numbers.pdf",
+  "size": 408600,
+  "sha256": "02803358591a019e4462c614c575bc1a226515ce3deb8102e13d1a64254fad20",
+  "b64": "warqa/src/g5-t1-math-compare-v1.pdf.b64"
+ },
+ {
+  "path": "warqa/g5/t1/math/decimals-represent.pdf",
+  "size": 364804,
+  "sha256": "0c8e02867e119b6bda231062b059c7a847c1580510e019b27fe0193fe956a3d4",
+  "b64": "warqa/src/g5-t1-math-decimals-v1.pdf.b64"
  }
 ]
