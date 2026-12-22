@@ -232,5 +232,19 @@
    "title": "الوحدة الترحيبية",
    "pdf": "warqa/g4/t1/english/welcome-unit.pdf"
   }
+ ],
+ "g5/t1/math": [
+  {
+   "title": "القيمة المنزلية ضمن البلايين",
+   "pdf": "warqa/g5/t1/math/place-value-billions.pdf"
+  },
+  {
+   "title": "المقارنة بين الأعداد",
+   "pdf": "warqa/g5/t1/math/compare-numbers.pdf"
+  },
+  {
+   "title": "تمثيل الكسور العشرية",
+   "pdf": "warqa/g5/t1/math/decimals-represent.pdf"
+  }
  ]
 }
