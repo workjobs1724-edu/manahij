@@ -203,8 +203,12 @@
  ],
  "g4/t1/science": [
   {
-   "title": "الخلايا ووظائف المخلوقات الحية",
+   "title": "الخلايا",
    "pdf": "warqa/g4/t1/science/cells.pdf"
+  },
+  {
+   "title": "وظائف المخلوقات الحية",
+   "pdf": "warqa/g4/t1/science/cell-traits.pdf"
   },
   {
    "title": "تصنيف المخلوقات الحية وممالكها",
@@ -221,6 +225,10 @@
   {
    "title": "الحيوانات اللافقارية ومجموعاتها",
    "pdf": "warqa/g4/t1/science/invertebrates.pdf"
+  },
+  {
+   "title": "الحيوانات الفقارية",
+   "pdf": "warqa/g4/t1/science/vertebrates.pdf"
   },
   {
    "title": "الغذاء والتغذية والعناصر الغذائية",
