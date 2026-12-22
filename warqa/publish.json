@@ -322,5 +322,23 @@
   "size": 225089,
   "sha256": "5c049780d5eccd72335eb1e9a809c6d78da954ea2bf32098c33732ca36f43d75",
   "b64": "warqa/src/g4-t1-science-classify.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/science/diseases.pdf",
+  "size": 210692,
+  "sha256": "676a680d5edda077ecbc0e06c78497a9ad37a0f07e7c34f3af47ab49de0e2d47",
+  "b64": "warqa/src/g4-t1-science-diseases.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/science/health.pdf",
+  "size": 220901,
+  "sha256": "8e5092a23678f719a9135fdab55621f79a1e57bf0e09bd4954c52d84c581ffd6",
+  "b64": "warqa/src/g4-t1-science-health.pdf.b64"
+ },
+ {
+  "path": "warqa/g4/t1/science/invertebrates.pdf",
+  "size": 219891,
+  "sha256": "7e376c1f996ca38c20b0ee874391643456bd80f9fd97eb6677aab67dacaae101",
+  "b64": "warqa/src/g4-t1-science-invertebrates.pdf.b64"
  }
 ]
