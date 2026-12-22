@@ -502,5 +502,47 @@
   "drive_id": "1YPG-DVlgHByPCqIcaLAXlxRXC2FgmJsJ",
   "size": 480001,
   "sha256": "da6248ca54d1969c4af50146b7d81e4c9e0bd71f292ef5997f931c49106c2c54"
+ },
+ {
+  "path": "warqa/g5/t1/science/classify.pdf",
+  "drive_id": "1HZN7m1XpBIqzAwV9vfW3ZU146KUB5Xn6",
+  "size": 613879,
+  "sha256": "dbe398559b84cc6b4b05216f70b07ec510ca8967dc2a5c8720c20f8fa2802c3b"
+ },
+ {
+  "path": "warqa/g5/t1/science/plants.pdf",
+  "drive_id": "15dS66eWuE8Wy038gdaRZGQJ2W0c5m9z_",
+  "size": 505107,
+  "sha256": "d92dbda8be771853355a68cd903237eae3456c8c7c4242a7167ff483a8123753"
+ },
+ {
+  "path": "warqa/g5/t1/science/parents-offspring.pdf",
+  "drive_id": "1s-P5tRS45OOFMQ1g-ZkRpBzEmN_0jCd1",
+  "size": 565732,
+  "sha256": "dca1e70f3a1a217bf98b7d331eb709107ffb7ac3419b35fc501d5d25911883f1"
+ },
+ {
+  "path": "warqa/g5/t1/science/ecosystem-relations.pdf",
+  "drive_id": "1_QUjgaMRP2p56pbCUbCoSVDMI6lZpUoo",
+  "size": 517335,
+  "sha256": "c5408e50e790891c391d4e81fd03b94c60a906cf9a2edab57b4e30ab7e33b4e2"
+ },
+ {
+  "path": "warqa/g5/t1/science/cycles-changes.pdf",
+  "drive_id": "18XUDb1PYfFdthuV8-E3qTiOomFgGuOjR",
+  "size": 554915,
+  "sha256": "50ccedd32b1dbde806e6218e663deee3ee61cd62256afda1052eb7389ace75a0"
+ },
+ {
+  "path": "warqa/g5/t1/science/landforms.pdf",
+  "drive_id": "1NlBEucQeaK1TMKS50sStWYOPmo9fwwsj",
+  "size": 510998,
+  "sha256": "b6dc004a660b38e4b7a42eb9bf1c519158ff6d3ece6b43fb5a8886dba5e83afb"
+ },
+ {
+  "path": "warqa/g5/t1/science/resources.pdf",
+  "drive_id": "14vn4WaXKiVID2ub5IgoDuNe_ZgxliDF7",
+  "size": 451565,
+  "sha256": "b3fcd1b935f25515b81959599dbe17f12b1530dd83047d21cf06138edfb77c76"
  }
 ]
