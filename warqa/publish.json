@@ -472,5 +472,23 @@
   "size": 149231,
   "sha256": "bde1177747e19e304311184fb997ff52897503dba74a021bff475efa29e4d3b4",
   "b64": "warqa/src/g4-t1-math-compare2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/nafs-stats.pdf",
+  "size": 175720,
+  "sha256": "ae635406d6efeb048cf8d25b0c626c4ce28cb50f297c59f5ad954762310d278e",
+  "b64": "warqa/src/g6-t1-math-nafsstats-v2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/round-dec.pdf",
+  "size": 150832,
+  "sha256": "a023bf6ac6eeddf8e964ed8643a3055465259c0202f0af4170a25488f3345559",
+  "b64": "warqa/src/g6-t1-math-rounddec-v2.pdf.b64"
+ },
+ {
+  "path": "warqa/g6/t1/math/nafs-dec.pdf",
+  "size": 171065,
+  "sha256": "e3f2322acece96e16bc9342c69d3e7ae4cf176ab14fec6b91277303574a7e21a",
+  "b64": "warqa/src/g6-t1-math-nafsdec-v2.pdf.b64"
  }
 ]
