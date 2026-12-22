@@ -242,7 +242,7 @@ function collect(sel){
     return fetch(ROOT+f+"?t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){LES[f]=j}).catch(function(){LES[f]=null});
   });
   return Promise.all(jobs).then(function(){
-    var items=[], lessonsWith=0;
+    var items=[], lessonsWith=0, seenQ={};
     metas.forEach(function(m){
       var j=LES[m.file]; if(!j) return;
       var found=null;
@@ -259,6 +259,9 @@ function collect(sel){
         if(q.t==="mc" && (!q.o||!q.o.length)) return;
         if(q.t==="order" && (!q.items||!q.items.length)) return;
         if(q.t==="match" && (!q.pairs&&!q.items)) return;
+        var norm=String(q.q||"").replace(/[\s\u0640.,،؛:؟?!()«»"']/g,"");
+        if(norm && seenQ[norm]) return;   /* نفس السؤال مرتين في ورقة واحدة = عيب */
+        if(norm) seenQ[norm]=1;
         items.push({q:q, lid:m.id, ltitle:m.title, unit:m.unit, lang:m.lang||"ar",
           bloom:bloomOf(q), type:q.t, diff:diffOf(q)});
         ok++;
