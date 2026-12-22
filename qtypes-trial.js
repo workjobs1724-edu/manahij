@@ -6,7 +6,7 @@
 (function(){
  try{
   if(typeof window.setHtml!=='function'||typeof window.h!=='function') return;
-  function setHtml(items,key,showLvl,hints){var L=st.l,rtl=L.lang=="ar",o='';ans[key]={};
+  window.setHtml=function setHtml(items,key,showLvl,hints){var L=st.l,rtl=L.lang=="ar",o='';ans[key]={};
    items.forEach(function(q,k){var id=key+k;o+='<div class="q"><p>'+(k+1)+') '+h(q.q)+((showLvl&&q.lvl)?'<br><span class="lvb" style="background:'+lvc(q.lvl)+'">'+h(rtl?q.lvl:({'سهل':'Easy','متوسط':'Medium','صعب':'Hard','متقدم':'Challenge'}[q.lvl]||q.lvl))+'</span>':'')+'</p>';
     if(q.t=="mc")q.o.forEach(function(x,j){o+='<button class="opt" id="o'+id+'_'+j+'" onclick="pick(\''+key+'\','+k+','+j+')">'+h(x)+'</button>'});
     else if(q.t=="tf"){[rtl?"صح":"True",rtl?"خطأ":"False"].forEach(function(x,j){o+='<button class="opt" id="o'+id+'_'+j+'" onclick="pick(\''+key+'\','+k+','+j+')">'+x+'</button>'})}
@@ -22,7 +22,7 @@
     else o+='<input type="text" id="in'+id+'" autocomplete="off"><button class="btn" onclick="chk(\''+key+'\','+k+')">'+(rtl?'تحقق':'Check')+'</button>';
     if(hints&&q.hint)o+='<button class="btn alt" style="font-size:13px;padding:4px 10px" onclick="this.outerHTML=\'<div class=hint>'+(rtl?'تلميح: ':'Hint: ')+h(q.hint).replace(/'/g,"\\'")+'</div>\'">'+(rtl?'تلميح':'Hint')+'</button>';
     o+='<div class="fb" id="fb'+id+'"></div></div>'});
-   return o+'<div class="score" id="sc'+key+'"></div>'}
+   return o+'<div class="score" id="sc'+key+'"></div>'};
 
   window.openShow=function(key,k){
    try{
