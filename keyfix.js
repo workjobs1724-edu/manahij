@@ -639,5 +639,13 @@
    window.render=function(){ var r=OR.apply(this,arguments); setTimeout(draw,40); return r; };
   }
  }catch(e){}
- load(); setTimeout(draw,2000);
+ try{
+  ["setTerm","subj","unitv"].forEach(function(n){
+   var f=window[n];
+   if(typeof f!=="function"||f.__wql) return;
+   var w=function(){ var r=f.apply(this,arguments); setTimeout(draw,150); return r; };
+   w.__wql=1; window[n]=w;
+  });
+ }catch(e){}
+ load(); setTimeout(draw,1500); setTimeout(draw,3000);
 })();
