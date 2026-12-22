@@ -1,18 +1,6 @@
 {
  "g6/t1/math": [
   {
-   "title": "المتغيرات والعبارات الجبرية",
-   "pdf": "warqa/g6/t1/math-expressions.pdf"
-  },
-  {
-   "title": "الدوال",
-   "pdf": "warqa/g6/t1/math-functions.pdf"
-  },
-  {
-   "title": "٥-١ الطول في النظام المتري",
-   "pdf": "warqa/g6/t1/math/5-1-length.pdf"
-  },
-  {
    "title": "٥-٤ التحويل بين الوحدات في النظام المتري",
    "pdf": "warqa/g6/t1/math/5-4-convert.pdf"
   },
@@ -51,6 +39,18 @@
   {
    "title": "الكسور المتكافئة وتبسيطها",
    "pdf": "warqa/g6/t1/math-fractions.pdf"
+  },
+  {
+   "title": "المتغيرات والعبارات الجبرية",
+   "pdf": "warqa/g6/t1/math/vars.pdf"
+  },
+  {
+   "title": "الطول في النظام المتري",
+   "pdf": "warqa/g6/t1/math/length2.pdf"
+  },
+  {
+   "title": "الدوال وجداول المدخلات والمخرجات",
+   "pdf": "warqa/g6/t1/math/funcs.pdf"
   }
  ],
  "g6/t1/science": [
@@ -121,6 +121,34 @@
   {
    "title": "تأسيس الدولة السعودية الأولى ومراحله",
    "pdf": "warqa/g6/t1/social/tasis1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ١: الإمام محمد بن سعود",
+   "pdf": "warqa/g6/t1/social/aima1-1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ٢: الإمام عبد العزيز بن سعود",
+   "pdf": "warqa/g6/t1/social/aima1-2.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ٣: الإمام سعود والإمام عبد الله",
+   "pdf": "warqa/g6/t1/social/aima1-3.pdf"
+  },
+  {
+   "title": "معارك الدفاع عن الدولة السعودية الأولى ونهايتها",
+   "pdf": "warqa/g6/t1/social/maarik1.pdf"
+  },
+  {
+   "title": "تأسيس الدولة السعودية الثانية وأسبابه",
+   "pdf": "warqa/g6/t1/social/tasis2.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الثانية ١: الإمام تركي والإمام فيصل",
+   "pdf": "warqa/g6/t1/social/aima2-1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الثانية ٢: نهاية الدولة وتحدياتها",
+   "pdf": "warqa/g6/t1/social/aima2-2.pdf"
   }
  ],
  "g4/t1/math": [
@@ -135,6 +163,18 @@
   {
    "title": "القيمة المنزلية والصيغ الثلاث للعدد",
    "pdf": "warqa/g4/t1/math/place-value.pdf"
+  },
+  {
+   "title": "خصائص الجمع وقواعد الطرح وتقدير المجموع والفرق",
+   "pdf": "warqa/g4/t1/math/est.pdf"
+  },
+  {
+   "title": "مقارنة الأعداد وترتيبها وتقريبها",
+   "pdf": "warqa/g4/t1/math/compare.pdf"
+  },
+  {
+   "title": "الطرح مع وجود الأصفار",
+   "pdf": "warqa/g4/t1/math/zeros.pdf"
   }
  ],
  "g4/t1/science": [
