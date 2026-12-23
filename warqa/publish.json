@@ -952,5 +952,29 @@
   "drive_id": "1yOQ-6zlhaEiZJzMNufhgSA3mm0LNCUqa",
   "size": 536293,
   "sha256": "ddbf06170a7191252f970e6c4373bbcc980c1883dfa20a29b7940472f9af35ea"
+ },
+ {
+  "path": "warqa/g5/t2/maths/ch5-expressions.pdf",
+  "drive_id": "1N-uc9VbXTdQQnb0qLBK5N0FHatwdiySN",
+  "size": 409127,
+  "sha256": "3644d78a6f85e31b58581e729096ca63320796472a737c6ccafbccac9caebda0"
+ },
+ {
+  "path": "warqa/g5/t2/maths/ch6-fractions.pdf",
+  "drive_id": "11VpEaT6ahk11QwFD-aNQ6HDDAgZYUNjG",
+  "size": 366493,
+  "sha256": "2df21dcdcba82c422f2c0fb2ae7c7eaa41104aa141210e6153bf6614e3968ea1"
+ },
+ {
+  "path": "warqa/g5/t2/maths/ch7-statistics.pdf",
+  "drive_id": "1oHhZSfYU6QbKZSq1tXAIf4qE4r3rAIts",
+  "size": 425208,
+  "sha256": "9ddf99027fa1e9992060cb3131ead71be1663ac49d98f6395d67f1823e9aabd2"
+ },
+ {
+  "path": "warqa/g5/t2/maths/ch8-divisors.pdf",
+  "drive_id": "1s7Vru2_eDqPIBvwmfkg5lIifq4qQnWvA",
+  "size": 371584,
+  "sha256": "94600e36642cda6be3095eb74a66a88f0e1d0dc4cbaacbf1c7021060760522e6"
  }
 ]
