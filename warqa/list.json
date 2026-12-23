@@ -572,5 +572,23 @@
    "title": "المغناطيسية",
    "pdf": "warqa/g4/t2/science/magnetism.pdf"
   }
+ ],
+ "g5/t2/maths": [
+  {
+   "title": "الفصل 5: العبارات الجبرية والمعادلات",
+   "pdf": "warqa/g5/t2/maths/ch5-expressions.pdf"
+  },
+  {
+   "title": "الفصل 6: الكسور والأعداد الكسرية",
+   "pdf": "warqa/g5/t2/maths/ch6-fractions.pdf"
+  },
+  {
+   "title": "الفصل 7: الإحصاء والاحتمال",
+   "pdf": "warqa/g5/t2/maths/ch7-statistics.pdf"
+  },
+  {
+   "title": "الفصل 8: القواسم والمضاعفات",
+   "pdf": "warqa/g5/t2/maths/ch8-divisors.pdf"
+  }
  ]
 }
