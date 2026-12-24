@@ -203,7 +203,7 @@
    that subject (all of grade 7-9, most of 1-3). Answer from memory instead; add a name
    here when a new bank file ships. */
 (function () {
-  var HAVE = {'q1ar.json': 1, 'q2ar.json': 1, 'q2en.json': 1, 'q2sci.json': 1, 'q4ar.json': 1, 'q4en.json': 1, 'q4isl.json': 1, 'q4life.json': 1, 'q4math.json': 1, 'q4sci.json': 1, 'q4soc.json': 1, 'q5ar.json': 1, 'q5en.json': 1, 'q5isl.json': 1, 'q5life.json': 1, 'q5math.json': 1, 'q5sci.json': 1, 'q5soc.json': 1, 'q6ar.json': 1, 'q6en.json': 1, 'q6isl.json': 1, 'q6life.json': 1, 'q6math.json': 1, 'q6sci.json': 1, 'q6soc.json': 1, 'q7math.json': 1, 'q7sci.json': 1};
+  var HAVE = {'q1ar.json': 1, 'q2ar.json': 1, 'q2en.json': 1, 'q2sci.json': 1, 'q3sci.json': 1, 'q4ar.json': 1, 'q4en.json': 1, 'q4isl.json': 1, 'q4life.json': 1, 'q4math.json': 1, 'q4sci.json': 1, 'q4soc.json': 1, 'q5ar.json': 1, 'q5en.json': 1, 'q5isl.json': 1, 'q5life.json': 1, 'q5math.json': 1, 'q5sci.json': 1, 'q5soc.json': 1, 'q6ar.json': 1, 'q6en.json': 1, 'q6isl.json': 1, 'q6life.json': 1, 'q6math.json': 1, 'q6sci.json': 1, 'q6soc.json': 1, 'q7math.json': 1, 'q7sci.json': 1};
   var of = window.fetch;
   if (typeof of !== 'function') return;
   window.fetch = function (u, o) {
