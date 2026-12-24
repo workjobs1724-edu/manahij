@@ -1,7 +1,0 @@
-{
-  "file": "g8.json",
-  "note": "g8isl_02_07 exit[2]: correct option is الزمان (was missing); replace السبب with الزمان in g8.json, the served store",
-  "edits": [
-    {"path": "lessons.#g8isl_02_07.exit.2.o.3", "value": "الزمان"}
-  ]
-}
