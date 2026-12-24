@@ -1,8 +1,0 @@
-{
-  "file": "g7.json",
-  "note": "g7math_08_07 quiz[8]: 7 cm at 1:100000 is 7 km, not 70 km (g7.json is the served store)",
-  "edits": [
-    {"path": "lessons.#g7math_08_07.quiz.8.a", "value": 3},
-    {"path": "lessons.#g7math_08_07.quiz.8.hint", "value": "٧ × ١٠٠٠٠٠ سم = ٧٠٠٠٠٠ سم = ٧ كلم."}
-  ]
-}
