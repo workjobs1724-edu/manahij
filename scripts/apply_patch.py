@@ -1,20 +1,34 @@
 #!/usr/bin/env python3
 """Apply small, reviewed patches to the site's large data files.
 
-A patch file lives in pending/patch-*.json and looks like:
+A patch file lives in pending/patch-*.json. Two shapes are accepted.
+
+Old shape (one file):
 
 {
-  "file": "lv7.json",
-  "note": "g7math_08_07 quiz[8]: map scale 1:100000, 7 cm -> 7 km (was 70)",
+  "file": "q5math.json",
+  "note": "g5math_03_03 guided[0]: repeated area",
   "edits": [
-    {"path": "g7math_08_07.quiz.8.a", "value": "٧"},
-    {"path": "g7math_08_07.quiz.8.acc", "value": ["7", "٧"]}
+    {"path": "g5math_03_03.guided.0.q", "value": "..."},
+    {"path": "g5math_03_03.quiz.8.a", "value": "٧"}
   ]
 }
 
-Every edit must point at an existing key/index, and the new value must be the
-same JSON type as the old one. If anything fails, nothing is written and the
-job fails so the mistake stays visible.
+New shape (several files, plus removals and file deletions):
+
+{
+  "note": "review fixes",
+  "files": [
+    {"file": "q5math.json", "edits": [{"path": "...", "value": "..."}]},
+    {"file": "les71.json", "edits": [{"path": "9.2.exit.1", "remove": true}]}
+  ],
+  "delete": ["lv7.json"]
+}
+
+An edit either replaces an existing value (same JSON type, never a no-op) or,
+with "remove": true, drops one element of an existing array. Every target is
+checked before anything is written: one bad patch is reported and skipped
+without touching any file, so the rest of the queue still runs.
 """
 import json
 import os
@@ -30,7 +44,9 @@ PENDING = ROOT / "pending"
 # lv1-9/g1-9 stores are no longer read by the site, so a patch aimed at them
 # used to look applied while the page kept showing the old content.
 ALLOWED = set()
-ALLOWED_PREFIXES = ("q", "les", "gidx", "keyfix")  # lesson shards (lesNN.json) hold the lesson bodies the pages read
+ALLOWED_PREFIXES = ("q", "les", "gidx", "keyfix")
+# files the site no longer reads, safe to drop from the repo
+DELETE_ALLOWED = {"lv7.json", "lv8.json", "lv9.json"}
 
 
 def allowed(name):
@@ -75,6 +91,15 @@ def apply_edit(doc, edit):
     parts = path.split(".")
     parent = walk(doc, parts[:-1])
     last = parts[-1]
+    if edit.get("remove") is True:
+        if not isinstance(parent, list):
+            raise ValueError("%s: remove needs a list parent" % path)
+        idx = int(last)
+        if idx >= len(parent):
+            raise ValueError("%s: index %d out of range" % (path, idx))
+        old = parent[idx]
+        del parent[idx]
+        return old, "<removed>"
     old = walk(doc, parts)
     new = edit.get("value")
     if type(new) is not type(old):
@@ -93,11 +118,7 @@ BIG = ("g7.json", "g8.json", "g9.json")
 
 
 def backup(name):
-    """Copy the file as it is before the patch into backup/<stem>-<sha>.json.
-
-    The big grade stores are 4MB and cannot be re-uploaded by hand, so every
-    patch that touches one leaves a restore point in the same commit.
-    """
+    """Copy the file as it is before the patch into backup/<stem>-<sha>.json."""
     BACKUP.mkdir(exist_ok=True)
     try:
         sha = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT,
@@ -110,6 +131,16 @@ def backup(name):
     return dest
 
 
+def targets_of(data):
+    """Normalise both patch shapes into [(file, edits)]."""
+    if isinstance(data.get("files"), list):
+        out = []
+        for item in data["files"]:
+            out.append((item.get("file", ""), item.get("edits") or []))
+        return out
+    return [(data.get("file", ""), data.get("edits") or [])]
+
+
 def main():
     """Apply every patch independently: one bad patch must not block the rest."""
     patches = sorted(PENDING.glob("patch-*.json")) if PENDING.is_dir() else []
@@ -117,62 +148,89 @@ def main():
         print("no patches")
         return 0
     applied, already, failed = [], [], []
-    touched = []
+    touched, removed = [], []
     for pf in patches:
         try:
             data = json.loads(pf.read_text(encoding="utf-8"))
         except Exception as exc:
             failed.append((pf.name, "unreadable: %s" % exc))
             continue
-        name = data.get("file", "")
-        if not allowed(name):
-            failed.append((pf.name, "path not on the site allowlist: %r" % name))
-            continue
-        target = ROOT / name
-        if not target.exists():
-            failed.append((pf.name, "%s does not exist" % name))
-            continue
-        try:
-            doc = json.loads(target.read_text(encoding="utf-8"))
-        except Exception as exc:
-            failed.append((pf.name, "%s will not parse: %s" % (name, exc)))
-            continue
-        edits = data.get("edits") or []
-        skipped = 0
-        bad = None
-        for edit in edits:
-            try:
-                old, new = apply_edit(doc, edit)
-            except ValueError as exc:
-                bad = str(exc)
+
+        # ---- pass 1: validate everything this patch wants to do
+        plan, bad, skipped_all = [], None, True
+        for name, edits in targets_of(data):
+            if not allowed(name):
+                bad = "path not on the site allowlist: %r" % name
                 break
-            if old is None:
-                skipped += 1
-                print("%s: %s  already applied" % (name, edit["path"]))
-                continue
-            print("%s: %s  %r -> %r" % (name, edit["path"], old, new))
+            target = ROOT / name
+            if not target.exists():
+                bad = "%s does not exist" % name
+                break
+            try:
+                doc = json.loads(target.read_text(encoding="utf-8"))
+            except Exception as exc:
+                bad = "%s will not parse: %s" % (name, exc)
+                break
+            changed = []
+            for edit in edits:
+                try:
+                    old, new = apply_edit(doc, edit)
+                except ValueError as exc:
+                    bad = "%s: %s" % (name, exc)
+                    break
+                if old is None:
+                    print("%s: %s  already applied" % (name, edit["path"]))
+                    continue
+                skipped_all = False
+                print("%s: %s  %r -> %r" % (name, edit["path"], old, new))
+                changed.append(edit)
+            if bad:
+                break
+            if changed:
+                out = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+                try:
+                    json.loads(out)
+                except Exception as exc:
+                    bad = "%s: result will not parse: %s" % (name, exc)
+                    break
+                plan.append((name, out, changed))
+        dels = []
+        if bad is None:
+            for name in data.get("delete") or []:
+                if name not in DELETE_ALLOWED:
+                    bad = "delete refused, not on the delete list: %r" % name
+                    break
+                target = ROOT / name
+                if not target.exists():
+                    print("%s already gone" % name)
+                    continue
+                skipped_all = False
+                dels.append(name)
         if bad is not None:
             failed.append((pf.name, bad))
             continue
-        if edits and skipped == len(edits):
+        if skipped_all and not dels:
             pf.unlink()
             already.append(pf.name)
             print("already applied: %s (nothing to write)" % pf.name)
             continue
-        if name in BIG:
-            print("backup %s" % backup(name))
-        out = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
-        try:
-            json.loads(out)
-        except Exception as exc:
-            failed.append((pf.name, "result will not parse: %s" % exc))
-            continue
-        target.write_text(out, encoding="utf-8")
+
+        # ---- pass 2: write
+        for name, out, _ in plan:
+            if name in BIG:
+                print("backup %s" % backup(name))
+            (ROOT / name).write_text(out, encoding="utf-8")
+            applied.append(name)
+            touched.append(name)
+            print("applied %s -> %s" % (pf.name, name))
+        for name in dels:
+            (ROOT / name).unlink()
+            removed.append(name)
+            print("deleted %s" % name)
         pf.unlink()
-        applied.append(name)
-        touched.append(name)
-        print("applied %s -> %s" % (pf.name, name))
-    print("SUMMARY applied=%d already_applied=%d failed=%d" % (len(applied), len(already), len(failed)))
+
+    print("SUMMARY applied=%d already_applied=%d failed=%d deleted=%d"
+          % (len(applied), len(already), len(failed), len(removed)))
     for pf_name, why in failed:
         print("FAILED %s: %s" % (pf_name, why))
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a", encoding="utf-8") as fh:
