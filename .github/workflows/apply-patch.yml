@@ -1,0 +1,34 @@
+name: apply-patch
+
+# Applies the small patch files in pending/ to the large data files, because the
+# GitHub web editor cannot handle multi-megabyte JSON. Each patch is validated
+# first (path must exist, same JSON type, file must still parse); if anything
+# fails the job stops without committing.
+on:
+  push:
+    paths:
+      - "pending/patch-*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply pending patches
+        id: patch
+        run: python3 scripts/apply_patch.py
+      - name: Commit
+        run: |
+          git config user.name "apply-patch"
+          git config user.email "apply-patch@users.noreply.github.com"
+          git add -A pending scripts
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "apply-patch: $(git diff --cached --name-only -- pending | tr '\n' ' ')"
+          git push
