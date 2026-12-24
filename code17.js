@@ -156,7 +156,7 @@
     try {
       if (typeof s === 'string') {
         s = s.replace(/\u066B/g, '.');
-        s = s.replace(/(\d),(?=\d{1,3}(?!\d))/g, '$1.');
+        s = s.replace(/([0-9\u0660-\u0669]),(?=[0-9\u0660-\u0669]{1,3}(?![0-9\u0660-\u0669]))/g, '$1.');
       }
     } catch (e) {}
     return on.call(this, s);
