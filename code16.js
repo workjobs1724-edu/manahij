@@ -18,3 +18,29 @@
     for(var k in ADD){ if(Object.prototype.hasOwnProperty.call(ADD,k)) A[k]=ADD[k]; }
   }catch(e){}
 })();
+/* code16b: aliases so interactive experiments (SIMS) attach to real lesson ids */
+(function(){try{if(typeof SIMS!=='object'||!SIMS)return;var M={
+"g1sci_2_1":"g1sc_03",
+"g1sci_3_1":"g1sc_05",
+"g1sci_4_1":"g1sc_07",
+"g1sci_4_2":"g1sc_08",
+"g1sci_5_2":"g1sc_10",
+"g2sci_2_1":"g2sc_02_01",
+"g3sci_2_1":"g3sc2_02_01",
+"g3sci_3_2":"g3sc2_03_02",
+"g3sci_5_1":"g3sc2_05_01",
+"g4sci_1_2":"g4sc_01_02",
+"g6sci_2_1":"g6sci_01_03",
+"g6sci_6_2":"g6sci_03_12",
+"g1sci_5_3":"g1sc_11",
+"g2sci_3_1":"g2sc_03_01",
+"g2sci_3_2":"g2sc_03_02",
+"g3sci_6_1":"g3sc2_06_01",
+"g3sci_6_2":"g3sc2_06_02",
+"g4sci_2_1":"g4sc_02_01",
+"g4sci_2_2":"g4sc_02_02",
+"g4sci_2_3":"g4sc_02_03",
+"g5sci_1_1":"g5sci_01_01",
+"g5sci_3_1":"g5sci_03_01",
+"g6sci_5_2":"g6sci_03_10"
+};for(var k in M){if(!Object.prototype.hasOwnProperty.call(M,k))continue;if(SIMS[k]&&!SIMS[M[k]])SIMS[M[k]]=SIMS[k];}}catch(e){}})();
