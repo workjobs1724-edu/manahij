@@ -18,6 +18,8 @@ job fails so the mistake stays visible.
 """
 import json
 import os
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -84,6 +86,28 @@ def apply_edit(doc, edit):
     return old, new
 
 
+BACKUP = ROOT / "backup"
+BIG = ("g7.json", "g8.json", "g9.json")
+
+
+def backup(name):
+    """Copy the file as it is before the patch into backup/<stem>-<sha>.json.
+
+    The big grade stores are 4MB and cannot be re-uploaded by hand, so every
+    patch that touches one leaves a restore point in the same commit.
+    """
+    BACKUP.mkdir(exist_ok=True)
+    try:
+        sha = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT,
+                             capture_output=True, text=True).stdout.strip()
+    except Exception:
+        sha = ""
+    dest = BACKUP / ("%s-%s.json" % (name[:-5], sha or "head"))
+    if not dest.exists():
+        shutil.copy2(ROOT / name, dest)
+    return dest
+
+
 def main():
     patches = sorted(PENDING.glob("patch-*.json")) if PENDING.is_dir() else []
     if not patches:
@@ -108,6 +132,8 @@ def main():
                 print("REFUSED %s: %s" % (pf.name, exc))
                 return 1
             print("%s: %s  %r -> %r" % (name, edit["path"], old, new))
+        if name in BIG:
+            print("backup %s" % backup(name))
         out = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
         json.loads(out)
         target.write_text(out, encoding="utf-8")
