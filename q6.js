@@ -2,7 +2,7 @@
    Loaded on demand when a lesson opens. If a file is missing or broken, the app
    keeps its own questions: nothing here changes any rendering path. */
 (function(){
-  var SUBJ=[['العلوم','sci'],['لغتي','ar'],['العربية','ar'],['الإسلامية','isl'],['اجتماع','soc'],['الإنجليزية','en'],['الانجليزية','en'],['الحياتية','life'],['الرياضيات','math']];
+  var SUBJ=[['العلوم','sci'],['لغتي','ar'],['العربية','ar'],['الإسلامية','isl'],['اجتماع','soc'],['الإنجليزية','en'],['الانجليزية','en'],['English','en'],['الحياتية','life'],['الرياضيات','math']];
   var CACHE={}, REQ={}, PENDING=null;
   function fileFor(L){
     if(!L||!L.id)return null;
