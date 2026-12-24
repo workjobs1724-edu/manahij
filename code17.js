@@ -111,3 +111,40 @@
   });
   setTimeout(shuffleAll, 500);
 })();
+
+/* order items: the rows are listed in the answer's own sequence, so shuffle the row
+   order too. Each row keeps its own select id, so grading is unaffected. */
+(function () {
+  function hash(s) { var h = 2166136261, i; for (i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 16777619) >>> 0; } return h; }
+  function rng(seed) { var s = seed >>> 0; return function () { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+  function shuffleRows() {
+    try {
+      if (typeof items !== 'function' || typeof st === 'undefined' || !st || !st.l) return;
+      var lid = st.l.id || '';
+      ['q', 'g', 'e'].forEach(function (key) {
+        var arr = items(key) || [];
+        arr.forEach(function (q, k) {
+          if (!q || q.t !== 'order') return;
+          var fb = document.getElementById('fb' + key + k);
+          var box = fb && fb.parentNode; if (!box) return;
+          var rows = [], kids = box.children, i;
+          for (i = 0; i < kids.length; i++) if (kids[i].classList && kids[i].classList.contains('mrow')) rows.push(kids[i]);
+          if (rows.length < 2) return;
+          var seed = hash(lid + '|order|' + key + k);
+          if (box.getAttribute('data-oshuf') === String(seed)) return;
+          var r = rng(seed), a = rows.slice(), j, t;
+          for (j = a.length - 1; j > 0; j--) { var n = Math.floor(r() * (j + 1)); t = a[j]; a[j] = a[n]; a[n] = t; }
+          for (j = 0; j < a.length; j++) box.appendChild(a[j]);
+          box.setAttribute('data-oshuf', String(seed));
+        });
+      });
+    } catch (e) {}
+  }
+  window.__shuffleRows = shuffleRows;
+  ['quiz', 'prac', 'render', 'setTab'].forEach(function (name) {
+    var orig = window[name];
+    if (typeof orig !== 'function') return;
+    window[name] = function () { var r = orig.apply(this, arguments); try { shuffleRows(); } catch (e) {} return r; };
+  });
+  setTimeout(shuffleRows, 600);
+})();
