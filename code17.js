@@ -163,3 +163,37 @@
     return on.call(this, s);
   };
 })();
+
+/* passage: some banks carry a reading text in q.passage that the question depends on.
+   The core renderer does not know the field, so the text is inserted above the
+   question of every card that has one. */
+(function () {
+  function build() {
+    try {
+      var body = document.getElementById('body');
+      if (!body || typeof items !== 'function' || typeof st === 'undefined' || !st) return;
+      var list = (st.tab === 'prac') ? (items('g') || []) : ((items('q') || []).concat(items('e') || []));
+      var cards = body.querySelectorAll('.q');
+      for (var i = 0; i < cards.length && i < list.length; i++) {
+        var q = list[i];
+        if (!q || !q.passage) continue;
+        var card = cards[i];
+        if (card.getAttribute('data-psg')) continue;
+        var d = document.createElement('div');
+        d.className = 'passage';
+        d.setAttribute('dir', 'rtl');
+        d.style.cssText = 'background:#f2f8f4;border:1px solid #cfe3d6;border-radius:10px;padding:10px 12px;margin:6px 0 10px;line-height:2;white-space:pre-wrap';
+        d.textContent = String(q.passage);
+        card.insertBefore(d, card.firstChild);
+        card.setAttribute('data-psg', '1');
+      }
+    } catch (e) {}
+  }
+  window.__passages = build;
+  ['quiz', 'prac', 'render', 'setTab'].forEach(function (n) {
+    var o = window[n];
+    if (typeof o !== 'function') return;
+    window[n] = function () { var r = o.apply(this, arguments); try { build(); } catch (e) {} return r; };
+  });
+  setTimeout(build, 700);
+})();
