@@ -1,0 +1,7 @@
+{
+  "file": "lv8.json",
+  "note": "g8isl_02_07 exit[2]: the correct option is الزمان, which was missing; replace السبب with الزمان and keep the key on it",
+  "edits": [
+    {"path": "lessons.#g8isl_02_07.exit.2.o.3", "value": "الزمان"}
+  ]
+}
