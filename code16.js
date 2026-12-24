@@ -30,8 +30,8 @@
 "g3sci_3_2":"g3sc2_03_02",
 "g3sci_5_1":"g3sc2_05_01",
 "g4sci_1_2":"g4sc_01_02",
-"g6sci_2_1":"g6sci_01_03",
-"g6sci_6_2":"g6sci_03_12",
+
+
 "g1sci_5_3":"g1sc_11",
 "g2sci_3_1":"g2sc_03_01",
 "g2sci_3_2":"g2sc_03_02",
@@ -43,4 +43,17 @@
 "g5sci_1_1":"g5sci_01_01",
 "g5sci_3_1":"g5sci_03_01",
 "g6sci_5_2":"g6sci_03_10"
+};for(var k in M){if(!Object.prototype.hasOwnProperty.call(M,k))continue;if(SIMS[k]&&!SIMS[M[k]])SIMS[M[k]]=SIMS[k];}}catch(e){}})();
+/* code16c: grade-6 experiments are keyed 'sci_X_Y' in code12 */
+(function(){try{if(typeof SIMS!=='object'||!SIMS)return;var M={
+"sci_2_1":"g6sci_01_03",
+"sci_2_2":"g6sci_01_04",
+"sci_3_1":"g6sci_02_05",
+"sci_3_2":"g6sci_02_06",
+"sci_4_1":"g6sci_02_07",
+"sci_4_2":"g6sci_02_08",
+"sci_5_1":"g6sci_03_09",
+"sci_5_2":"g6sci_03_10",
+"sci_6_1":"g6sci_03_11",
+"sci_6_2":"g6sci_03_12"
 };for(var k in M){if(!Object.prototype.hasOwnProperty.call(M,k))continue;if(SIMS[k]&&!SIMS[M[k]])SIMS[M[k]]=SIMS[k];}}catch(e){}})();
