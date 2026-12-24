@@ -23,10 +23,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PENDING = ROOT / "pending"
-ALLOWED = {
-    "lv1.json", "lv2.json", "lv3.json", "lv4.json", "lv5.json",
-    "lv6.json", "lv7.json", "lv8.json", "lv9.json",
-}
+ALLOWED = set(
+    ["lv%d.json" % i for i in range(1, 10)] + ["g%d.json" % i for i in range(1, 10)]
+)
 ALLOWED_PREFIXES = ("q",)
 
 
