@@ -25,10 +25,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PENDING = ROOT / "pending"
-ALLOWED = set(
-    ["lv%d.json" % i for i in range(1, 10)] + ["g%d.json" % i for i in range(1, 10)]
-)
-ALLOWED_PREFIXES = ("q", "les", "gidx")  # lesson shards (lesNN.json) hold the lesson bodies the pages read
+# Only files the pages actually fetch: the per-grade index (gidxN), the lesson
+# shards (lesNN), the question banks (q*) and the key overrides. The old
+# lv1-9/g1-9 stores are no longer read by the site, so a patch aimed at them
+# used to look applied while the page kept showing the old content.
+ALLOWED = set()
+ALLOWED_PREFIXES = ("q", "les", "gidx", "keyfix")  # lesson shards (lesNN.json) hold the lesson bodies the pages read
 
 
 def allowed(name):
@@ -78,7 +80,7 @@ def apply_edit(doc, edit):
     if type(new) is not type(old):
         raise ValueError("%s: type %s != existing %s" % (path, type(new).__name__, type(old).__name__))
     if new == old:
-        raise ValueError("%s: value is unchanged" % path)
+        return None, None  # already applied - skip, never block the queue
     if isinstance(parent, list):
         parent[int(last)] = new
     else:
@@ -109,40 +111,73 @@ def backup(name):
 
 
 def main():
+    """Apply every patch independently: one bad patch must not block the rest."""
     patches = sorted(PENDING.glob("patch-*.json")) if PENDING.is_dir() else []
     if not patches:
         print("no patches")
         return 0
+    applied, already, failed = [], [], []
     touched = []
     for pf in patches:
-        data = json.loads(pf.read_text(encoding="utf-8"))
+        try:
+            data = json.loads(pf.read_text(encoding="utf-8"))
+        except Exception as exc:
+            failed.append((pf.name, "unreadable: %s" % exc))
+            continue
         name = data.get("file", "")
         if not allowed(name):
-            print("REFUSED %s: path %r is not on the site allowlist" % (pf.name, name))
-            return 1
+            failed.append((pf.name, "path not on the site allowlist: %r" % name))
+            continue
         target = ROOT / name
         if not target.exists():
-            print("REFUSED %s: %s does not exist" % (pf.name, name))
-            return 1
-        doc = json.loads(target.read_text(encoding="utf-8"))
-        for edit in data.get("edits") or []:
+            failed.append((pf.name, "%s does not exist" % name))
+            continue
+        try:
+            doc = json.loads(target.read_text(encoding="utf-8"))
+        except Exception as exc:
+            failed.append((pf.name, "%s will not parse: %s" % (name, exc)))
+            continue
+        edits = data.get("edits") or []
+        skipped = 0
+        bad = None
+        for edit in edits:
             try:
                 old, new = apply_edit(doc, edit)
             except ValueError as exc:
-                print("REFUSED %s: %s" % (pf.name, exc))
-                return 1
+                bad = str(exc)
+                break
+            if old is None:
+                skipped += 1
+                print("%s: %s  already applied" % (name, edit["path"]))
+                continue
             print("%s: %s  %r -> %r" % (name, edit["path"], old, new))
+        if bad is not None:
+            failed.append((pf.name, bad))
+            continue
+        if edits and skipped == len(edits):
+            pf.unlink()
+            already.append(pf.name)
+            print("already applied: %s (nothing to write)" % pf.name)
+            continue
         if name in BIG:
             print("backup %s" % backup(name))
         out = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
-        json.loads(out)
+        try:
+            json.loads(out)
+        except Exception as exc:
+            failed.append((pf.name, "result will not parse: %s" % exc))
+            continue
         target.write_text(out, encoding="utf-8")
         pf.unlink()
+        applied.append(name)
         touched.append(name)
         print("applied %s -> %s" % (pf.name, name))
+    print("SUMMARY applied=%d already_applied=%d failed=%d" % (len(applied), len(already), len(failed)))
+    for pf_name, why in failed:
+        print("FAILED %s: %s" % (pf_name, why))
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a", encoding="utf-8") as fh:
         fh.write("files=%s\n" % " ".join(sorted(set(touched))))
-    return 0
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
