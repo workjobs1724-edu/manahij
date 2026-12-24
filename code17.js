@@ -72,3 +72,42 @@
 
   setTimeout(relabel, 400);
 })();
+
+/* shuffle option order at render time only: buttons carry their original index in
+   onclick, so grading is unchanged; the visible position of the right answer varies. */
+(function () {
+  function hash(s) { var h = 2166136261, i; for (i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 16777619) >>> 0; } return h; }
+  function rng(seed) { var s = seed >>> 0; return function () { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+  function shuffleAll() {
+    try {
+      var groups = {}, i;
+      var opts = document.querySelectorAll('.opt');
+      for (i = 0; i < opts.length; i++) {
+        var p = opts[i].parentNode; if (!p) continue;
+        if (!p.__gid) { p.__gid = 'g' + i; groups[p.__gid] = { el: p, nodes: [] }; }
+        groups[p.__gid].nodes.push(opts[i]);
+      }
+      var lid = (typeof st !== 'undefined' && st && st.l && st.l.id) || '';
+      for (var g in groups) {
+        var grp = groups[g], nodes = grp.nodes;
+        if (nodes.length < 2) continue;
+        var firstId = nodes[0].id || '';
+        var seed = hash(lid + '|' + firstId);
+        if (grp.el.getAttribute('data-shuf') === String(seed)) continue;
+        var r = rng(seed), arr = nodes.slice(), j, t;
+        for (j = arr.length - 1; j > 0; j--) { var n = Math.floor(r() * (j + 1)); t = arr[j]; arr[j] = arr[n]; arr[n] = t; }
+        var frag = document.createDocumentFragment();
+        for (j = 0; j < arr.length; j++) frag.appendChild(arr[j]);
+        grp.el.appendChild(frag);
+        grp.el.setAttribute('data-shuf', String(seed));
+      }
+    } catch (e) {}
+  }
+  window.__shuffleOpts = shuffleAll;
+  ['quiz', 'prac', 'render', 'setTab'].forEach(function (name) {
+    var orig = window[name];
+    if (typeof orig !== 'function') return;
+    window[name] = function () { var r = orig.apply(this, arguments); try { shuffleAll(); } catch (e) {} return r; };
+  });
+  setTimeout(shuffleAll, 500);
+})();
