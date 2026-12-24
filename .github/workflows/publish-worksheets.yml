@@ -26,7 +26,7 @@ jobs:
           import json, re, sys
 
           LIST = 'warqa/publish.json'
-          MAX_FILES = 200
+          MAX_FILES = 400
           MAX_BYTES = 5 * 1024 * 1024
           SHA = re.compile(r'^[0-9a-f]{64}$')
           DRIVE = re.compile(r'^[A-Za-z0-9_-]{20,80}$')
