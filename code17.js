@@ -224,7 +224,7 @@
    buttons and the same key. Converted at render time, the data is untouched. */
 (function () {
   var T = { 'صح': 1, 'صواب': 1, 'صحيحة': 1, 'صحيح': 1, 'true': 1, 't': 1, 'yes': 1, 'نعم': 1 };
-  var F = { 'خطأ': 1, 'خاطئة': 1, 'خطا': 1, 'false': 1, 'f': 1, 'no': 1, 'لا': 1 };
+  var F = { 'خطأ': 1, 'خاطئة': 1, 'خطا': 1, 'غير صحيحة': 1, 'غير صحيح': 1, 'غير صواب': 1, 'غلط': 1, 'false': 1, 'f': 1, 'no': 1, 'لا': 1 };
   function k(s) { return String(s == null ? '' : s).trim().toLowerCase().replace(/[.،!]/g, '').replace(/\s+/g, ' '); }
   function coerce(q) {
     if (!q || q.t !== 'mc' || !q.o || q.o.length !== 2) return q;
