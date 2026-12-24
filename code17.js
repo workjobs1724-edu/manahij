@@ -49,6 +49,40 @@
     };
   });
 
+  /* some banks have shifted fields: acc holds the difficulty word and hint holds
+     the accepted answers. Repair that in memory before grading so the page never
+     freezes on (q.acc||[]).concat(...) and the model answer is a value, not a letter. */
+  function repairItem(q) {
+    try {
+      if (!q) return q;
+      if (typeof q.acc === 'string') {
+        var v = q.acc.trim();
+        if (/^(سهل|متوسط|صعب|easy|medium|hard)$/i.test(v) && Array.isArray(q.hint)) {
+          q.acc = q.hint.slice();
+          q.hint = q.lvl;
+          q.lvl = v;
+        } else {
+          q.acc = v ? [v] : [];
+        }
+      } else if (q.acc && !Array.isArray(q.acc)) {
+        q.acc = [];
+      }
+    } catch (e) {}
+    return q;
+  }
+  window.__repairItem = repairItem;
+  ['q', 'g', 'e'].forEach(function (key) {
+    var orig = window.items;
+    if (typeof orig !== 'function') return;
+  });
+  var oItems = window.items;
+  if (typeof oItems === 'function') {
+    window.items = function (key) {
+      var arr = oItems.apply(this, arguments);
+      try { if (arr && arr.length) for (var i = 0; i < arr.length; i++) repairItem(arr[i]); } catch (e) {}
+      return arr;
+    };
+  }
   var oc = window.chk;
   if (typeof oc === 'function') {
     window.chk = function (key, k) {
