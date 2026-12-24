@@ -7,7 +7,6 @@
   function fileFor(L){
     if(!L||!L.id)return null;
     var m=/^g(\d+)/.exec(String(L.id)); if(!m)return null;
-    if(+m[1]>=7)return null; /* grades 7-9 carry their questions inside lvN.json */
     var s=String(L.subject||'');
     for(var i=0;i<SUBJ.length;i++){ if(s.indexOf(SUBJ[i][0])>-1) return 'q'+m[1]+SUBJ[i][1]+'.json'; }
     return null;
