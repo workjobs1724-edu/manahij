@@ -28,7 +28,7 @@ PENDING = ROOT / "pending"
 ALLOWED = set(
     ["lv%d.json" % i for i in range(1, 10)] + ["g%d.json" % i for i in range(1, 10)]
 )
-ALLOWED_PREFIXES = ("q", "les")  # lesson shards (lesNN.json) hold the lesson bodies the pages read
+ALLOWED_PREFIXES = ("q", "les", "gidx")  # lesson shards (lesNN.json) hold the lesson bodies the pages read
 
 
 def allowed(name):
