@@ -197,3 +197,52 @@
   });
   setTimeout(build, 700);
 })();
+
+/* bank 404 guard: q6b asks for q<grade><subject>.json on every lesson, but only these
+   banks exist. Requesting a missing one costs a failed round trip on every lesson of
+   that subject (all of grade 7-9, most of 1-3). Answer from memory instead; add a name
+   here when a new bank file ships. */
+(function () {
+  var HAVE = {'q1ar.json': 1, 'q2ar.json': 1, 'q2en.json': 1, 'q2sci.json': 1, 'q4ar.json': 1, 'q4en.json': 1, 'q4isl.json': 1, 'q4life.json': 1, 'q4math.json': 1, 'q4sci.json': 1, 'q4soc.json': 1, 'q5ar.json': 1, 'q5en.json': 1, 'q5isl.json': 1, 'q5life.json': 1, 'q5math.json': 1, 'q5sci.json': 1, 'q5soc.json': 1, 'q6ar.json': 1, 'q6en.json': 1, 'q6isl.json': 1, 'q6life.json': 1, 'q6math.json': 1, 'q6sci.json': 1, 'q6soc.json': 1, 'q7math.json': 1, 'q7sci.json': 1};
+  var of = window.fetch;
+  if (typeof of !== 'function') return;
+  window.fetch = function (u, o) {
+    try {
+      var s = (typeof u === 'string') ? u : (u && u.url) || '';
+      var m = /^(q\d+[a-z]+\.json)(\?.*)?$/.exec(s);
+      if (m && !HAVE[m[1]]) {
+        return Promise.resolve(new Response('{}', { status: 200, headers: { 'Content-Type': 'application/json' } }));
+      }
+    } catch (e) {}
+    return of.apply(this, arguments);
+  };
+})();
+
+/* two-choice true/false items are written as mc in several banks: two options only,
+   and the options are true/false or صح/خطأ. The mc renderer shows the two option
+   texts and grades by index; shown as tf the student gets the familiar صح/خطأ
+   buttons and the same key. Converted at render time, the data is untouched. */
+(function () {
+  var T = { 'صح': 1, 'صحيحة': 1, 'صحيح': 1, 'true': 1, 't': 1, 'yes': 1, 'نعم': 1 };
+  var F = { 'خطأ': 1, 'خاطئة': 1, 'خطا': 1, 'false': 1, 'f': 1, 'no': 1, 'لا': 1 };
+  function k(s) { return String(s == null ? '' : s).trim().toLowerCase().replace(/[.،!]/g, '').replace(/\s+/g, ' '); }
+  function coerce(q) {
+    if (!q || q.t !== 'mc' || !q.o || q.o.length !== 2) return q;
+    var a = k(q.o[0]), b = k(q.o[1]);
+    var va = T[a] ? 1 : (F[a] ? 0 : -1), vb = T[b] ? 1 : (F[b] ? 0 : -1);
+    if (va < 0 || vb < 0 || va === vb) return q;
+    var idx = (typeof q.a === 'number') ? q.a : parseInt(q.a, 10);
+    if (idx !== 0 && idx !== 1) return q;
+    q.t = 'tf';
+    q.a = (idx === 0 ? va : vb);
+    return q;
+  }
+  window.__tfcoerce = coerce;
+  var oS = window.setHtml;
+  if (typeof oS === 'function') {
+    window.setHtml = function (list) {
+      try { if (list && list.length) for (var i = 0; i < list.length; i++) coerce(list[i]); } catch (e) {}
+      return oS.apply(this, arguments);
+    };
+  }
+})();
