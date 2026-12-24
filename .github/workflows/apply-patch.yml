@@ -1,14 +1,27 @@
 name: apply-patch
 
-# Applies the small patch files in pending/ to the large data files, because the
-# GitHub web editor cannot handle multi-megabyte JSON. Each patch is validated
-# first (path must exist, same JSON type, file must still parse); if anything
-# fails the job stops without committing.
+# Applies small reviewed patches to the site's large data files.
+#
+# Two ways to run it:
+#   1. push a file into pending/ (the original path), or
+#   2. run this workflow by hand and paste the patch body into the `patch` input.
+# Way 2 exists because the GitHub web editor silently fails to save content it is
+# given by automation: a commit can carry the right message and the old bytes.
+#
+# A patch that fails is reported and left in pending/, but the patches that did
+# apply are still committed: one bad patch must never throw away the good work.
 on:
   push:
     paths:
       - "pending/patch-*.json"
   workflow_dispatch:
+    inputs:
+      patch:
+        description: "patch JSON body (same shape as pending/patch-*.json)"
+        required: false
+      message:
+        description: "commit message (optional)"
+        required: false
 
 permissions:
   contents: write
@@ -18,10 +31,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Write the patch from the run input
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.patch != '' }}
+        env:
+          PATCH: ${{ github.event.inputs.patch }}
+        run: printf '%s' "$PATCH" > pending/patch-dispatch.json
       - name: Apply pending patches
         id: patch
         run: python3 scripts/apply_patch.py
       - name: Commit
+        if: always()
+        env:
+          MSG: ${{ github.event.inputs.message }}
         run: |
           git config user.name "apply-patch"
           git config user.email "apply-patch@users.noreply.github.com"
@@ -30,5 +51,7 @@ jobs:
             echo "nothing to commit"
             exit 0
           fi
-          git commit -m "apply-patch: $(git diff --cached --name-only -- pending | tr '\n' ' ')"
+          files=$(git diff --cached --name-only -- pending | tr '\n' ' ')
+          git commit -m "${MSG:-apply-patch}: $files"
+          git pull --rebase --autostash origin main || true
           git push
