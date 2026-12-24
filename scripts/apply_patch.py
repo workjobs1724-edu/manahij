@@ -106,6 +106,21 @@ def apply_edit(doc, edit):
         old = parent[idx]
         del parent[idx]
         return old, "<removed>"
+    if edit.get("upsert") is True:
+        # add or replace one key of an object, even when the key is not there yet
+        if not isinstance(parent, dict):
+            raise ValueError("%s: upsert needs an object parent" % path)
+        new = edit.get("value")
+        if last in parent:
+            old = parent[last]
+            if type(new) is not type(old):
+                raise ValueError("%s: type %s != existing %s" % (path, type(new).__name__, type(old).__name__))
+            if new == old:
+                return None, None
+        else:
+            old = "<missing>"
+        parent[last] = new
+        return old, new
     old = walk(doc, parts)
     new = edit.get("value")
     if type(new) is not type(old):
