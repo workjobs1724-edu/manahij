@@ -145,3 +145,20 @@
   });
   setTimeout(shuffleAll, 500);
 })();
+
+/* decimal notation: the same number is stored with «٫», «,» or «.» in different banks,
+   and norm() turns «.» into a space and strips «,», so a student writing the book's
+   notation is marked wrong. Normalise the separators before norm() sees them. */
+(function () {
+  var on = window.norm;
+  if (typeof on !== 'function') return;
+  window.norm = function (s) {
+    try {
+      if (typeof s === 'string') {
+        s = s.replace(/\u066B/g, '.');
+        s = s.replace(/(\d),(?=\d{1,3}(?!\d))/g, '$1.');
+      }
+    } catch (e) {}
+    return on.call(this, s);
+  };
+})();
