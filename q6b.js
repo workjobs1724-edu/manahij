@@ -2,6 +2,16 @@
    Loaded on demand when a lesson opens. If a file is missing or broken, the app
    keeps its own questions: nothing here changes any rendering path. */
 (function(){
+  /* the banks are cached like the stores: use the same version token code14 puts on
+     localStorage keys (mh<ver>:...) so one version bump refreshes both. */
+  function __V(){
+    try{
+      var ks=Object.keys(localStorage);
+      for(var i=0;i<ks.length;i++){var m=/^mh(\w+?):/.exec(ks[i]); if(m) return m[1];}
+    }catch(e){}
+    return '2';
+  }
+
   var SUBJ=[['العلوم','sci'],['لغتي','ar'],['العربية','ar'],['الإسلامية','isl'],['اجتماع','soc'],['الإنجليزية','en'],['الانجليزية','en'],['English','en'],['الحياتية','life'],['الرياضيات','math']];
   var CACHE={}, REQ={}, PENDING=null;
   function fileFor(L){
@@ -31,7 +41,7 @@
     if(!f)return false;
     if(!REQ[f]){
       REQ[f]=1;
-      fetch(f+'?v=2',{cache:'no-cache'}).then(function(r){ if(!r.ok)throw 0; return r.json(); })
+      fetch(f+'?v='+__V(),{cache:'no-cache'}).then(function(r){ if(!r.ok)throw 0; return r.json(); })
         .then(function(o){
           for(var k in o){ if(Object.prototype.hasOwnProperty.call(o,k)) CACHE[k]=o[k]; }
           try{ var L2=window.st&&st.l; if(L2&&CACHE[L2.id]&&!L2.__q6){ apply(L2,CACHE[L2.id]); if(typeof window.render==='function') window.render(); } }catch(e){}
