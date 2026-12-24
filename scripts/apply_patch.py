@@ -25,6 +25,12 @@ New shape (several files, plus removals and file deletions):
   "delete": ["lv7.json"]
 }
 
+A patch may also create a file that does not exist yet:
+
+{
+  "create": [{"file": "q3sci.json", "content": {"g3sc2_07_01": {"quiz": [ ... ]}}}]
+}
+
 An edit either replaces an existing value (same JSON type, never a no-op) or,
 with "remove": true, drops one element of an existing array. Every target is
 checked before anything is written: one bad patch is reported and skipped
@@ -194,6 +200,25 @@ def main():
                     bad = "%s: result will not parse: %s" % (name, exc)
                     break
                 plan.append((name, out, changed))
+        creates = []
+        if bad is None:
+            for item in data.get("create") or []:
+                name = item.get("file", "")
+                if not allowed(name):
+                    bad = "create refused, not on the site allowlist: %r" % name
+                    break
+                target = ROOT / name
+                if target.exists() and item.get("overwrite") is not True:
+                    bad = "%s already exists (pass overwrite to replace it)" % name
+                    break
+                content = item.get("content")
+                if not isinstance(content, (dict, list)):
+                    bad = "%s: content must be a JSON object or array" % name
+                    break
+                out = json.dumps(content, ensure_ascii=False, separators=(",", ":"))
+                json.loads(out)
+                skipped_all = False
+                creates.append((name, out))
         dels = []
         if bad is None:
             for name in data.get("delete") or []:
@@ -209,7 +234,7 @@ def main():
         if bad is not None:
             failed.append((pf.name, bad))
             continue
-        if skipped_all and not dels:
+        if skipped_all and not dels and not creates:
             pf.unlink()
             already.append(pf.name)
             print("already applied: %s (nothing to write)" % pf.name)
@@ -223,6 +248,11 @@ def main():
             applied.append(name)
             touched.append(name)
             print("applied %s -> %s" % (pf.name, name))
+        for name, out in creates:
+            (ROOT / name).write_text(out, encoding="utf-8")
+            applied.append(name)
+            touched.append(name)
+            print("created %s (%d bytes)" % (name, len(out)))
         for name in dels:
             (ROOT / name).unlink()
             removed.append(name)
