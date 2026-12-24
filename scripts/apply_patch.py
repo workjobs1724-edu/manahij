@@ -160,13 +160,25 @@ def backup(name):
 
 
 def targets_of(data):
-    """Normalise both patch shapes into [(file, edits)]."""
+    """Normalise both patch shapes into [(file, edits)], one entry per file.
+
+    Several entries for the same file are merged: applying them one at a time
+    meant the second write overwrote the first, so a patch that touched two
+    lessons in one shard silently kept only the last one.
+    """
+    raw = []
     if isinstance(data.get("files"), list):
-        out = []
         for item in data["files"]:
-            out.append((item.get("file", ""), item.get("edits") or []))
-        return out
-    return [(data.get("file", ""), data.get("edits") or [])]
+            raw.append((item.get("file", ""), item.get("edits") or []))
+    else:
+        raw = [(data.get("file", ""), data.get("edits") or [])]
+    order, merged = [], {}
+    for name, edits in raw:
+        if name not in merged:
+            merged[name] = []
+            order.append(name)
+        merged[name].extend(edits)
+    return [(name, merged[name]) for name in order]
 
 
 def main():
