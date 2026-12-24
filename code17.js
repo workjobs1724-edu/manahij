@@ -3,6 +3,7 @@
 (function () {
   function ungraded(q) {
     if (!q) return false;
+    if (q.t === 'open') return true;
     if (['mc', 'tf', 'match', 'order', 'multi'].indexOf(q.t) >= 0) return false;
     if (q.acc && q.acc.length) return false;
     if (typeof q.a === 'string' && q.a) return false;
