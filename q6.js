@@ -6,9 +6,13 @@
   var CACHE={}, REQ={}, PENDING=null;
   function fileFor(L){
     if(!L||!L.id)return null;
-    var m=/^g(\d+)/.exec(String(L.id)); if(!m)return null;
+    /* some lesson ids are not g<grade>_* (eng_u6_01, g6en2_05_01): take the grade
+       from the lesson itself first, then the id, then the open grade. */
+    var m=/^g(\d+)/.exec(String(L.id));
+    var g=L.grade||(m?m[1]:null)||(window.D&&D.g);
+    if(!g)return null;
     var s=String(L.subject||'');
-    for(var i=0;i<SUBJ.length;i++){ if(s.indexOf(SUBJ[i][0])>-1) return 'q'+m[1]+SUBJ[i][1]+'.json'; }
+    for(var i=0;i<SUBJ.length;i++){ if(s.indexOf(SUBJ[i][0])>-1) return 'q'+g+SUBJ[i][1]+'.json'; }
     return null;
   }
   function apply(L,set){
@@ -27,7 +31,7 @@
     if(!f)return false;
     if(!REQ[f]){
       REQ[f]=1;
-      fetch(f+'?v=1',{cache:'no-cache'}).then(function(r){ if(!r.ok)throw 0; return r.json(); })
+      fetch(f+'?v=2',{cache:'no-cache'}).then(function(r){ if(!r.ok)throw 0; return r.json(); })
         .then(function(o){
           for(var k in o){ if(Object.prototype.hasOwnProperty.call(o,k)) CACHE[k]=o[k]; }
           try{ var L2=window.st&&st.l; if(L2&&CACHE[L2.id]&&!L2.__q6){ apply(L2,CACHE[L2.id]); if(typeof window.render==='function') window.render(); } }catch(e){}
