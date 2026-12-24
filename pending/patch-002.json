@@ -1,0 +1,14 @@
+{
+ "note": "g4ds_01_01 quiz[3]: tf statement is true (speaker is a peripheral used for listening) - key 0 -> 1, hint corrected",
+ "file": "les210.json",
+ "edits": [
+  {
+   "path": "4.#g4ds_01_01.quiz.3.a",
+   "value": 1
+  },
+  {
+   "path": "4.#g4ds_01_01.quiz.3.hint",
+   "value": "مكبر الصوت ملحق بالفعل، ووظيفته الاستماع إلى الملفات الصوتية."
+  }
+ ]
+}
