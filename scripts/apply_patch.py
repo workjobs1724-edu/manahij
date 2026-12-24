@@ -106,6 +106,13 @@ def apply_edit(doc, edit):
         old = parent[idx]
         del parent[idx]
         return old, "<removed>"
+    if "append" in edit:
+        # add one element to the end of the list at this path
+        target = walk(doc, parts)
+        if not isinstance(target, list):
+            raise ValueError("%s: append needs a list" % path)
+        target.append(edit["append"])
+        return "<end>", edit["append"]
     if edit.get("upsert") is True:
         # add or replace one key of an object, even when the key is not there yet
         if not isinstance(parent, dict):
