@@ -182,3 +182,32 @@
     };
   };
 })();
+
+/* code19b: hide a lesson tab that has nothing to show (no guided items -> no Practice,
+   no quiz/exit items -> no Quiz). Empty tabs used to open on "Score: 0 / 0" with no question. */
+(function(){
+  function n(k){
+    try{ if(typeof items!=='function') return -1; var a=items(k)||[]; return a.length; }catch(e){ return -1; }
+  }
+  function strip(){
+    try{
+      if(typeof st==='undefined'||!st||!st.l) return;
+      var bar=document.querySelector('.tabs'); if(!bar) return;
+      var tabs=bar.querySelectorAll('.tab');
+      for(var i=0;i<tabs.length;i++){
+        var t=tabs[i], m=/setTab\('([a-z]+)'\)/.exec(t.getAttribute('onclick')||'');
+        if(!m) continue;
+        var k=m[1], hide=false;
+        if(k==='prac'){ var g=n('g'); hide=(g===0); }
+        else if(k==='quiz'){ var q=n('q'), e=n('e'); if(q===0&&e===0) hide=true; }
+        if(hide){ t.style.display='none'; t.setAttribute('data-empty','1'); }
+        else { t.style.display=''; t.removeAttribute('data-empty'); }
+      }
+    }catch(e){}
+  }
+  var o=window.render;
+  if(typeof o==='function'){
+    window.render=function(){ var r=o.apply(this,arguments); strip(); return r; };
+  }
+  window.__stripEmptyTabs=strip;
+})();
