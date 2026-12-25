@@ -1,0 +1,14 @@
+{
+ "note": "g8math2_08_09 exit[1]: key 67 -> 16.8 (radius 2)",
+ "files": [
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "8.#g8math2_08_09.exit.1.a",
+     "value": 2
+    }
+   ]
+  }
+ ]
+}
