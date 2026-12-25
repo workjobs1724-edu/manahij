@@ -1,0 +1,65 @@
+{
+ "note": "digital skills: review lessons get _99_ ids so 'مراجعة الفصل/الجزء' sorts after the units instead of before them",
+ "files": [
+  {
+   "file": "les210.json",
+   "edits": [
+    {
+     "path": "4.0.id",
+     "value": "g4ds_99_01"
+    },
+    {
+     "path": "4.29.id",
+     "value": "g4ds_99_02"
+    },
+    {
+     "path": "5.15.id",
+     "value": "g5ds_99_01"
+    },
+    {
+     "path": "5.28.id",
+     "value": "g5ds_99_02"
+    },
+    {
+     "path": "6.13.id",
+     "value": "g6ds_99_01"
+    }
+   ]
+  },
+  {
+   "file": "gidx4.json",
+   "edits": [
+    {
+     "path": "lessons.297.0",
+     "value": "g4ds_99_01"
+    },
+    {
+     "path": "lessons.326.0",
+     "value": "g4ds_99_02"
+    }
+   ]
+  },
+  {
+   "file": "gidx5.json",
+   "edits": [
+    {
+     "path": "lessons.318.0",
+     "value": "g5ds_99_01"
+    },
+    {
+     "path": "lessons.331.0",
+     "value": "g5ds_99_02"
+    }
+   ]
+  },
+  {
+   "file": "gidx6.json",
+   "edits": [
+    {
+     "path": "lessons.308.0",
+     "value": "g6ds_99_01"
+    }
+   ]
+  }
+ ]
+}
