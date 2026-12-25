@@ -11,7 +11,7 @@
 })();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
-var V='15a',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
+var V='16a',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
 function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null}catch(e){return null}}
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
@@ -34,45 +34,3 @@ window.gswitch=function(ev,g){
     try{history.replaceState(null,'','?g='+g)}catch(e){}
     subjects();
   }).catch(function(){
-    if(OG){try{return OG(ev,g)}catch(e){}}
-    document.getElementById('app').innerHTML='<div style="text-align:center;padding:40px"><p style="color:#b91c1c;font-weight:700">تعذّر تحميل قائمة دروس الصف.</p><button onclick="gswitch(null,'+g+')" style="margin-top:14px;padding:10px 24px;border:0;border-radius:12px;background:#0e6b4a;color:#fff;font-weight:700;cursor:pointer">حاول تاني</button></div>';
-  });
-  return false;
-};
-window.lesson=function(i){
-  var l=D&&D.lessons?D.lessons[i]:null;
-  if(!l)return;
-  if(l.__mh13full){st.l=l;setAcc(l.accent);st.tab='obj';st.i=0;render();return}
-  var app=document.getElementById('app');
-  app.innerHTML='<div style="text-align:center;padding:40px;color:#0b6b4d;font-weight:700">جارٍ تحميل الدرس…</div>';
-  var f=l.file,id=l.id;
-  if(!f){if(OL){try{return OL(i)}catch(e){}}return}
-  file(f).then(function(o){
-    var full=null;
-    Object.keys(o).forEach(function(k){var a=o[k];if(Array.isArray(a))a.forEach(function(x){if(x&&x.id===id)full=x})});
-    if(!full)throw new Error('notfound');
-    full.__mh13full=1;D.lessons[i]=full;
-    st.l=full;setAcc(full.accent);st.tab='obj';st.i=0;render();
-  }).catch(function(){
-    app.innerHTML='<div style="text-align:center;padding:40px"><p style="color:#b91c1c;font-weight:700">تعذّر تحميل الدرس. جرّب تاني.</p><button onclick="lesson('+i+')" style="margin-top:14px;padding:10px 24px;border:0;border-radius:12px;background:#0e6b4a;color:#fff;font-weight:700;cursor:pointer">حاول تاني</button></div>';
-  });
-};
-})();
-
-/* deep-link support: ?g= / ?l= must also use the index */
-(function(){
-  function q(k){var m=new RegExp('[?&]'+k+'=([^&]+)').exec(location.search);return m?decodeURIComponent(m[1]):null}
-  var g=q('g'), l=q('l');
-  if(!g&&!l)return;
-  var t0=Date.now();
-  var iv=setInterval(function(){
-    try{
-      if(g&&D&&D.g!==+g){window.gswitch(null,+g);}
-      if(l&&(!st||!st.l)){
-        var idx=-1; for(var i=0;i<(D.lessons||[]).length;i++){if(D.lessons[i].id===l){idx=i;break}}
-        if(idx>-1){window.lesson(idx);}
-      }
-    }catch(e){}
-    if(Date.now()-t0>20000)clearInterval(iv);
-  },800);
-})();
