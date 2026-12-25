@@ -988,5 +988,11 @@
   "drive_id": "1trXUjuMBrfe03uMpFiIkt5WPQEzi2QRH",
   "size": 8138180,
   "sha256": "297211a200f00e7811641261eb97d48cac5d459f54043851026727d6c33d0693"
+ },
+ {
+  "path": "warqa/g3/t1/arabic.pdf",
+  "drive_id": "16T1EeCGSb0IL4gRxBSJtmkevbTy5gDxR",
+  "size": 6197551,
+  "sha256": "68b53a8d24615784051636e811bfc8d36f97cadf9825bfa5f15f34111dfd9b43"
  }
 ]
