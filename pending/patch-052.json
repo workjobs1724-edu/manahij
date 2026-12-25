@@ -1,0 +1,18 @@
+{
+ "note": "grade-2 math: remove unreconstructable broken item; clean printed answer from comparison item",
+ "files": [
+  {
+   "file": "les45.json",
+   "edits": [
+    {
+     "path": "2.#g2ma_12_03.quiz.2",
+     "remove": true
+    },
+    {
+     "path": "2.#g2ma_12_04.quiz.2.q",
+     "value": "كتلة الكتاب ٢٠ مكعبًا وكتلة الدفتر أصغر، فكتلة الدفتر ....... من ٢٠"
+    }
+   ]
+  }
+ ]
+}
