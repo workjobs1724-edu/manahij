@@ -1,0 +1,10 @@
+{
+ "note": "g6ds_rv_01 guided[1]: 'which tool makes the column width fit the text' - the key pointed at دمج وتوسيط; the answer is الاحتواء التلقائي (option 1), as g5ds_12_01 guided[0] states.",
+ "file": "les210.json",
+ "edits": [
+  {
+   "path": "6.#g6ds_rv_01.guided.1.a",
+   "value": 0
+  }
+ ]
+}
