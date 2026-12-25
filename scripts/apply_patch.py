@@ -172,6 +172,7 @@ def targets_of(data):
             raw.append((item.get("file", ""), item.get("edits") or []))
     else:
         raw = [(data.get("file", ""), data.get("edits") or [])]
+    raw = [(n, e) for n, e in raw if n]
     order, merged = [], {}
     for name, edits in raw:
         if name not in merged:
@@ -179,6 +180,29 @@ def targets_of(data):
             order.append(name)
         merged[name].extend(edits)
     return [(name, merged[name]) for name in order]
+
+
+def sub_strings(node, find, repl):
+    """Replace every occurrence of `find` inside the strings of a document."""
+    n = 0
+    if isinstance(node, str):
+        c = node.count(find)
+        return (node.replace(find, repl), c) if c else (node, 0)
+    if isinstance(node, list):
+        out = []
+        for x in node:
+            y, c = sub_strings(x, find, repl)
+            out.append(y)
+            n += c
+        return out, n
+    if isinstance(node, dict):
+        out = {}
+        for k, v in node.items():
+            y, c = sub_strings(v, find, repl)
+            out[k] = y
+            n += c
+        return out, n
+    return node, 0
 
 
 def main():
@@ -253,6 +277,37 @@ def main():
                 json.loads(out)
                 skipped_all = False
                 creates.append((name, out))
+        subs = []
+        if bad is None:
+            for item in data.get("sub") or []:
+                name = item.get("file", "")
+                if not allowed(name):
+                    bad = "sub refused, not on the site allowlist: %r" % name
+                    break
+                find = item.get("find")
+                repl = item.get("replace")
+                if not isinstance(find, str) or not find or not isinstance(repl, str):
+                    bad = "%s: sub needs non-empty find and a replace string" % name
+                    break
+                target = ROOT / name
+                if not target.exists():
+                    bad = "%s does not exist" % name
+                    break
+                try:
+                    doc = json.loads(target.read_text(encoding="utf-8"))
+                except Exception as exc:
+                    bad = "%s will not parse: %s" % (name, exc)
+                    break
+                new_doc, count = sub_strings(doc, find, repl)
+                if count == 0:
+                    print("%s: %r not found" % (name, find))
+                    continue
+                skipped_all = False
+                out = json.dumps(new_doc, ensure_ascii=False, separators=(",", ":"))
+                json.loads(out)
+                print("%s: %d x %r -> %r" % (name, count, find, repl))
+                subs.append((name, out))
+
         dels = []
         if bad is None:
             for name in data.get("delete") or []:
@@ -287,6 +342,11 @@ def main():
             applied.append(name)
             touched.append(name)
             print("created %s (%d bytes)" % (name, len(out)))
+        for name, out in subs:
+            (ROOT / name).write_text(out, encoding="utf-8")
+            applied.append(name)
+            touched.append(name)
+            print("subbed %s (%d bytes)" % (name, len(out)))
         for name in dels:
             (ROOT / name).unlink()
             removed.append(name)
