@@ -1,0 +1,482 @@
+{
+ "note": "English 4-5: 'What does X mean?' items where the correct option was the word itself -> fill from the lesson's own example sentence",
+ "files": [
+  {
+   "file": "les97.json",
+   "edits": [
+    {
+     "path": "4.#g4en2_05_02.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The sea is ______ here.",
+      "a": "deep",
+      "acc": [
+       "deep",
+       "deep"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_06_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The bedrooms are ______.",
+      "a": "upstairs",
+      "acc": [
+       "upstairs",
+       "upstairs"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_07_02.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: She was ______ in the fire.",
+      "a": "brave",
+      "acc": [
+       "brave",
+       "brave"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_07_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: He is a ______ boy.",
+      "a": "smart",
+      "acc": [
+       "smart",
+       "smart"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_08_01.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: ______ falls in winter.",
+      "a": "Snow",
+      "acc": [
+       "Snow",
+       "snow"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_08_01.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: It is ______ today.",
+      "a": "windy",
+      "acc": [
+       "windy",
+       "windy"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_08_02.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: ______ is cold here.",
+      "a": "Winter",
+      "acc": [
+       "Winter",
+       "winter"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_08_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The ______ is 40 degrees.",
+      "a": "temperature",
+      "acc": [
+       "temperature",
+       "temperature"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_08_02.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The water is ______.",
+      "a": "warm",
+      "acc": [
+       "warm",
+       "warm"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4en2_09_01.guided.3",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The ______ boy broke the vase.",
+      "a": "naughty",
+      "acc": [
+       "naughty",
+       "naughty"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    }
+   ]
+  },
+  {
+   "file": "les34.json",
+   "edits": [
+    {
+     "path": "4.#g4eng_01.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The ______ cat sleeps all day.",
+      "a": "lazy",
+      "acc": [
+       "lazy",
+       "lazy"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_02.guided.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I ______ eat fast food.",
+      "a": "rarely",
+      "acc": [
+       "rarely",
+       "rarely"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_02.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I ______ eat late.",
+      "a": "never",
+      "acc": [
+       "never",
+       "never"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_02.quiz.4",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I ______ eat fast food.",
+      "a": "rarely",
+      "acc": [
+       "rarely",
+       "rarely"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_03.guided.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: ______ book is this?",
+      "a": "Whose",
+      "acc": [
+       "Whose",
+       "whose"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_03.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The car is ______.",
+      "a": "theirs",
+      "acc": [
+       "theirs",
+       "theirs"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_03.quiz.4",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: This book is ______.",
+      "a": "yours",
+      "acc": [
+       "yours",
+       "yours"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_07.quiz.3",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: Do not ______ in class.",
+      "a": "shout",
+      "acc": [
+       "shout",
+       "shout"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_07.exit.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I ______ tea to coffee.",
+      "a": "prefer",
+      "acc": [
+       "prefer",
+       "prefer"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "4.#g4eng_10.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The children play ______.",
+      "a": "outside",
+      "acc": [
+       "outside",
+       "outside"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    }
+   ]
+  },
+  {
+   "file": "les90.json",
+   "edits": [
+    {
+     "path": "5.#g5en1_01_01.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The dinosaur was ______.",
+      "a": "enormous",
+      "acc": [
+       "enormous",
+       "enormous"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_01_01.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: You are ______ to win.",
+      "a": "lucky",
+      "acc": [
+       "lucky",
+       "lucky"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_01_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: This house is ______.",
+      "a": "unusual",
+      "acc": [
+       "unusual",
+       "unusual"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_01_02.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: It is ______ to laugh at others.",
+      "a": "unkind",
+      "acc": [
+       "unkind",
+       "unkind"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_02_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I want tea ______ of coffee.",
+      "a": "instead",
+      "acc": [
+       "instead",
+       "instead"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_04_01.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: We need ______ for the cake.",
+      "a": "flour",
+      "acc": [
+       "flour",
+       "flour"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en1_04_01.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: ______ is sweet.",
+      "a": "Honey",
+      "acc": [
+       "Honey",
+       "honey"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_07_02.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: I have ______ eaten.",
+      "a": "already",
+      "acc": [
+       "already",
+       "already"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_08_01.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: Her ______ are small.",
+      "a": "earrings",
+      "acc": [
+       "earrings",
+       "earrings"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_08_02.guided.1",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: This wallet is ______.",
+      "a": "leather",
+      "acc": [
+       "leather",
+       "leather"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_08_02.quiz.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The sweater is ______.",
+      "a": "wool",
+      "acc": [
+       "wool",
+       "wool"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_08_02.exit.0",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: The ring is ______.",
+      "a": "silver",
+      "acc": [
+       "silver",
+       "silver"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    },
+    {
+     "path": "5.#g5en2_09_01.guided.3",
+     "value": {
+      "t": "fill",
+      "q": "Complete the sentence: His ______ is loud.",
+      "a": "snoring",
+      "acc": [
+       "snoring",
+       "snoring"
+      ],
+      "lvl": "سهل",
+      "hint": ""
+     }
+    }
+   ]
+  }
+ ]
+}
