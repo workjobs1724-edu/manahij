@@ -1,0 +1,27 @@
+{
+ "note": "g6ar_01_13 writing direction (key+slide) + g6isl_5_4 relatives key",
+ "files": [
+  {
+   "file": "les62.json",
+   "edits": [
+    {
+     "path": "6.#g6ar_01_13.quiz.6.a",
+     "value": 2
+    },
+    {
+     "path": "6.#g6ar_01_13.slides.1.b.0",
+     "value": "الكتابة من أعلى الصفحة إلى أسفلها لمحاكاة النموذج الأصلي"
+    }
+   ]
+  },
+  {
+   "file": "les39.json",
+   "edits": [
+    {
+     "path": "6.#g6isl_5_4.quiz.4.a",
+     "value": 1
+    }
+   ]
+  }
+ ]
+}
