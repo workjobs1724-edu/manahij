@@ -1,0 +1,114 @@
+{
+ "note": "11 bank defects: q2sci(6) q3sci(2) q4sci(3)",
+ "files": [
+  {
+   "file": "q2sci.json",
+   "edits": [
+    {
+     "path": "g2s_25113a.quiz.12.q",
+     "value": "أي مما يأتي يعد مركز النظام الشمسي ؟"
+    },
+    {
+     "path": "g2s_25113a.quiz.12.hint",
+     "value": "الشمس هي مركز النظام الشمسي"
+    },
+    {
+     "path": "g2s_25113c.guided.1.o",
+     "value": [
+      "طرفيه",
+      "وسطه",
+      "متساوية في كل أجزائه"
+     ]
+    },
+    {
+     "path": "g2s_25113c.guided.1.a",
+     "value": 0
+    },
+    {
+     "path": "g2s_25113c.guided.1.answer_key",
+     "value": "طرفيه"
+    },
+    {
+     "path": "g2s_25113c.guided.1.hint",
+     "value": "القوة أكبر ما يمكن عند طرفي المغناطيس"
+    },
+    {
+     "path": "g2s_25113c.quiz.11.answer_key",
+     "value": "أضع القطب الشمالي للسيارة (٢) بالقرب من القطب الشمالي للسيارة (١) ."
+    },
+    {
+     "path": "g2s_25113b.guided.4.o",
+     "value": [
+      "ذوبان الثلج",
+      "التبخر",
+      "تمزيق الورق",
+      "تغير رائحة"
+     ]
+    },
+    {
+     "path": "g2s_25113b.guided.4.a",
+     "value": 3
+    },
+    {
+     "path": "g2s_25113b.guided.4.answer_key",
+     "value": "تغير رائحة"
+    },
+    {
+     "path": "g2s_25113a.quiz.9.o.3",
+     "value": "جميعها تحيط بها حلقات"
+    },
+    {
+     "path": "g2s_25113d.quiz.1.q",
+     "value": "مسار مغلق تسري فيه الكهرباء يسمى ......."
+    }
+   ]
+  },
+  {
+   "file": "q3sci.json",
+   "edits": [
+    {
+     "path": "g3sc2_07_01.quiz.1.q",
+     "value": "مقياس درجة حرارة يشير مؤشره إلى التدريج ٢٠. ما مقدار درجة الحرارة المُوضَّحة في المقياس؟ (اكتب الرقم فقط)"
+    },
+    {
+     "path": "g3s_f2_daftar.guided.7.o.1",
+     "value": "الرواسب"
+    }
+   ]
+  },
+  {
+   "file": "q4sci.json",
+   "edits": [
+    {
+     "path": "g4sc_f2_earth_resources.quiz.0.a",
+     "value": 1
+    },
+    {
+     "path": "g4sc_f2_earth_resources.quiz.0.answer_key",
+     "value": "المعدن"
+    },
+    {
+     "path": "g4sc_f2_earth_resources.quiz.0.hint",
+     "value": "تعريف المعدن"
+    },
+    {
+     "path": "g4sc_08_02.quiz.7.t",
+     "value": "open"
+    },
+    {
+     "path": "g4sc_08_02.quiz.7.answer_key",
+     "value": "تغير اللون · انبعاث رائحة · مشاهدة فقاعات · تغير درجة الحرارة",
+     "upsert": true
+    },
+    {
+     "path": "g4sc_08_02.quiz.7.acc",
+     "value": []
+    },
+    {
+     "path": "g4sc_09_02.quiz.4.q",
+     "value": "انطلقت سيارة من السكون في اتجاه الشرق بسرعة وصلت إلى (٢٨٠ كم/ث) في سبع ثوانٍ، ما معدل تسارعها؟"
+    }
+   ]
+  }
+ ]
+}
