@@ -1,0 +1,7 @@
+{
+  "note": "g5ds_13_01 guided[1]: flip the wording — ask for the new name of Twitter instead of 'which platform used to be called Twitter'",
+  "file": "les210.json",
+  "edits": [
+    {"path": "5.#g5ds_13_01.guided.1.q", "value": "ما الاسم الجديد لتويتر؟"}
+  ]
+}
