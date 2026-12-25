@@ -1,0 +1,14 @@
+{
+ "note": "digital skills g5: two keys pointed at the wrong option. g5ds_04_03 guided[1] 'لبنة اربط' = join text with a value (option 1), not delete object. g5ds_13_03 exit[1] protecting author rights = intellectual property law (option 1), not antivirus.",
+ "file": "les210.json",
+ "edits": [
+  {
+   "path": "5.#g5ds_04_03.guided.1.a",
+   "value": 0
+  },
+  {
+   "path": "5.#g5ds_13_03.exit.1.a",
+   "value": 0
+  }
+ ]
+}
