@@ -1,0 +1,14 @@
+{
+ "note": "g8math2_08_09 exit[1] hint: correct arithmetic 16π/3",
+ "files": [
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "8.#g8math2_08_09.exit.1.hint",
+     "value": "⅓ × ط × ٢² × ٤ = ١٦ط/٣ ≈ ١٦٫٨ قدم³"
+    }
+   ]
+  }
+ ]
+}
