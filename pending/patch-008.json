@@ -1,0 +1,31 @@
+{
+ "note": "gidx4+gidx5: review lesson rows still carried the _99_ ids from the aborted rename while les210 kept _rv_ - restore so the review lessons open",
+ "files": [
+  {
+   "file": "gidx4.json",
+   "edits": [
+    {
+     "path": "lessons.297.0",
+     "value": "g4ds_rv_01"
+    },
+    {
+     "path": "lessons.326.0",
+     "value": "g4ds_rv_02"
+    }
+   ]
+  },
+  {
+   "file": "gidx5.json",
+   "edits": [
+    {
+     "path": "lessons.318.0",
+     "value": "g5ds_rv_01"
+    },
+    {
+     "path": "lessons.331.0",
+     "value": "g5ds_rv_02"
+    }
+   ]
+  }
+ ]
+}
