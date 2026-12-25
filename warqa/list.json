@@ -1,0 +1,600 @@
+{
+ "g6/t1/math": [
+  {
+   "title": "٥-٤ التحويل بين الوحدات في النظام المتري",
+   "pdf": "warqa/g6/t1/math/5-4-convert.pdf"
+  },
+  {
+   "title": "٥-٢ الكتلة والسعة في النظام المتري",
+   "pdf": "warqa/g6/t1/math/5-2-mass.pdf"
+  },
+  {
+   "title": "المتوسط الحسابي والوسيط والمنوال والمدى",
+   "pdf": "warqa/g6/t1/math/mean-median.pdf"
+  },
+  {
+   "title": "قسمة الكسور العشرية",
+   "pdf": "warqa/g6/t1/math/decimal-division.pdf"
+  },
+  {
+   "title": "التمثيل بالأعمدة والخطوط والنقاط",
+   "pdf": "warqa/g6/t1/math/stats-rep.pdf"
+  },
+  {
+   "title": "التمثيل بالنقاط",
+   "pdf": "warqa/g6/t1/math/dotplot.pdf"
+  },
+  {
+   "title": "ترتيب العمليات",
+   "pdf": "warqa/g6/t1/math/order-ops2.pdf"
+  },
+  {
+   "title": "تمثيل الكسور العشرية",
+   "pdf": "warqa/g6/t1/math/dec-write.pdf"
+  },
+  {
+   "title": "مقارنة الكسور العشرية وترتيبها",
+   "pdf": "warqa/g6/t1/math/dec-compare.pdf"
+  },
+  {
+   "title": "القاسم المشترك الأكبر",
+   "pdf": "warqa/g6/t1/math-gcf2.pdf"
+  },
+  {
+   "title": "الكسور المتكافئة وتبسيطها",
+   "pdf": "warqa/g6/t1/math-fractions.pdf"
+  },
+  {
+   "title": "المتغيرات والعبارات الجبرية",
+   "pdf": "warqa/g6/t1/math/vars.pdf"
+  },
+  {
+   "title": "الطول في النظام المتري",
+   "pdf": "warqa/g6/t1/math/length2.pdf"
+  },
+  {
+   "title": "الدوال وجداول المدخلات والمخرجات",
+   "pdf": "warqa/g6/t1/math/funcs.pdf"
+  },
+  {
+   "title": "التدريب على اختبار نافس: الجبر والمعادلات",
+   "pdf": "warqa/g6/t1/math/nafs-alg.pdf"
+  },
+  {
+   "title": "الجبر: المعادلات",
+   "pdf": "warqa/g6/t1/math/equations.pdf"
+  },
+  {
+   "title": "التدريب على اختبار نافس: الإحصاء",
+   "pdf": "warqa/g6/t1/math/nafs-stats.pdf"
+  },
+  {
+   "title": "تقريب الكسور العشرية",
+   "pdf": "warqa/g6/t1/math/round-dec.pdf"
+  },
+  {
+   "title": "التدريب على اختبار نافس: الكسور العشرية",
+   "pdf": "warqa/g6/t1/math/nafs-dec.pdf"
+  }
+ ],
+ "g6/t1/science": [
+  {
+   "title": "نظرية الخلية ومستويات التنظيم",
+   "pdf": "warqa/g6/t1/science/cell-theory.pdf"
+  },
+  {
+   "title": "الخلية النباتية والخلية الحيوانية",
+   "pdf": "warqa/g6/t1/science/cell-compare.pdf"
+  },
+  {
+   "title": "الوراثة والصفات ودورة الخلية",
+   "pdf": "warqa/g6/t1/science/heredity.pdf"
+  },
+  {
+   "title": "عمليات الحياة في النباتات والمخلوقات الدقيقة",
+   "pdf": "warqa/g6/t1/science/plant-life.pdf"
+  },
+  {
+   "title": "الهضم والإخراج والتنفس والدوران",
+   "pdf": "warqa/g6/t1/science/human-systems.pdf"
+  }
+ ],
+ "g6/t1/islamic": [
+  {
+   "title": "حكم صلاة الجمعة وصفتها",
+   "pdf": "warqa/g6/t1/islamic/jumua-hukm.pdf"
+  },
+  {
+   "title": "مستحبات يوم الجمعة وأحكام حضورها",
+   "pdf": "warqa/g6/t1/islamic/jumua-mustahab.pdf"
+  },
+  {
+   "title": "الحكمة من مشروعية العيد وأعماله",
+   "pdf": "warqa/g6/t1/islamic/eid-hikma.pdf"
+  },
+  {
+   "title": "صلاة العيدين: أفعالها وحكمها",
+   "pdf": "warqa/g6/t1/islamic/eid-salah.pdf"
+  },
+  {
+   "title": "سنن العيدين وآدابه",
+   "pdf": "warqa/g6/t1/islamic/eid-sunan.pdf"
+  },
+  {
+   "title": "الاستسقاء: معناه وحكم صلاته",
+   "pdf": "warqa/g6/t1/islamic/istisqa.pdf"
+  },
+  {
+   "title": "الكسوف: حكمه ووقت صلاته",
+   "pdf": "warqa/g6/t1/islamic/kusoof-hukm.pdf"
+  },
+  {
+   "title": "صفة صلاة الكسوف وعدد ركعاتها",
+   "pdf": "warqa/g6/t1/islamic/kusoof-sifa.pdf"
+  }
+ ],
+ "g6/t1/social": [
+  {
+   "title": "الوحدة الأولى: المصطلحات التاريخية والعصور",
+   "pdf": "warqa/g6/t1/social/unit1-terms.pdf"
+  },
+  {
+   "title": "شبه الجزيرة العربية قبل قيام الدولة السعودية الأولى",
+   "pdf": "warqa/g6/t1/social/jazira-before.pdf"
+  },
+  {
+   "title": "تأسيس الدولة السعودية الأولى ومراحله",
+   "pdf": "warqa/g6/t1/social/tasis1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ١: الإمام محمد بن سعود",
+   "pdf": "warqa/g6/t1/social/aima1-1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ٢: الإمام عبد العزيز بن سعود",
+   "pdf": "warqa/g6/t1/social/aima1-2.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الأولى ٣: الإمام سعود والإمام عبد الله",
+   "pdf": "warqa/g6/t1/social/aima1-3.pdf"
+  },
+  {
+   "title": "معارك الدفاع عن الدولة السعودية الأولى ونهايتها",
+   "pdf": "warqa/g6/t1/social/maarik1.pdf"
+  },
+  {
+   "title": "تأسيس الدولة السعودية الثانية وأسبابه",
+   "pdf": "warqa/g6/t1/social/tasis2.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الثانية ١: الإمام تركي والإمام فيصل",
+   "pdf": "warqa/g6/t1/social/aima2-1.pdf"
+  },
+  {
+   "title": "أئمة الدولة السعودية الثانية ٢: نهاية الدولة وتحدياتها",
+   "pdf": "warqa/g6/t1/social/aima2-2.pdf"
+  }
+ ],
+ "g4/t1/math": [
+  {
+   "title": "الضرب في مضاعفات ١٠",
+   "pdf": "warqa/g4/t1/math/mult-10.pdf"
+  },
+  {
+   "title": "القواسم والمضاعفات",
+   "pdf": "warqa/g4/t1/math/divisors.pdf"
+  },
+  {
+   "title": "القيمة المنزلية والصيغ الثلاث للعدد",
+   "pdf": "warqa/g4/t1/math/place-value-forms.pdf"
+  },
+  {
+   "title": "خصائص الجمع وقواعد الطرح وتقدير المجموع والفرق",
+   "pdf": "warqa/g4/t1/math/add-props-estimate.pdf"
+  },
+  {
+   "title": "الطرح مع وجود الأصفار",
+   "pdf": "warqa/g4/t1/math/sub-zeros.pdf"
+  },
+  {
+   "title": "مقارنة الأعداد وترتيبها وتقريبها",
+   "pdf": "warqa/g4/t1/math/compare-order-round.pdf"
+  }
+ ],
+ "g4/t1/science": [
+  {
+   "title": "الخلايا",
+   "pdf": "warqa/g4/t1/science/cells.pdf"
+  },
+  {
+   "title": "وظائف المخلوقات الحية",
+   "pdf": "warqa/g4/t1/science/cell-traits.pdf"
+  },
+  {
+   "title": "تصنيف المخلوقات الحية وممالكها",
+   "pdf": "warqa/g4/t1/science/classify.pdf"
+  },
+  {
+   "title": "الأمراض المعدية وغير المعدية",
+   "pdf": "warqa/g4/t1/science/diseases.pdf"
+  },
+  {
+   "title": "المحافظة على الصحة والعادات الصحية",
+   "pdf": "warqa/g4/t1/science/health.pdf"
+  },
+  {
+   "title": "الحيوانات اللافقارية ومجموعاتها",
+   "pdf": "warqa/g4/t1/science/invertebrates.pdf"
+  },
+  {
+   "title": "الحيوانات الفقارية",
+   "pdf": "warqa/g4/t1/science/vertebrates.pdf"
+  },
+  {
+   "title": "الغذاء والتغذية والعناصر الغذائية",
+   "pdf": "warqa/g4/t1/science/nutrition.pdf"
+  },
+  {
+   "title": "العدوى وانتقالها والمناعة",
+   "pdf": "warqa/g4/t1/science/infection.pdf"
+  }
+ ],
+ "g4/t1/english": [
+  {
+   "title": "الوحدة الترحيبية",
+   "pdf": "warqa/g4/t1/english/welcome-unit.pdf"
+  }
+ ],
+ "g5/t1/math": [
+  {
+   "title": "القيمة المنزلية ضمن البلايين",
+   "pdf": "warqa/g5/t1/math/place-value-billions.pdf"
+  },
+  {
+   "title": "المقارنة بين الأعداد",
+   "pdf": "warqa/g5/t1/math/compare-numbers.pdf"
+  },
+  {
+   "title": "تمثيل الكسور العشرية",
+   "pdf": "warqa/g5/t1/math/decimals-represent.pdf"
+  }
+ ],
+ "g5/t1/science": [
+  {
+   "title": "تصنيف المخلوقات الحية",
+   "pdf": "warqa/g5/t1/science/classify.pdf"
+  },
+  {
+   "title": "النباتات",
+   "pdf": "warqa/g5/t1/science/plants.pdf"
+  },
+  {
+   "title": "الآباء والأبناء",
+   "pdf": "warqa/g5/t1/science/parents-offspring.pdf"
+  },
+  {
+   "title": "العلاقات في الأنظمة البيئية",
+   "pdf": "warqa/g5/t1/science/ecosystem-relations.pdf"
+  },
+  {
+   "title": "الدورات والتغيرات في الأنظمة البيئية",
+   "pdf": "warqa/g5/t1/science/cycles-changes.pdf"
+  },
+  {
+   "title": "معالم سطح الأرض",
+   "pdf": "warqa/g5/t1/science/landforms.pdf"
+  },
+  {
+   "title": "حماية الموارد",
+   "pdf": "warqa/g5/t1/science/resources.pdf"
+  }
+ ],
+ "g6/t2/science": [
+  {
+   "title": "نظام الأرض والشمس",
+   "pdf": "warqa/g6/t2/science/earth-sun.pdf"
+  },
+  {
+   "title": "نظام الأرض والشمس والقمر",
+   "pdf": "warqa/g6/t2/science/earth-sun-moon.pdf"
+  },
+  {
+   "title": "النظام الشمسي",
+   "pdf": "warqa/g6/t2/science/solar-system.pdf"
+  },
+  {
+   "title": "النجوم والمجرات",
+   "pdf": "warqa/g6/t2/science/stars-galaxies.pdf"
+  },
+  {
+   "title": "الخصائص الفيزيائية للمادة",
+   "pdf": "warqa/g6/t2/science/physical-properties.pdf"
+  },
+  {
+   "title": "الماء والمخاليط",
+   "pdf": "warqa/g6/t2/science/water-mixtures.pdf"
+  },
+  {
+   "title": "التغيرات الكيميائية",
+   "pdf": "warqa/g6/t2/science/chemical-changes.pdf"
+  },
+  {
+   "title": "الخصائص الكيميائية",
+   "pdf": "warqa/g6/t2/science/chemical-properties.pdf"
+  },
+  {
+   "title": "الحركة",
+   "pdf": "warqa/g6/t2/science/motion.pdf"
+  },
+  {
+   "title": "القوى والحركة",
+   "pdf": "warqa/g6/t2/science/forces-motion.pdf"
+  },
+  {
+   "title": "الكهرباء",
+   "pdf": "warqa/g6/t2/science/electricity.pdf"
+  },
+  {
+   "title": "المغناطيسية",
+   "pdf": "warqa/g6/t2/science/magnetism.pdf"
+  }
+ ],
+ "g6/t2/maths": [
+  {
+   "title": "النسبة والمعدل ومعدل الوحدة",
+   "pdf": "warqa/g6/t2/maths/rate.pdf"
+  },
+  {
+   "title": "التناسب وحل المسائل",
+   "pdf": "warqa/g6/t2/maths/proportion.pdf"
+  },
+  {
+   "title": "الأنماط ومراجعة الفصل ٧",
+   "pdf": "warqa/g6/t2/maths/patterns-review.pdf"
+  },
+  {
+   "title": "النسبة المئوية والكسور والأعداد العشرية",
+   "pdf": "warqa/g6/t2/maths/percent-convert.pdf"
+  },
+  {
+   "title": "إيجاد النسبة المئوية من عدد",
+   "pdf": "warqa/g6/t2/maths/percent-of-number.pdf"
+  },
+  {
+   "title": "الاحتمال وفضاء العينة",
+   "pdf": "warqa/g6/t2/maths/probability.pdf"
+  },
+  {
+   "title": "الزوايا المتتامة والمتكاملة والمتقابلة",
+   "pdf": "warqa/g6/t2/maths/angles.pdf"
+  },
+  {
+   "title": "المثلثات وزواياها",
+   "pdf": "warqa/g6/t2/maths/triangles.pdf"
+  },
+  {
+   "title": "الأشكال الرباعية والمضلعات",
+   "pdf": "warqa/g6/t2/maths/quadrilaterals.pdf"
+  },
+  {
+   "title": "محيط الدائرة ومساحتها",
+   "pdf": "warqa/g6/t2/maths/circle.pdf"
+  },
+  {
+   "title": "مساحة متوازي الأضلاع والمثلث",
+   "pdf": "warqa/g6/t2/maths/area.pdf"
+  },
+  {
+   "title": "الحجم ومساحة السطح",
+   "pdf": "warqa/g6/t2/maths/volume.pdf"
+  },
+  {
+   "title": "تقريب الكسور والأعداد الكسرية",
+   "pdf": "warqa/g6/t2/maths/fractions-rounding.pdf"
+  },
+  {
+   "title": "جمع الكسور وطرحها",
+   "pdf": "warqa/g6/t2/maths/fractions-add-sub.pdf"
+  },
+  {
+   "title": "ضرب الكسور وقسمتها",
+   "pdf": "warqa/g6/t2/maths/fractions-mult-div.pdf"
+  },
+  {
+   "title": "جمع الأعداد الكسرية وطرحها",
+   "pdf": "warqa/g6/t2/maths/fractions-mixed.pdf"
+  }
+ ],
+ "g5/t2/science": [
+  {
+   "title": "الغلاف الجوي والطقس",
+   "pdf": "warqa/g5/t2/science/atmosphere.pdf"
+  },
+  {
+   "title": "الغيوم والهطول",
+   "pdf": "warqa/g5/t2/science/clouds.pdf"
+  },
+  {
+   "title": "العواصف",
+   "pdf": "warqa/g5/t2/science/storms.pdf"
+  },
+  {
+   "title": "المناخ",
+   "pdf": "warqa/g5/t2/science/climate.pdf"
+  },
+  {
+   "title": "العناصر",
+   "pdf": "warqa/g5/t2/science/elements.pdf"
+  },
+  {
+   "title": "الفلزات واللافلزات وأشباه الفلزات",
+   "pdf": "warqa/g5/t2/science/metals.pdf"
+  },
+  {
+   "title": "تغيرات حالة المادة",
+   "pdf": "warqa/g5/t2/science/state-changes.pdf"
+  },
+  {
+   "title": "المركبات والتغيرات الكيميائية",
+   "pdf": "warqa/g5/t2/science/compounds.pdf"
+  },
+  {
+   "title": "الشغل والطاقة",
+   "pdf": "warqa/g5/t2/science/work-energy.pdf"
+  },
+  {
+   "title": "الآلات البسيطة",
+   "pdf": "warqa/g5/t2/science/simple-machines.pdf"
+  },
+  {
+   "title": "الصوت",
+   "pdf": "warqa/g5/t2/science/sound.pdf"
+  },
+  {
+   "title": "الضوء",
+   "pdf": "warqa/g5/t2/science/light.pdf"
+  }
+ ],
+ "en/g8/t1": [
+  {
+   "title": "Unit 1: Are You Here on Vacation? — At the International Writers Festival",
+   "pdf": "warqa/en/g8/t1/01-01.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — At the TV Studio",
+   "pdf": "warqa/en/g8/t1/02-01.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Grammar: Present Progressive Review",
+   "pdf": "warqa/en/g8/t1/02-02.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Listening: The Film Scene + About You",
+   "pdf": "warqa/en/g8/t1/02-03.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Conversation: Interview with Jet Chang",
+   "pdf": "warqa/en/g8/t1/02-04.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Reading: E-Learning Is Easy!",
+   "pdf": "warqa/en/g8/t1/02-05.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Writing: The Internet as a Tool + Linking Words",
+   "pdf": "warqa/en/g8/t1/02-06.pdf"
+  },
+  {
+   "title": "Unit 2: What Are They Making? — Project: How-To Video + Imperatives and Prepositions",
+   "pdf": "warqa/en/g8/t1/02-07.pdf"
+  }
+ ],
+ "en/g9/t1": [
+  {
+   "title": "Unit 1: Lifestyles — Listen and Discuss: Check Your Lifestyle",
+   "pdf": "warqa/en/g9/t1/01-01.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Grammar: Simple Present and Adverbs of Frequency",
+   "pdf": "warqa/en/g9/t1/01-02.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Listening, Pronunciation and About You",
+   "pdf": "warqa/en/g9/t1/01-03.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Conversation: Exercise Freak and Best Friend",
+   "pdf": "warqa/en/g9/t1/01-04.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Reading: Do College Students Have a Healthy Lifestyle?",
+   "pdf": "warqa/en/g9/t1/01-05.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Writing: A Report on Habits + Writing Corner",
+   "pdf": "warqa/en/g9/t1/01-06.pdf"
+  },
+  {
+   "title": "Unit 1: Lifestyles — Project: Class Survey + All, Both, Neither, None",
+   "pdf": "warqa/en/g9/t1/01-07.pdf"
+  },
+  {
+   "title": "Unit 2: Life Stories — Listen and Discuss: People in the News",
+   "pdf": "warqa/en/g9/t1/02-01.pdf"
+  }
+ ],
+ "g4/t2/science": [
+  {
+   "title": "المعادن والصخور",
+   "pdf": "warqa/g4/t2/science/rocks.pdf"
+  },
+  {
+   "title": "الماء",
+   "pdf": "warqa/g4/t2/science/water.pdf"
+  },
+  {
+   "title": "الأرض والشمس والقمر",
+   "pdf": "warqa/g4/t2/science/earth-sun-moon.pdf"
+  },
+  {
+   "title": "النظام الشمسي",
+   "pdf": "warqa/g4/t2/science/solar-system.pdf"
+  },
+  {
+   "title": "القياس",
+   "pdf": "warqa/g4/t2/science/measurement.pdf"
+  },
+  {
+   "title": "كيف تتغير المادة",
+   "pdf": "warqa/g4/t2/science/changes.pdf"
+  },
+  {
+   "title": "المخاليط",
+   "pdf": "warqa/g4/t2/science/mixtures.pdf"
+  },
+  {
+   "title": "القوى والحركة",
+   "pdf": "warqa/g4/t2/science/forces-motion.pdf"
+  },
+  {
+   "title": "تغيير الحركة",
+   "pdf": "warqa/g4/t2/science/change-motion.pdf"
+  },
+  {
+   "title": "الحرارة",
+   "pdf": "warqa/g4/t2/science/heat.pdf"
+  },
+  {
+   "title": "الكهرباء",
+   "pdf": "warqa/g4/t2/science/electricity.pdf"
+  },
+  {
+   "title": "المغناطيسية",
+   "pdf": "warqa/g4/t2/science/magnetism.pdf"
+  }
+ ],
+ "g5/t2/maths": [
+  {
+   "title": "الفصل 5: العبارات الجبرية والمعادلات",
+   "pdf": "warqa/g5/t2/maths/ch5-expressions.pdf"
+  },
+  {
+   "title": "الفصل 6: الكسور والأعداد الكسرية",
+   "pdf": "warqa/g5/t2/maths/ch6-fractions.pdf"
+  },
+  {
+   "title": "الفصل 7: الإحصاء والاحتمال",
+   "pdf": "warqa/g5/t2/maths/ch7-statistics.pdf"
+  },
+  {
+   "title": "الفصل 8: القواسم والمضاعفات",
+   "pdf": "warqa/g5/t2/maths/ch8-divisors.pdf"
+  }
+ ],
+ "g4/t1/social": [
+  {
+   "title": "أوراق عمل الدراسات الاجتماعية — رابع ابتدائي — الفصل الأول",
+   "pdf": "warqa/g4/t1/social.pdf"
+  }
+ ]
+}
