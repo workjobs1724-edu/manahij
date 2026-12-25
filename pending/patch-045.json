@@ -1,0 +1,18 @@
+{
+ "note": "g1: duplicate option (الصبح=الفجر) replaced with العصر, key stays on المغرب; g1ar typo عودة->عيادة المريض",
+ "files": [
+  {
+   "file": "g1.json",
+   "edits": [
+    {
+     "path": "lessons.#g1isl2_f4_9.exit.0.o.1",
+     "value": "العصر"
+    },
+    {
+     "path": "lessons.#g1ar_06_01.quiz.2.q",
+     "value": "عيادة المريض هي زيارته والاطمئنان عليه."
+    }
+   ]
+  }
+ ]
+}
