@@ -50,7 +50,7 @@ PENDING = ROOT / "pending"
 # lv1-9/g1-9 stores are no longer read by the site, so a patch aimed at them
 # used to look applied while the page kept showing the old content.
 ALLOWED = set()
-ALLOWED_PREFIXES = ("q", "les", "gidx", "keyfix", "rev")
+ALLOWED_PREFIXES = ("q", "les", "gidx", "keyfix", "rev", "scmap")
 # files the site no longer reads, safe to drop from the repo
 DELETE_ALLOWED = {"lv7.json", "lv8.json", "lv9.json"}
 
