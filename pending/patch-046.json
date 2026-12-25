@@ -1,0 +1,186 @@
+{
+ "note": "grade-3 math: flip 44 reversed true/false keys",
+ "files": [
+  {
+   "file": "les108.json",
+   "edits": [
+    {
+     "path": "3.#g3ma2_06_01.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_06_01.quiz.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_02.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_02.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_03.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_03.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_04.guided.1.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_06_04.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_05.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_06_06.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_06_07.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_07_01.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_07_02.guided.1.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_07_02.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_07_05.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_07_05.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_08_01.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_08_02.guided.1.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_08_02.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_08_03.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_08_04.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_08_05.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_08_06.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_08_07.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_08_08.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_09_01.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_09_02.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_09_03.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_09_03.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_09_04.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_09_05.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_09_05.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_09_06.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_10_01.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_10_02.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_10_03.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_10_04.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_10_05.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_10_06.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_11_01.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "3.#g3ma2_11_02.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_11_03.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_11_04.guided.2.a",
+     "value": 1
+    },
+    {
+     "path": "3.#g3ma2_11_05.guided.2.a",
+     "value": 0
+    }
+   ]
+  }
+ ]
+}
