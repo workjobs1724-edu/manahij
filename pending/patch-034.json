@@ -1,0 +1,14 @@
+{
+ "note": "g5math_07_02 guided[0]: question missing 'شجرتي' (key 12 stays)",
+ "files": [
+  {
+   "file": "les67.json",
+   "edits": [
+    {
+     "path": "5.#g5math_07_02.guided.0.q",
+     "value": "في مزرعة ٣ أشجار تفاح مقابل كل شجرتي برتقال، والمجموع ٢٠ شجرة. أشجار التفاح:"
+    }
+   ]
+  }
+ ]
+}
