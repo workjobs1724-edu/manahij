@@ -1,0 +1,479 @@
+{
+ "note": "g8en: 59 reversed exit[2] keys + g8en_13_06 slash options + 3 wording fixes",
+ "files": [
+  {
+   "file": "les10.json",
+   "edits": [
+    {
+     "path": "8.#g8en_10_03.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_10_05.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_10_07.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_11_01.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_11_04.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_13_07.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_15_05.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_06.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_exp_01.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_12_02.exit.2.a",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "file": "les17.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les19.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_05.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les22.json",
+   "edits": [
+    {
+     "path": "8.#g8en_10_04.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_13_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les23.json",
+   "edits": [
+    {
+     "path": "8.#g8en_09_01.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les24.json",
+   "edits": [
+    {
+     "path": "8.#g8en_09_06.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les26.json",
+   "edits": [
+    {
+     "path": "8.#g8en_exp3_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les27.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les28.json",
+   "edits": [
+    {
+     "path": "8.#g8en_13_06.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_13_06.guided.0.o.1",
+     "value": "cold"
+    },
+    {
+     "path": "8.#g8en_13_06.guided.1.o.2",
+     "value": "sleepy"
+    },
+    {
+     "path": "8.#g8en_13_06.guided.2.o.1",
+     "value": "bored"
+    },
+    {
+     "path": "8.#g8en_13_06.guided.3.o.2",
+     "value": "miserable"
+    },
+    {
+     "path": "8.#g8en_13_06.quiz.0.o.3",
+     "value": "harsh"
+    },
+    {
+     "path": "8.#g8en_13_06.quiz.1.o.3",
+     "value": "energetic"
+    },
+    {
+     "path": "8.#g8en_13_06.quiz.2.o.2",
+     "value": "pleasant"
+    },
+    {
+     "path": "8.#g8en_13_06.quiz.3.o.3",
+     "value": "dreary"
+    },
+    {
+     "path": "8.#g8en_13_06.quiz.4.q",
+     "value": "It's hot in here. Can we turn on the air ____?"
+    }
+   ]
+  },
+  {
+   "file": "les30.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les46.json",
+   "edits": [
+    {
+     "path": "8.#g8en_12_07.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_09_02.exit.2.a",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "8.#g8en_13_01.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_13_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les51.json",
+   "edits": [
+    {
+     "path": "8.#g8en_12_01.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les52.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_03.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_exp_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les53.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_01.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les54.json",
+   "edits": [
+    {
+     "path": "8.#g8en_09_03.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_01.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les57.json",
+   "edits": [
+    {
+     "path": "8.#g8en_16_05.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les58.json",
+   "edits": [
+    {
+     "path": "8.#g8en_10_01.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les59.json",
+   "edits": [
+    {
+     "path": "8.#g8en_16_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les61.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_03.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les62.json",
+   "edits": [
+    {
+     "path": "8.#g8en_11_06.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_14_06.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les64.json",
+   "edits": [
+    {
+     "path": "8.#g8en_12_05.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_03.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les65.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_06.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les67.json",
+   "edits": [
+    {
+     "path": "8.#g8en_10_06.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_12_03.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_07.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_exp3_03.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les68.json",
+   "edits": [
+    {
+     "path": "8.#g8en_12_06.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les71.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_04.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_11_02.exit.2.a",
+     "value": 1
+    },
+    {
+     "path": "8.#g8en_05_07.guided.2.q",
+     "value": "There were too many sandwiches, but not enough ____."
+    }
+   ]
+  },
+  {
+   "file": "les72.json",
+   "edits": [
+    {
+     "path": "8.#g8en_exp3_01.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les74.json",
+   "edits": [
+    {
+     "path": "8.#g8en_14_07.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les77.json",
+   "edits": [
+    {
+     "path": "8.#g8en_15_07.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les79.json",
+   "edits": [
+    {
+     "path": "8.#g8en_11_07.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_exp3_02.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les80.json",
+   "edits": [
+    {
+     "path": "8.#g8en_12_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les85.json",
+   "edits": [
+    {
+     "path": "8.#g8en_13_05.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les87.json",
+   "edits": [
+    {
+     "path": "8.#g8en_16_exp_04.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les88.json",
+   "edits": [
+    {
+     "path": "8.#g8en_16_01.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_exp_03.exit.2.a",
+     "value": 0
+    },
+    {
+     "path": "8.#g8en_16_01.guided.0.q",
+     "value": "Has John ever flown in a small plane?"
+    }
+   ]
+  },
+  {
+   "file": "les90.json",
+   "edits": [
+    {
+     "path": "8.#g8en_11_03.exit.2.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "8.#g8en_13_03.exit.2.a",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "file": "les21.json",
+   "edits": [
+    {
+     "path": "8.#g8en_08_07.guided.2.q",
+     "value": "Mr. Parker told my classmates and me to put on our jackets. Replace my classmates and me: Mr. Parker told ____."
+    }
+   ]
+  }
+ ]
+}
