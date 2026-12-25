@@ -1,0 +1,10 @@
+{
+ "note": "gidx6: the review lesson row was left at g6ds_99_01 by the earlier rename while les210 kept g6ds_rv_01 - restore the row id so the lesson opens",
+ "file": "gidx6.json",
+ "edits": [
+  {
+   "path": "lessons.308.0",
+   "value": "g6ds_rv_01"
+  }
+ ]
+}
