@@ -11,7 +11,7 @@
 })();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
-var V='17a',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
+var V='19a',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
 function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null}catch(e){return null}}
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
