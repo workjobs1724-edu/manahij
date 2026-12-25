@@ -1,4 +1,4 @@
-/* code19: PPTX builder for the lesson Presentation tab (PptxGenJS, vendored) */
+/* code19: PPTX builder for the lesson Presentation tab (PptxGenJS, vendored) 
    Classroom-readable: title >=32pt, body >=20pt, all RTL right-aligned, supervisor name on every slide. */
 (function(){
   var SUP='المشرف الأكاديمي محمد مصباح';
