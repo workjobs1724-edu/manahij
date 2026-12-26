@@ -1,0 +1,782 @@
+{
+ "note": "english lessons: translate answer_key to English (135 minus the 17 circular ones) + unify lvl to easy/medium/hard and move the stray wh hint out of lvl",
+ "files": [
+  {
+   "file": "les12.json",
+   "edits": [
+    {
+     "path": "1.#g1en_29.guided.0.answer_key",
+     "value": "Do you have a pet?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_29.exit.1.answer_key",
+     "value": "I have a turtle",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les34.json",
+   "edits": [
+    {
+     "path": "4.#g4eng_01.guided.0.answer_key",
+     "value": "cousin",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4eng_01.quiz.4.answer_key",
+     "value": "aunt",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4eng_04.quiz.4.answer_key",
+     "value": "sweeps the floor",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_21.exit.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "1.#g1en_21.exit.1.lvl",
+     "value": "easy"
+    }
+   ]
+  },
+  {
+   "file": "les35.json",
+   "edits": [
+    {
+     "path": "2.#g2eng_01.guided.0.answer_key",
+     "value": "well done",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_01.guided.1.answer_key",
+     "value": "make pairs",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_01.quiz.3.answer_key",
+     "value": "good idea",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_01.quiz.4.answer_key",
+     "value": "watch me",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_02.guided.1.answer_key",
+     "value": "third",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_02.guided.2.answer_key",
+     "value": "tenth",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_02.quiz.4.answer_key",
+     "value": "tenth",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_03.guided.0.answer_key",
+     "value": "hungry",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_03.guided.1.answer_key",
+     "value": "thirsty",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_03.guided.2.answer_key",
+     "value": "afraid",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_03.quiz.4.answer_key",
+     "value": "hungry",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_04.quiz.4.answer_key",
+     "value": "It's mine",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_05.guided.0.answer_key",
+     "value": "sweater",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_05.guided.1.answer_key",
+     "value": "shoe",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_05.guided.2.answer_key",
+     "value": "jacket",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_05.quiz.4.answer_key",
+     "value": "shoe",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_06.guided.2.answer_key",
+     "value": "What are you doing?",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_06.quiz.4.answer_key",
+     "value": "Can I speak to Joe?",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_08.guided.0.answer_key",
+     "value": "beautiful",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_08.guided.1.answer_key",
+     "value": "ugly",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_08.guided.2.answer_key",
+     "value": "long",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_08.quiz.4.answer_key",
+     "value": "long",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_10.guided.2.answer_key",
+     "value": "Let's go to school",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_10.quiz.4.answer_key",
+     "value": "good afternoon",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_12.guided.0.answer_key",
+     "value": "sour",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_12.guided.1.answer_key",
+     "value": "salty",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_12.quiz.4.answer_key",
+     "value": "salty",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_13.quiz.4.answer_key",
+     "value": "whose",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_14.quiz.4.answer_key",
+     "value": "picture",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_15.quiz.4.answer_key",
+     "value": "shows",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_13.guided.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.guided.1.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.guided.2.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.1.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.2.lvl",
+     "value": "medium"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.3.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.4.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.5.hint",
+     "value": "تبدأ بـ wh",
+     "upsert": true
+    },
+    {
+     "path": "2.#g2eng_13.quiz.5.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.exit.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "2.#g2eng_13.exit.1.lvl",
+     "value": "easy"
+    }
+   ]
+  },
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_01.guided.1.answer_key",
+     "value": "Put your bags aside",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_01.quiz.4.answer_key",
+     "value": "Put your bags aside",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_02.guided.2.answer_key",
+     "value": "hello",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_06.guided.0.answer_key",
+     "value": "nose",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_06.guided.1.answer_key",
+     "value": "ears",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_06.guided.2.answer_key",
+     "value": "knees",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_07.guided.0.answer_key",
+     "value": "please stand up",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_07.guided.1.answer_key",
+     "value": "please sit down",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_09.quiz.4.answer_key",
+     "value": "This is my sister",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_09.exit.0.answer_key",
+     "value": "friend",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_11.quiz.3.answer_key",
+     "value": "sister",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_12.quiz.3.answer_key",
+     "value": "duck",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_12.quiz.4.answer_key",
+     "value": "apple",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_13.quiz.4.answer_key",
+     "value": "How old are you?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_14.guided.0.answer_key",
+     "value": "5",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_14.guided.1.answer_key",
+     "value": "10",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_14.guided.2.answer_key",
+     "value": "7",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_14.quiz.4.answer_key",
+     "value": "7",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_15.guided.0.answer_key",
+     "value": "circle",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_15.guided.1.answer_key",
+     "value": "triangle",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_15.guided.2.answer_key",
+     "value": "star",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_15.quiz.4.answer_key",
+     "value": "circle",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_15.exit.1.answer_key",
+     "value": "diamond",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_16.quiz.3.answer_key",
+     "value": "goat",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_16.quiz.4.answer_key",
+     "value": "hat",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_18.quiz.4.answer_key",
+     "value": "They are ten years old",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_20.quiz.3.answer_key",
+     "value": "umbrella",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_20.quiz.4.answer_key",
+     "value": "lion",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les49.json",
+   "edits": [
+    {
+     "path": "1.#g1en_33.exit.0.lvl",
+     "value": "medium"
+    },
+    {
+     "path": "1.#g1en_33.exit.1.lvl",
+     "value": "easy"
+    }
+   ]
+  },
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "1.#g1en_39.guided.0.answer_key",
+     "value": "Are you hungry?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_39.quiz.3.answer_key",
+     "value": "No, I'm not",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "1.#g1en_37.guided.0.answer_key",
+     "value": "Are you happy?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_37.guided.1.answer_key",
+     "value": "What's the matter?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_37.exit.0.answer_key",
+     "value": "my friend is hungry",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "1.#g1en_22.exit.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "1.#g1en_24.exit.0.lvl",
+     "value": "medium"
+    },
+    {
+     "path": "1.#g1en_25.exit.0.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "1.#g1en_25.exit.1.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "1.#g1en_31.exit.1.lvl",
+     "value": "easy"
+    }
+   ]
+  },
+  {
+   "file": "les73.json",
+   "edits": [
+    {
+     "path": "1.#g1en_36.exit.0.lvl",
+     "value": "medium"
+    }
+   ]
+  },
+  {
+   "file": "les76.json",
+   "edits": [
+    {
+     "path": "1.#g1en_26.guided.0.answer_key",
+     "value": "apple",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_26.guided.1.answer_key",
+     "value": "soup",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_26.guided.2.answer_key",
+     "value": "sandwich",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_26.quiz.3.answer_key",
+     "value": "salad",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_26.exit.0.answer_key",
+     "value": "orange",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les77.json",
+   "edits": [
+    {
+     "path": "1.#g1en_27.exit.1.lvl",
+     "value": "easy"
+    },
+    {
+     "path": "1.#g1en_28.exit.0.lvl",
+     "value": "medium"
+    }
+   ]
+  },
+  {
+   "file": "les80.json",
+   "edits": [
+    {
+     "path": "1.#g1en_34.guided.0.answer_key",
+     "value": "sunny",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_34.guided.1.answer_key",
+     "value": "rainy",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_34.guided.2.answer_key",
+     "value": "windy",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_34.exit.0.answer_key",
+     "value": "weather",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les90.json",
+   "edits": [
+    {
+     "path": "5.#g5en1_02_01.guided.1.answer_key",
+     "value": "basement",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_02_01.quiz.0.answer_key",
+     "value": "fridge",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_02_01.exit.0.answer_key",
+     "value": "gate",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_02_02.exit.0.answer_key",
+     "value": "pillow",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_03_01.guided.1.answer_key",
+     "value": "pilot",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_03_01.exit.0.answer_key",
+     "value": "engineer",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_03_02.guided.1.answer_key",
+     "value": "factory",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_04_01.exit.0.answer_key",
+     "value": "snack",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_04_02.guided.1.answer_key",
+     "value": "moves",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_04_02.quiz.0.answer_key",
+     "value": "pours",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en1_04_02.exit.0.answer_key",
+     "value": "tastes",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_05_01.guided.1.answer_key",
+     "value": "documentary",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_05_01.quiz.0.answer_key",
+     "value": "musical",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_05_02.quiz.0.answer_key",
+     "value": "whispers",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_06_01.guided.1.answer_key",
+     "value": "helmet",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_06_01.exit.0.answer_key",
+     "value": "tent",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_06_02.guided.1.answer_key",
+     "value": "campfire",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_06_02.exit.0.answer_key",
+     "value": "flashlight",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_07_01.guided.1.answer_key",
+     "value": "passport",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_08_01.guided.1.answer_key",
+     "value": "necklace",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_08_01.quiz.0.answer_key",
+     "value": "belt",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_09_01.quiz.0.answer_key",
+     "value": "flashlight",
+     "upsert": true
+    },
+    {
+     "path": "5.#g5en2_09_01.exit.0.answer_key",
+     "value": "backpack",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_23.guided.0.answer_key",
+     "value": "turn around",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_23.guided.1.answer_key",
+     "value": "touch the ground",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_23.guided.2.answer_key",
+     "value": "show your shoe",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_38.guided.0.answer_key",
+     "value": "happy",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_38.guided.1.answer_key",
+     "value": "sleepy",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_38.guided.2.answer_key",
+     "value": "trousers",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_38.exit.0.answer_key",
+     "value": "afraid",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les97.json",
+   "edits": [
+    {
+     "path": "4.#g4en2_05_01.guided.1.answer_key",
+     "value": "lake",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_05_01.quiz.0.answer_key",
+     "value": "island",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_05_01.quiz.7.answer_key",
+     "value": "waterfall",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_06_01.guided.1.answer_key",
+     "value": "stomach ache",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_06_01.quiz.0.answer_key",
+     "value": "headache",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_06_01.exit.0.answer_key",
+     "value": "X-ray",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_06_02.guided.1.answer_key",
+     "value": "plaster",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_07_01.guided.1.answer_key",
+     "value": "kangaroo",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_07_01.quiz.0.answer_key",
+     "value": "polar bear",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_07_01.exit.0.answer_key",
+     "value": "panda",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_08_01.guided.1.answer_key",
+     "value": "rainbow",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_09_01.quiz.0.answer_key",
+     "value": "hill",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_09_01.quiz.7.answer_key",
+     "value": "wet clothes",
+     "upsert": true
+    },
+    {
+     "path": "4.#g4en2_09_01.exit.0.answer_key",
+     "value": "draws",
+     "upsert": true
+    }
+   ]
+  }
+ ]
+}
