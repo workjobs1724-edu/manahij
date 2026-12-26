@@ -1,0 +1,59 @@
+{
+ "note": "fix broken exit questions in g1en_27/g1en_31 (single-letter options), give them fitting hints and answer keys, and set lvl to easy",
+ "files": [
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "1.#g1en_31.exit.0.o",
+     "value": [
+      "What do you eat?",
+      "Yes, you!",
+      "Not me!",
+      "Paco the parrot"
+     ]
+    },
+    {
+     "path": "1.#g1en_31.exit.0.answer_key",
+     "value": "What do you eat?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_31.exit.0.hint",
+     "value": "Paco asks the parrot about food."
+    },
+    {
+     "path": "1.#g1en_31.exit.0.lvl",
+     "value": "easy"
+    }
+   ]
+  },
+  {
+   "file": "les77.json",
+   "edits": [
+    {
+     "path": "1.#g1en_27.exit.0.o",
+     "value": [
+      "Who took the cookie?",
+      "Not me!",
+      "Yes, you!",
+      "The cookie jar"
+     ]
+    },
+    {
+     "path": "1.#g1en_27.exit.0.answer_key",
+     "value": "Who took the cookie?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_27.exit.0.hint",
+     "value": "The chant asks a question that starts with Who."
+    },
+    {
+     "path": "1.#g1en_27.exit.0.lvl",
+     "value": "easy"
+    }
+   ]
+  }
+ ]
+}
