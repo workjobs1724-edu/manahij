@@ -268,3 +268,31 @@
     window.render=function(){ var r=o.apply(this,arguments); pdfBtn(); return r; };
   }
 })();
+
+/* code19d: the lesson slide card builds an <h2> but fills it from h only, so slides
+   that keep their heading in title (table/steps/b) render with no heading at all.
+   Fill the empty <h2> from the slide's title, keeping the card untouched otherwise. */
+(function(){
+  function slideTitle(){
+    try{
+      if(typeof st==='undefined'||!st||st.tab!=='learn'||!st.l) return;
+      var h2=document.querySelector('#body .slide h2');
+      if(!h2) return;
+      var sl=(st.l.slides||[])[st.i]||{};
+      var t=String(sl.title||sl.h||'').replace(/\s+/g,' ').trim();
+      if(!t) return;
+      if(h2.textContent.replace(/\s+/g,' ').trim()===t) return;
+      h2.textContent=t;
+      h2.style.color=(st.l.accent||'#0b6b4d');
+      h2.style.textAlign='right';
+      h2.style.fontSize='19px';
+      h2.style.margin='2px 0 12px';
+      h2.style.fontWeight='800';
+    }catch(e){}
+  }
+  window.__slideTitle=slideTitle;
+  var o=window.render;
+  if(typeof o==='function'){
+    window.render=function(){ var r=o.apply(this,arguments); slideTitle(); return r; };
+  }
+})();
