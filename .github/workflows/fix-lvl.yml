@@ -7,11 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       write:
-        description: "write the changes (otherwise it is a dry run)"
-        type: choice
-        options:
-          - "no"
-          - "yes"
+        description: 'type yes to write the changes; anything else is a dry run'
+        required: false
         default: "no"
 
 permissions:
