@@ -211,3 +211,37 @@
   }
   window.__stripEmptyTabs=strip;
 })();
+
+/* code19c: optional PDF button on a lesson page. Shows only when the index row
+   carries a pdf value (9th column); rows without it behave exactly as before. */
+(function(){
+  function okUrl(u){
+    u=String(u||'').trim();
+    if(!u) return '';
+    if(/^https?:\/\//i.test(u)||u.charAt(0)==='/') return u;
+    if(/^[A-Za-z0-9_][A-Za-z0-9_.\/-]*$/.test(u)) return u;
+    return '';
+  }
+  function pdfBtn(){
+    try{
+      var bar=document.querySelector('.tabs');
+      if(!bar) return;
+      var old=document.getElementById('pdfBtn');
+      if(old&&old.parentNode) old.parentNode.removeChild(old);
+      if(typeof st==='undefined'||!st||!st.l) return;
+      var url=okUrl(st.l.pdf);
+      if(!url) return;
+      var a=document.createElement('a');
+      a.id='pdfBtn'; a.href=url; a.target='_blank'; a.rel='noopener';
+      a.textContent='\u{1F4C4} \u0641\u062A\u062D \u0627\u0644\u0640PDF';
+      a.textContent='\u{1F4C4} '+((st.l.lang==='en')?'Open the PDF':'\u0641\u062a\u062d \u0627\u0644\u0640PDF');
+      a.style.cssText='display:inline-block;margin:12px 0 0;padding:9px 18px;border-radius:12px;background:#0b6b4d;color:#fff;font-weight:800;text-decoration:none;font-size:14px';
+      bar.parentNode.insertBefore(a, bar.nextSibling);
+    }catch(e){}
+  }
+  window.__pdfBtn=pdfBtn;
+  var o=window.render;
+  if(typeof o==='function'){
+    window.render=function(){ var r=o.apply(this,arguments); pdfBtn(); return r; };
+  }
+})();
