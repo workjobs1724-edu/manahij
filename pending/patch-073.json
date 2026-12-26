@@ -1,0 +1,361 @@
+{
+ "note": "g1 English: translate the remaining option sets (12 lessons: g1en_02/07/09/11/12/13/16/18/20/23/29/39) - 84 positions",
+ "files": [
+  {
+   "file": "les12.json",
+   "edits": [
+    {
+     "path": "1.#g1en_29.guided.0.o.0",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_29.guided.0.o.1",
+     "value": "Do you have a pet?"
+    },
+    {
+     "path": "1.#g1en_29.guided.0.o.2",
+     "value": "I have a turtle"
+    },
+    {
+     "path": "1.#g1en_29.guided.0.o.3",
+     "value": "no"
+    },
+    {
+     "path": "1.#g1en_29.exit.1.o.0",
+     "value": "I have a turtle"
+    },
+    {
+     "path": "1.#g1en_29.exit.1.o.1",
+     "value": "Do you have a pet?"
+    },
+    {
+     "path": "1.#g1en_29.exit.1.o.2",
+     "value": "no"
+    },
+    {
+     "path": "1.#g1en_29.exit.1.o.3",
+     "value": "pet"
+    }
+   ]
+  },
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_16.quiz.3.o.0",
+     "value": "hat"
+    },
+    {
+     "path": "1.#g1en_16.quiz.3.o.1",
+     "value": "ink"
+    },
+    {
+     "path": "1.#g1en_16.quiz.3.o.2",
+     "value": "jet"
+    },
+    {
+     "path": "1.#g1en_16.quiz.3.o.3",
+     "value": "goat"
+    },
+    {
+     "path": "1.#g1en_16.quiz.4.o.0",
+     "value": "goat"
+    },
+    {
+     "path": "1.#g1en_16.quiz.4.o.1",
+     "value": "jet"
+    },
+    {
+     "path": "1.#g1en_16.quiz.4.o.2",
+     "value": "hat"
+    },
+    {
+     "path": "1.#g1en_16.quiz.4.o.3",
+     "value": "fish"
+    },
+    {
+     "path": "1.#g1en_20.quiz.3.o.0",
+     "value": "umbrella"
+    },
+    {
+     "path": "1.#g1en_20.quiz.3.o.1",
+     "value": "nest"
+    },
+    {
+     "path": "1.#g1en_20.quiz.3.o.2",
+     "value": "monkey"
+    },
+    {
+     "path": "1.#g1en_20.quiz.3.o.3",
+     "value": "sun"
+    },
+    {
+     "path": "1.#g1en_20.quiz.4.o.0",
+     "value": "umbrella"
+    },
+    {
+     "path": "1.#g1en_20.quiz.4.o.1",
+     "value": "sun"
+    },
+    {
+     "path": "1.#g1en_20.quiz.4.o.2",
+     "value": "vase"
+    },
+    {
+     "path": "1.#g1en_20.quiz.4.o.3",
+     "value": "lion"
+    },
+    {
+     "path": "1.#g1en_12.quiz.3.o.0",
+     "value": "cow"
+    },
+    {
+     "path": "1.#g1en_12.quiz.3.o.1",
+     "value": "apple"
+    },
+    {
+     "path": "1.#g1en_12.quiz.3.o.2",
+     "value": "egg"
+    },
+    {
+     "path": "1.#g1en_12.quiz.3.o.3",
+     "value": "duck"
+    },
+    {
+     "path": "1.#g1en_12.quiz.4.o.0",
+     "value": "bear"
+    },
+    {
+     "path": "1.#g1en_12.quiz.4.o.1",
+     "value": "egg"
+    },
+    {
+     "path": "1.#g1en_12.quiz.4.o.2",
+     "value": "duck"
+    },
+    {
+     "path": "1.#g1en_12.quiz.4.o.3",
+     "value": "apple"
+    },
+    {
+     "path": "1.#g1en_07.guided.0.o.0",
+     "value": "Stand up, please"
+    },
+    {
+     "path": "1.#g1en_07.guided.0.o.1",
+     "value": "Make a circle"
+    },
+    {
+     "path": "1.#g1en_07.guided.0.o.2",
+     "value": "Sit down, please"
+    },
+    {
+     "path": "1.#g1en_07.guided.0.o.3",
+     "value": "Go back to your seat"
+    },
+    {
+     "path": "1.#g1en_07.guided.1.o.0",
+     "value": "Make a line"
+    },
+    {
+     "path": "1.#g1en_07.guided.1.o.1",
+     "value": "Sit down, please"
+    },
+    {
+     "path": "1.#g1en_07.guided.1.o.2",
+     "value": "Go back to your seat"
+    },
+    {
+     "path": "1.#g1en_07.guided.1.o.3",
+     "value": "Come to the front"
+    },
+    {
+     "path": "1.#g1en_09.quiz.4.o.0",
+     "value": "friend"
+    },
+    {
+     "path": "1.#g1en_09.quiz.4.o.1",
+     "value": "Nice to meet you, too"
+    },
+    {
+     "path": "1.#g1en_09.quiz.4.o.2",
+     "value": "This is my sister"
+    },
+    {
+     "path": "1.#g1en_09.quiz.4.o.3",
+     "value": "Nice to meet you"
+    },
+    {
+     "path": "1.#g1en_09.exit.0.o.0",
+     "value": "Nice to meet you"
+    },
+    {
+     "path": "1.#g1en_09.exit.0.o.1",
+     "value": "friend"
+    },
+    {
+     "path": "1.#g1en_09.exit.0.o.2",
+     "value": "This is my brother"
+    },
+    {
+     "path": "1.#g1en_09.exit.0.o.3",
+     "value": "This is my sister"
+    },
+    {
+     "path": "1.#g1en_11.quiz.3.o.0",
+     "value": "sister"
+    },
+    {
+     "path": "1.#g1en_11.quiz.3.o.1",
+     "value": "brother"
+    },
+    {
+     "path": "1.#g1en_11.quiz.3.o.2",
+     "value": "grandmother"
+    },
+    {
+     "path": "1.#g1en_11.quiz.3.o.3",
+     "value": "grandfather"
+    },
+    {
+     "path": "1.#g1en_13.quiz.4.o.0",
+     "value": "I am six"
+    },
+    {
+     "path": "1.#g1en_13.quiz.4.o.1",
+     "value": "I am seven"
+    },
+    {
+     "path": "1.#g1en_13.quiz.4.o.2",
+     "value": "How old are you?"
+    },
+    {
+     "path": "1.#g1en_13.quiz.4.o.3",
+     "value": "short form"
+    },
+    {
+     "path": "1.#g1en_02.guided.2.o.0",
+     "value": "What's your name?"
+    },
+    {
+     "path": "1.#g1en_02.guided.2.o.1",
+     "value": "My name is ..."
+    },
+    {
+     "path": "1.#g1en_02.guided.2.o.2",
+     "value": "Hi"
+    },
+    {
+     "path": "1.#g1en_02.guided.2.o.3",
+     "value": "Hello"
+    },
+    {
+     "path": "1.#g1en_18.quiz.4.o.0",
+     "value": "How old is she?"
+    },
+    {
+     "path": "1.#g1en_18.quiz.4.o.1",
+     "value": "How old is he?"
+    },
+    {
+     "path": "1.#g1en_18.quiz.4.o.2",
+     "value": "We are ten"
+    },
+    {
+     "path": "1.#g1en_18.quiz.4.o.3",
+     "value": "They are ten"
+    }
+   ]
+  },
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "1.#g1en_39.guided.0.o.0",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_39.guided.0.o.1",
+     "value": "Are you hungry?"
+    },
+    {
+     "path": "1.#g1en_39.guided.0.o.2",
+     "value": "thirsty"
+    },
+    {
+     "path": "1.#g1en_39.guided.0.o.3",
+     "value": "No, I'm not"
+    },
+    {
+     "path": "1.#g1en_39.quiz.3.o.0",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_39.quiz.3.o.1",
+     "value": "Are you hungry?"
+    },
+    {
+     "path": "1.#g1en_39.quiz.3.o.2",
+     "value": "thirsty"
+    },
+    {
+     "path": "1.#g1en_39.quiz.3.o.3",
+     "value": "No, I'm not"
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_23.guided.0.o.0",
+     "value": "Touch the floor"
+    },
+    {
+     "path": "1.#g1en_23.guided.0.o.1",
+     "value": "Show your shoe"
+    },
+    {
+     "path": "1.#g1en_23.guided.0.o.2",
+     "value": "Turn around"
+    },
+    {
+     "path": "1.#g1en_23.guided.0.o.3",
+     "value": "You're out"
+    },
+    {
+     "path": "1.#g1en_23.guided.1.o.0",
+     "value": "Turn around"
+    },
+    {
+     "path": "1.#g1en_23.guided.1.o.1",
+     "value": "Touch the floor"
+    },
+    {
+     "path": "1.#g1en_23.guided.1.o.2",
+     "value": "You're out"
+    },
+    {
+     "path": "1.#g1en_23.guided.1.o.3",
+     "value": "Show your shoe"
+    },
+    {
+     "path": "1.#g1en_23.guided.2.o.0",
+     "value": "Show your shoe"
+    },
+    {
+     "path": "1.#g1en_23.guided.2.o.1",
+     "value": "Touch the floor"
+    },
+    {
+     "path": "1.#g1en_23.guided.2.o.2",
+     "value": "You're out"
+    },
+    {
+     "path": "1.#g1en_23.guided.2.o.3",
+     "value": "Turn around"
+    }
+   ]
+  }
+ ]
+}
