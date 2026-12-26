@@ -16,7 +16,7 @@ function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
 function file(f){if(MEM[f])return Promise.resolve(MEM[f]);var c=ls(f);if(c){MEM[f]=c;return Promise.resolve(c)}return jget(f+'?v='+V).then(function(o){MEM[f]=o;lss(f,o);return o})}
-function stub(r){return {id:r[0],file:r[1],title:r[2],subject:r[3],unit:r[4],term:(r[5]===1||r[5]===2)?r[5]:undefined,lang:r[6]||'ar',slides:[{img:r[7]||''}]}}
+function stub(r){return {id:r[0],file:r[1],title:r[2],subject:r[3],unit:r[4],term:(r[5]===1||r[5]===2)?r[5]:undefined,lang:r[6]||'ar',pdf:r[8]||'',slides:[{img:r[7]||''}]}}
 window.__mh13=file;
 window.gswitch=function(ev,g){
   if(ev&&ev.preventDefault)ev.preventDefault();
