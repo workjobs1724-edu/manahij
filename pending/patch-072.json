@@ -1,0 +1,111 @@
+{
+ "note": "g1 English: translate options for g1en_06 (body parts) and g1en_37 (feelings questions) - 24 positions",
+ "files": [
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_06.guided.0.o.0",
+     "value": "head"
+    },
+    {
+     "path": "1.#g1en_06.guided.0.o.1",
+     "value": "mouth"
+    },
+    {
+     "path": "1.#g1en_06.guided.0.o.2",
+     "value": "eyes"
+    },
+    {
+     "path": "1.#g1en_06.guided.0.o.3",
+     "value": "nose"
+    },
+    {
+     "path": "1.#g1en_06.guided.1.o.0",
+     "value": "shoulders"
+    },
+    {
+     "path": "1.#g1en_06.guided.1.o.1",
+     "value": "ears"
+    },
+    {
+     "path": "1.#g1en_06.guided.1.o.2",
+     "value": "toes"
+    },
+    {
+     "path": "1.#g1en_06.guided.1.o.3",
+     "value": "knees"
+    },
+    {
+     "path": "1.#g1en_06.guided.2.o.0",
+     "value": "knees"
+    },
+    {
+     "path": "1.#g1en_06.guided.2.o.1",
+     "value": "ears"
+    },
+    {
+     "path": "1.#g1en_06.guided.2.o.2",
+     "value": "head"
+    },
+    {
+     "path": "1.#g1en_06.guided.2.o.3",
+     "value": "nose"
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "1.#g1en_37.guided.0.o.0",
+     "value": "Are you happy?"
+    },
+    {
+     "path": "1.#g1en_37.guided.0.o.1",
+     "value": "My friend is hungry"
+    },
+    {
+     "path": "1.#g1en_37.guided.0.o.2",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_37.guided.0.o.3",
+     "value": "I am thirsty"
+    },
+    {
+     "path": "1.#g1en_37.guided.1.o.0",
+     "value": "What's the matter?"
+    },
+    {
+     "path": "1.#g1en_37.guided.1.o.1",
+     "value": "Are you happy?"
+    },
+    {
+     "path": "1.#g1en_37.guided.1.o.2",
+     "value": "My friend is hungry"
+    },
+    {
+     "path": "1.#g1en_37.guided.1.o.3",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_37.exit.0.o.0",
+     "value": "What's the matter?"
+    },
+    {
+     "path": "1.#g1en_37.exit.0.o.1",
+     "value": "My friend is hungry"
+    },
+    {
+     "path": "1.#g1en_37.exit.0.o.2",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_37.exit.0.o.3",
+     "value": "I am thirsty"
+    }
+   ]
+  }
+ ]
+}
