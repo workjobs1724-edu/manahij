@@ -212,8 +212,10 @@
   window.__stripEmptyTabs=strip;
 })();
 
-/* code19c: optional PDF button on a lesson page. Shows only when the index row
-   carries a pdf value (9th column); rows without it behave exactly as before. */
+/* code19c: optional PDF button on a lesson page. The index row may carry a 9th
+   value (the pdf path); rows without it behave exactly as before. The full lesson
+   object replaces the index stub on load, so the pdf is looked up in the grade
+   index (already cached by code14) when the lesson object has none. */
 (function(){
   function okUrl(u){
     u=String(u||'').trim();
@@ -222,21 +224,42 @@
     if(/^[A-Za-z0-9_][A-Za-z0-9_.\/-]*$/.test(u)) return u;
     return '';
   }
-  function pdfBtn(){
+  function place(url){
     try{
       var bar=document.querySelector('.tabs');
       if(!bar) return;
       var old=document.getElementById('pdfBtn');
       if(old&&old.parentNode) old.parentNode.removeChild(old);
-      if(typeof st==='undefined'||!st||!st.l) return;
-      var url=okUrl(st.l.pdf);
+      url=okUrl(url);
       if(!url) return;
+      if(typeof st==='undefined'||!st||!st.l) return;
       var a=document.createElement('a');
       a.id='pdfBtn'; a.href=url; a.target='_blank'; a.rel='noopener';
-      a.textContent='\u{1F4C4} \u0641\u062A\u062D \u0627\u0644\u0640PDF';
-      a.textContent='\u{1F4C4} '+((st.l.lang==='en')?'Open the PDF':'\u0641\u062a\u062d \u0627\u0644\u0640PDF');
+      a.textContent=(st.l.lang==='en')?'\u{1F4C4} Open the PDF':'\u{1F4C4} \u0641\u062A\u062D \u0627\u0644\u0640PDF';
       a.style.cssText='display:inline-block;margin:12px 0 0;padding:9px 18px;border-radius:12px;background:#0b6b4d;color:#fff;font-weight:800;text-decoration:none;font-size:14px';
       bar.parentNode.insertBefore(a, bar.nextSibling);
+    }catch(e){}
+  }
+  function lookup(cb){
+    try{
+      var g=(typeof D!=='undefined'&&D&&D.g)?D.g:null;
+      if(!g||typeof window.__mh13!=='function') return cb('');
+      var want=(typeof st!=='undefined'&&st&&st.l)?st.l.id:'';
+      if(!want) return cb('');
+      window.__mh13('gidx'+g+'.json').then(function(o){
+        var rows=(o&&o.lessons)||[];
+        for(var i=0;i<rows.length;i++){ if(rows[i]&&rows[i][0]===want){ return cb(rows[i][8]||''); } }
+        cb('');
+      }).catch(function(){ cb(''); });
+    }catch(e){ cb(''); }
+  }
+  function pdfBtn(){
+    try{
+      if(typeof st==='undefined'||!st||!st.l) { var b0=document.getElementById('pdfBtn'); if(b0&&b0.parentNode) b0.parentNode.removeChild(b0); return; }
+      var direct=okUrl(st.l.pdf);
+      if(direct){ place(direct); return; }
+      var id=st.l.id;
+      lookup(function(u){ if(u && typeof st!=='undefined' && st && st.l && st.l.id===id) place(u); });
     }catch(e){}
   }
   window.__pdfBtn=pdfBtn;
