@@ -1,0 +1,188 @@
+{
+ "note": "g1 English: translate slide cells and lines for g1en_06, g1en_37, g1en_38 - 42 positions",
+ "files": [
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_06.slides.1.rows.0.1",
+     "value": "head"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.1.1",
+     "value": "shoulders"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.2.1",
+     "value": "knees"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.3.1",
+     "value": "toes"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.4.1",
+     "value": "eyes"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.5.1",
+     "value": "ears"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.6.1",
+     "value": "mouth"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.rows.7.1",
+     "value": "nose"
+    },
+    {
+     "path": "1.#g1en_06.slides.2.b.2",
+     "value": "We usually add s for the plural"
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "1.#g1en_37.slides.0.b.0",
+     "value": "Are you happy? = asking about feelings"
+    },
+    {
+     "path": "1.#g1en_37.slides.0.b.1",
+     "value": "Yes, I am. = a positive answer"
+    },
+    {
+     "path": "1.#g1en_37.slides.0.b.2",
+     "value": "What's the matter? = asking what is wrong"
+    },
+    {
+     "path": "1.#g1en_37.slides.0.b.3",
+     "value": "I'm thirsty = saying you are thirsty; my friend is hungry = saying your friend is hungry"
+    },
+    {
+     "path": "1.#g1en_37.slides.1.rows.0.1",
+     "value": "Are you happy?"
+    },
+    {
+     "path": "1.#g1en_37.slides.1.rows.1.1",
+     "value": "yes"
+    },
+    {
+     "path": "1.#g1en_37.slides.1.rows.2.1",
+     "value": "What's the matter?"
+    },
+    {
+     "path": "1.#g1en_37.slides.1.rows.3.1",
+     "value": "I am thirsty"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.b.0",
+     "value": "Listen to the dialogue"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.steps.0",
+     "value": "Listen to the dialogue"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.b.1",
+     "value": "Repeat after the teacher"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.steps.1",
+     "value": "Repeat after the teacher"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.b.2",
+     "value": "Ask your partner how he feels"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.steps.2",
+     "value": "Ask your partner how he feels"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.b.3",
+     "value": "Swap roles"
+    },
+    {
+     "path": "1.#g1en_37.slides.2.steps.3",
+     "value": "Swap roles"
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_38.slides.0.rows.0.1",
+     "value": "happy"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.1.1",
+     "value": "sad"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.2.1",
+     "value": "angry"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.3.1",
+     "value": "scared"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.4.1",
+     "value": "sleepy"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.5.1",
+     "value": "bored"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.6.1",
+     "value": "thirsty"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.rows.7.1",
+     "value": "hungry"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.0.1",
+     "value": "skirt"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.1.1",
+     "value": "pants"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.2.1",
+     "value": "shirt"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.3.1",
+     "value": "glasses"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.4.1",
+     "value": "cap"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.rows.5.1",
+     "value": "shoes"
+    },
+    {
+     "path": "1.#g1en_38.slides.2.b.0",
+     "value": "these = for things near you: these shoes"
+    },
+    {
+     "path": "1.#g1en_38.slides.2.b.1",
+     "value": "those = for things far from you: those caps"
+    },
+    {
+     "path": "1.#g1en_38.slides.2.b.2",
+     "value": "We use them with plural nouns"
+    }
+   ]
+  }
+ ]
+}
