@@ -1,0 +1,406 @@
+{
+ "note": "rephrase the 17 circular questions with same-class options and a fresh English answer_key; fix the two remaining broken option sets (g6en_01_06, g7en_08_07) + translate g1en_26 options (20)",
+ "files": [
+  {
+   "file": "les15.json",
+   "edits": [
+    {
+     "path": "1.#g1en_30.guided.0.q",
+     "value": "Which animal gives us milk?"
+    },
+    {
+     "path": "1.#g1en_30.guided.0.o",
+     "value": [
+      "cow",
+      "chicken",
+      "cat",
+      "horse"
+     ]
+    },
+    {
+     "path": "1.#g1en_30.guided.0.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_30.guided.0.answer_key",
+     "value": "cow",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_30.guided.1.q",
+     "value": "Which animal has soft wool?"
+    },
+    {
+     "path": "1.#g1en_30.guided.1.o",
+     "value": [
+      "sheep",
+      "fish",
+      "horse",
+      "bird"
+     ]
+    },
+    {
+     "path": "1.#g1en_30.guided.1.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_30.guided.1.answer_key",
+     "value": "sheep",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_30.quiz.3.q",
+     "value": "Which small animal has a long tail?"
+    },
+    {
+     "path": "1.#g1en_30.quiz.3.o",
+     "value": [
+      "mouse",
+      "cat",
+      "cow",
+      "horse"
+     ]
+    },
+    {
+     "path": "1.#g1en_30.quiz.3.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_30.quiz.3.answer_key",
+     "value": "mouse",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_01.guided.0.q",
+     "value": "The teacher wants your books on the desk. What does she say?"
+    },
+    {
+     "path": "1.#g1en_01.guided.0.answer_key",
+     "value": "Take out your books",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_01.quiz.3.q",
+     "value": "What do you say to a guest at your door?"
+    },
+    {
+     "path": "1.#g1en_01.quiz.3.answer_key",
+     "value": "Welcome",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_03.guided.1.q",
+     "value": "What do you say when you leave?"
+    },
+    {
+     "path": "1.#g1en_03.guided.1.answer_key",
+     "value": "Good-bye",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_03.quiz.4.q",
+     "value": "What do you ask to find out how someone feels?"
+    },
+    {
+     "path": "1.#g1en_03.quiz.4.answer_key",
+     "value": "How are you?",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_04.guided.0.q",
+     "value": "Which color is a tomato?"
+    },
+    {
+     "path": "1.#g1en_04.guided.0.answer_key",
+     "value": "red",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_04.guided.1.q",
+     "value": "Which color is grass?"
+    },
+    {
+     "path": "1.#g1en_04.guided.1.answer_key",
+     "value": "green",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_04.guided.2.q",
+     "value": "Which color do you get from red and blue?"
+    },
+    {
+     "path": "1.#g1en_04.guided.2.answer_key",
+     "value": "purple",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_05.quiz.4.q",
+     "value": "Which instruction means: do not look?"
+    },
+    {
+     "path": "1.#g1en_05.quiz.4.answer_key",
+     "value": "Close your eyes",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_10.guided.0.q",
+     "value": "Which animals climb trees and like bananas?"
+    },
+    {
+     "path": "1.#g1en_10.guided.0.o",
+     "value": [
+      "monkeys",
+      "cows",
+      "birds",
+      "cats"
+     ]
+    },
+    {
+     "path": "1.#g1en_10.guided.0.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_10.guided.0.answer_key",
+     "value": "monkeys",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_10.guided.1.q",
+     "value": "Who helps you when you are ill?"
+    },
+    {
+     "path": "1.#g1en_10.guided.1.o",
+     "value": [
+      "doctor",
+      "teacher",
+      "farmer",
+      "driver"
+     ]
+    },
+    {
+     "path": "1.#g1en_10.guided.1.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_10.guided.1.answer_key",
+     "value": "doctor",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_10.quiz.4.q",
+     "value": "Where were the monkeys jumping?"
+    },
+    {
+     "path": "1.#g1en_10.quiz.4.o",
+     "value": [
+      "on the bed",
+      "on the head",
+      "on the doctor",
+      "on the door"
+     ]
+    },
+    {
+     "path": "1.#g1en_10.quiz.4.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_10.quiz.4.answer_key",
+     "value": "on the bed",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_19.guided.1.q",
+     "value": "Which color is chocolate?"
+    },
+    {
+     "path": "1.#g1en_19.guided.1.o",
+     "value": [
+      "black",
+      "yellow",
+      "brown",
+      "white"
+     ]
+    },
+    {
+     "path": "1.#g1en_19.guided.1.a",
+     "value": 2
+    },
+    {
+     "path": "1.#g1en_19.guided.1.answer_key",
+     "value": "brown",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_19.guided.2.q",
+     "value": "Which color do you get from red and white?"
+    },
+    {
+     "path": "1.#g1en_19.guided.2.o",
+     "value": [
+      "pink",
+      "white",
+      "red",
+      "yellow"
+     ]
+    },
+    {
+     "path": "1.#g1en_19.guided.2.a",
+     "value": 0
+    },
+    {
+     "path": "1.#g1en_19.guided.2.answer_key",
+     "value": "pink",
+     "upsert": true
+    },
+    {
+     "path": "1.#g1en_19.quiz.3.q",
+     "value": "What do you say when your friend answers correctly?"
+    },
+    {
+     "path": "1.#g1en_19.quiz.3.o",
+     "value": [
+      "Thank you",
+      "You're right",
+      "Good-bye",
+      "Not me!"
+     ]
+    },
+    {
+     "path": "1.#g1en_19.quiz.3.a",
+     "value": 1
+    },
+    {
+     "path": "1.#g1en_19.quiz.3.answer_key",
+     "value": "You're right",
+     "upsert": true
+    }
+   ]
+  },
+  {
+   "file": "les43.json",
+   "edits": [
+    {
+     "path": "6.#g6en_01_06.guided.3.o",
+     "value": [
+      "When I went to ...",
+      "In a minute ...",
+      "First, ...",
+      "I liked it because ..."
+     ]
+    },
+    {
+     "path": "6.#g6en_01_06.guided.3.a",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "file": "les73.json",
+   "edits": [
+    {
+     "path": "7.#g7en_08_07.quiz.0.o",
+     "value": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ]
+    },
+    {
+     "path": "7.#g7en_08_07.quiz.0.a",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "file": "les76.json",
+   "edits": [
+    {
+     "path": "1.#g1en_26.guided.0.o.0",
+     "value": "kabsa"
+    },
+    {
+     "path": "1.#g1en_26.guided.0.o.1",
+     "value": "salad"
+    },
+    {
+     "path": "1.#g1en_26.guided.0.o.2",
+     "value": "rice"
+    },
+    {
+     "path": "1.#g1en_26.guided.0.o.3",
+     "value": "apple"
+    },
+    {
+     "path": "1.#g1en_26.guided.1.o.0",
+     "value": "rice"
+    },
+    {
+     "path": "1.#g1en_26.guided.1.o.1",
+     "value": "orange"
+    },
+    {
+     "path": "1.#g1en_26.guided.1.o.2",
+     "value": "apple"
+    },
+    {
+     "path": "1.#g1en_26.guided.1.o.3",
+     "value": "soup"
+    },
+    {
+     "path": "1.#g1en_26.guided.2.o.0",
+     "value": "sandwich"
+    },
+    {
+     "path": "1.#g1en_26.guided.2.o.1",
+     "value": "kabsa"
+    },
+    {
+     "path": "1.#g1en_26.guided.2.o.2",
+     "value": "salad"
+    },
+    {
+     "path": "1.#g1en_26.guided.2.o.3",
+     "value": "orange"
+    },
+    {
+     "path": "1.#g1en_26.quiz.3.o.0",
+     "value": "soup"
+    },
+    {
+     "path": "1.#g1en_26.quiz.3.o.1",
+     "value": "apple"
+    },
+    {
+     "path": "1.#g1en_26.quiz.3.o.2",
+     "value": "kabsa"
+    },
+    {
+     "path": "1.#g1en_26.quiz.3.o.3",
+     "value": "salad"
+    },
+    {
+     "path": "1.#g1en_26.exit.0.o.0",
+     "value": "kabsa"
+    },
+    {
+     "path": "1.#g1en_26.exit.0.o.1",
+     "value": "pizza"
+    },
+    {
+     "path": "1.#g1en_26.exit.0.o.2",
+     "value": "salad"
+    },
+    {
+     "path": "1.#g1en_26.exit.0.o.3",
+     "value": "orange"
+    }
+   ]
+  }
+ ]
+}
