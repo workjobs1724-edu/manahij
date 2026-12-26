@@ -1,0 +1,58 @@
+{
+ "note": "g1 English: translate slide lines for g1en_12, g1en_16, g1en_20 - 12 positions",
+ "files": [
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_12.slides.1.b.0",
+     "value": "Trace the letter"
+    },
+    {
+     "path": "1.#g1en_12.slides.1.b.1",
+     "value": "Complete the first letter of the word"
+    },
+    {
+     "path": "1.#g1en_12.slides.1.b.2",
+     "value": "Write the letter in the air and ask: \"What's this letter?\""
+    },
+    {
+     "path": "1.#g1en_16.slides.1.b.0",
+     "value": "Look at the picture"
+    },
+    {
+     "path": "1.#g1en_16.slides.1.b.1",
+     "value": "Say the first sound"
+    },
+    {
+     "path": "1.#g1en_16.slides.1.b.2",
+     "value": "Trace the letter and write it"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.b.0",
+     "value": "Put your finger on the word you hear"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.steps.0",
+     "value": "Put your finger on the word you hear"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.b.1",
+     "value": "Cover five words"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.steps.1",
+     "value": "Cover five words"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.b.2",
+     "value": "Listen and find the missing word"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.steps.2",
+     "value": "Listen and find the missing word"
+    }
+   ]
+  }
+ ]
+}
