@@ -1,0 +1,196 @@
+{
+ "note": "g1 English: translate slide lines and table cells for g1en_10, g1en_23, g1en_32, g1en_40, and rename the g1en_32 table header to Meaning",
+ "files": [
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_10.slides.1.b.2",
+     "value": "We learn to obey our parents"
+    }
+   ]
+  },
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "1.#g1en_32.slides.0.rows.0.2",
+     "value": "the sun"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.rows.1.2",
+     "value": "a tiger"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.rows.2.2",
+     "value": "an umbrella"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.rows.3.2",
+     "value": "a vase"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.b.0",
+     "value": "Listen to the letter sound"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.steps.0",
+     "value": "Listen to the letter sound"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.b.1",
+     "value": "Repeat the sound and the word"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.steps.1",
+     "value": "Repeat the sound and the word"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.b.2",
+     "value": "Trace the letter with your finger"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.steps.2",
+     "value": "Trace the letter with your finger"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.b.3",
+     "value": "Write it on the line"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.steps.3",
+     "value": "Write it on the line"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.head",
+     "value": [
+      "Letter",
+      "Word",
+      "Meaning"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_40.slides.0.rows.0.0",
+     "value": "b in ball"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.0.1",
+     "value": "p in pen"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.1.0",
+     "value": "f in fish"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.1.1",
+     "value": "v in vase"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.2.0",
+     "value": "sh in shoe"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.2.1",
+     "value": "ch in chair"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.3.0",
+     "value": "th in this"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.rows.3.1",
+     "value": "th in three"
+    },
+    {
+     "path": "1.#g1en_40.slides.1.b.0",
+     "value": "a_e: cake - the letter says its name"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.b.0",
+     "value": "Listen to the two similar words"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.steps.0",
+     "value": "Listen to the two similar words"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.b.1",
+     "value": "Hear the difference in the sound"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.steps.1",
+     "value": "Hear the difference in the sound"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.b.2",
+     "value": "Repeat after the teacher"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.steps.2",
+     "value": "Repeat after the teacher"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.b.3",
+     "value": "Read new words on your own"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.steps.3",
+     "value": "Read new words on your own"
+    },
+    {
+     "path": "1.#g1en_23.slides.0.b.0",
+     "value": "turn around = turn your body around"
+    },
+    {
+     "path": "1.#g1en_23.slides.0.b.1",
+     "value": "touch the ground = put your hand on the floor"
+    },
+    {
+     "path": "1.#g1en_23.slides.0.b.2",
+     "value": "show your shoe = show me your shoe"
+    },
+    {
+     "path": "1.#g1en_23.slides.0.b.3",
+     "value": "you're out = you leave the game"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.b.0",
+     "value": "Stand in a circle"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.steps.0",
+     "value": "Stand in a circle"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.b.1",
+     "value": "Chant and do the movements"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.steps.1",
+     "value": "Chant and do the movements"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.b.2",
+     "value": "If you do the wrong movement, you are out"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.steps.2",
+     "value": "If you do the wrong movement, you are out"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.b.3",
+     "value": "Keep going until one player is left"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.steps.3",
+     "value": "Keep going until one player is left"
+    }
+   ]
+  }
+ ]
+}
