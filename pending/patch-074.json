@@ -1,0 +1,474 @@
+{
+ "note": "g1 English: translate slide titles and table headers (student text) + set lang=en on the four orphan g4eng_12-15 lessons",
+ "files": [
+  {
+   "file": "les12.json",
+   "edits": [
+    {
+     "path": "1.#g1en_29.slides.2.h",
+     "value": "How do we practice?"
+    },
+    {
+     "path": "1.#g1en_29.slides.0.h",
+     "value": "The dialogue"
+    },
+    {
+     "path": "1.#g1en_29.slides.1.h",
+     "value": "Short answer"
+    }
+   ]
+  },
+  {
+   "file": "les15.json",
+   "edits": [
+    {
+     "path": "1.#g1en_30.slides.0.h",
+     "value": "The animal"
+    },
+    {
+     "path": "1.#g1en_30.slides.1.head.0",
+     "value": "The animal"
+    },
+    {
+     "path": "1.#g1en_30.slides.2.h",
+     "value": "A tip"
+    },
+    {
+     "path": "1.#g1en_30.slides.1.h",
+     "value": "Animal sounds"
+    },
+    {
+     "path": "1.#g1en_30.slides.1.head.1",
+     "value": "Its sound in English"
+    }
+   ]
+  },
+  {
+   "file": "les34.json",
+   "edits": [
+    {
+     "path": "1.#g1en_21.slides.2.h",
+     "value": "How do we practice?"
+    },
+    {
+     "path": "4.#g4eng_12.lang",
+     "value": "en"
+    },
+    {
+     "path": "4.#g4eng_13.lang",
+     "value": "en"
+    },
+    {
+     "path": "4.#g4eng_14.lang",
+     "value": "en"
+    },
+    {
+     "path": "4.#g4eng_15.lang",
+     "value": "en"
+    }
+   ]
+  },
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_18.slides.1.head.0",
+     "value": "Question"
+    },
+    {
+     "path": "1.#g1en_12.slides.0.head.1",
+     "value": "Word"
+    },
+    {
+     "path": "1.#g1en_16.slides.0.head.1",
+     "value": "Word"
+    },
+    {
+     "path": "1.#g1en_20.slides.0.head.1",
+     "value": "Word"
+    },
+    {
+     "path": "1.#g1en_06.slides.0.h",
+     "value": "The chant"
+    },
+    {
+     "path": "1.#g1en_10.slides.0.h",
+     "value": "The chant"
+    },
+    {
+     "path": "1.#g1en_14.slides.1.h",
+     "value": "The chant"
+    },
+    {
+     "path": "1.#g1en_18.slides.0.h",
+     "value": "The chant"
+    },
+    {
+     "path": "1.#g1en_12.slides.0.head.0",
+     "value": "Letter"
+    },
+    {
+     "path": "1.#g1en_16.slides.0.head.0",
+     "value": "Letter"
+    },
+    {
+     "path": "1.#g1en_20.slides.0.head.0",
+     "value": "Letter"
+    },
+    {
+     "path": "1.#g1en_18.slides.1.head.1",
+     "value": "Answer"
+    },
+    {
+     "path": "1.#g1en_12.slides.0.h",
+     "value": "Letter and word"
+    },
+    {
+     "path": "1.#g1en_16.slides.0.h",
+     "value": "Letter and word"
+    },
+    {
+     "path": "1.#g1en_05.slides.1.h",
+     "value": "Answer"
+    },
+    {
+     "path": "1.#g1en_09.slides.1.h",
+     "value": "Answer"
+    },
+    {
+     "path": "1.#g1en_15.slides.1.h",
+     "value": "Ask and answer"
+    },
+    {
+     "path": "1.#g1en_17.slides.2.h",
+     "value": "Ask and answer"
+    },
+    {
+     "path": "1.#g1en_02.slides.1.h",
+     "value": "What's and My name's"
+    },
+    {
+     "path": "1.#g1en_17.slides.1.h",
+     "value": "a and an"
+    },
+    {
+     "path": "1.#g1en_17.slides.0.h",
+     "value": "this and that"
+    },
+    {
+     "path": "1.#g1en_06.slides.1.h",
+     "value": "Body parts"
+    },
+    {
+     "path": "1.#g1en_11.slides.0.h",
+     "value": "Family members"
+    },
+    {
+     "path": "1.#g1en_01.slides.1.h",
+     "value": "Polite words"
+    },
+    {
+     "path": "1.#g1en_19.slides.0.h",
+     "value": "Colors around us"
+    },
+    {
+     "path": "1.#g1en_15.slides.0.h",
+     "value": "Shapes"
+    },
+    {
+     "path": "1.#g1en_14.slides.0.h",
+     "value": "Numbers"
+    },
+    {
+     "path": "1.#g1en_04.slides.0.h",
+     "value": "Colors"
+    },
+    {
+     "path": "1.#g1en_07.slides.0.h",
+     "value": "Instructions"
+    },
+    {
+     "path": "1.#g1en_13.slides.0.h",
+     "value": "Question and answer"
+    },
+    {
+     "path": "1.#g1en_18.slides.1.h",
+     "value": "Pronoun and answer"
+    },
+    {
+     "path": "1.#g1en_01.slides.2.head.0",
+     "value": "Speaker"
+    },
+    {
+     "path": "1.#g1en_01.slides.0.h",
+     "value": "Class instructions"
+    },
+    {
+     "path": "1.#g1en_20.slides.0.h",
+     "value": "Letter and word"
+    },
+    {
+     "path": "1.#g1en_01.slides.2.h",
+     "value": "A short dialogue"
+    },
+    {
+     "path": "1.#g1en_14.slides.0.head.0",
+     "value": "Number"
+    },
+    {
+     "path": "1.#g1en_20.slides.1.h",
+     "value": "How to play"
+    },
+    {
+     "path": "1.#g1en_11.slides.1.h",
+     "value": "The five-finger game"
+    },
+    {
+     "path": "1.#g1en_04.slides.2.h",
+     "value": "The color game"
+    },
+    {
+     "path": "1.#g1en_02.slides.2.h",
+     "value": "The greeting game"
+    },
+    {
+     "path": "1.#g1en_14.slides.2.h",
+     "value": "The clapping game"
+    },
+    {
+     "path": "1.#g1en_13.slides.1.h",
+     "value": "The age game"
+    },
+    {
+     "path": "1.#g1en_10.slides.1.h",
+     "value": "Swap the name"
+    },
+    {
+     "path": "1.#g1en_02.slides.0.h",
+     "value": "Greet and ask"
+    },
+    {
+     "path": "1.#g1en_09.slides.0.h",
+     "value": "Introduce"
+    },
+    {
+     "path": "1.#g1en_12.slides.1.h",
+     "value": "Write"
+    },
+    {
+     "path": "1.#g1en_19.slides.1.h",
+     "value": "Complete"
+    },
+    {
+     "path": "1.#g1en_07.slides.1.h",
+     "value": "Be kind"
+    },
+    {
+     "path": "1.#g1en_16.slides.1.h",
+     "value": "Practice"
+    },
+    {
+     "path": "1.#g1en_09.slides.2.h",
+     "value": "Act in threes"
+    },
+    {
+     "path": "1.#g1en_06.slides.2.h",
+     "value": "One or more"
+    },
+    {
+     "path": "1.#g1en_01.slides.2.head.1",
+     "value": "Says"
+    }
+   ]
+  },
+  {
+   "file": "les49.json",
+   "edits": [
+    {
+     "path": "1.#g1en_33.slides.2.h",
+     "value": "How do we practice?"
+    }
+   ]
+  },
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "1.#g1en_39.slides.1.h",
+     "value": "How do we chant?"
+    },
+    {
+     "path": "1.#g1en_39.slides.0.h",
+     "value": "Chant words"
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "1.#g1en_37.slides.2.h",
+     "value": "How do we practice?"
+    },
+    {
+     "path": "1.#g1en_37.slides.0.h",
+     "value": "The dialogue"
+    },
+    {
+     "path": "1.#g1en_37.slides.1.h",
+     "value": "Ask and answer"
+    }
+   ]
+  },
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "1.#g1en_32.slides.0.head.1",
+     "value": "Word"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.head.0",
+     "value": "Letter"
+    },
+    {
+     "path": "1.#g1en_25.slides.2.h",
+     "value": "How do we practice?"
+    },
+    {
+     "path": "1.#g1en_24.slides.1.h",
+     "value": "How do I learn the letter?"
+    },
+    {
+     "path": "1.#g1en_32.slides.1.h",
+     "value": "How do I learn the letter?"
+    },
+    {
+     "path": "1.#g1en_31.slides.1.h",
+     "value": "How do we chant?"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.h",
+     "value": "How do we chant?"
+    },
+    {
+     "path": "1.#g1en_32.slides.0.h",
+     "value": "Letter and word"
+    },
+    {
+     "path": "1.#g1en_35.slides.0.h",
+     "value": "Chant words"
+    },
+    {
+     "path": "1.#g1en_35.slides.1.head.0",
+     "value": "Order"
+    },
+    {
+     "path": "1.#g1en_35.slides.1.h",
+     "value": "Days in order"
+    },
+    {
+     "path": "1.#g1en_35.slides.1.head.1",
+     "value": "Day"
+    }
+   ]
+  },
+  {
+   "file": "les73.json",
+   "edits": [
+    {
+     "path": "1.#g1en_36.slides.1.h",
+     "value": "How do I learn the letter?"
+    }
+   ]
+  },
+  {
+   "file": "les76.json",
+   "edits": [
+    {
+     "path": "1.#g1en_26.slides.0.h",
+     "value": "My food"
+    },
+    {
+     "path": "1.#g1en_26.slides.1.h",
+     "value": "Singular and plural"
+    }
+   ]
+  },
+  {
+   "file": "les77.json",
+   "edits": [
+    {
+     "path": "1.#g1en_28.slides.1.h",
+     "value": "How do I learn the letter?"
+    },
+    {
+     "path": "1.#g1en_27.slides.1.h",
+     "value": "How do we chant?"
+    }
+   ]
+  },
+  {
+   "file": "les80.json",
+   "edits": [
+    {
+     "path": "1.#g1en_34.slides.2.h",
+     "value": "A tip"
+    },
+    {
+     "path": "1.#g1en_34.slides.0.h",
+     "value": "The weather"
+    },
+    {
+     "path": "1.#g1en_34.slides.1.h",
+     "value": "How do we describe the weather?"
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_23.slides.0.h",
+     "value": "Chant words"
+    },
+    {
+     "path": "1.#g1en_38.slides.2.h",
+     "value": "these and those"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.h",
+     "value": "Similar sounds"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.head.0",
+     "value": "The first sound"
+    },
+    {
+     "path": "1.#g1en_40.slides.0.head.1",
+     "value": "The second sound"
+    },
+    {
+     "path": "1.#g1en_40.slides.1.h",
+     "value": "Long vowels"
+    },
+    {
+     "path": "1.#g1en_38.slides.0.h",
+     "value": "Feelings"
+    },
+    {
+     "path": "1.#g1en_38.slides.1.h",
+     "value": "Clothes"
+    },
+    {
+     "path": "1.#g1en_40.slides.2.h",
+     "value": "How do I practice?"
+    },
+    {
+     "path": "1.#g1en_23.slides.1.h",
+     "value": "How do we play?"
+    }
+   ]
+  }
+ ]
+}
