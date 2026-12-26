@@ -1,0 +1,45 @@
+name: fix-lvl
+
+# Normalises the lvl field in ENGLISH lessons only (see scripts/fix_lvl.py).
+# Run it by hand. It prints the conversion counts every time, and only writes
+# when the `write` input says so -- check the dry run first.
+on:
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "write the changes (otherwise it is a dry run)"
+        type: choice
+        options:
+          - "no"
+          - "yes"
+        default: "no"
+
+permissions:
+  contents: write
+
+jobs:
+  normalise:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Normalise lvl
+        run: |
+          if [ "${{ github.event.inputs.write }}" = "yes" ]; then
+            python3 scripts/fix_lvl.py --write
+            python3 scripts/fix_lvl.py
+          else
+            python3 scripts/fix_lvl.py
+          fi
+      - name: Commit
+        if: ${{ github.event.inputs.write == 'yes' }}
+        run: |
+          git config user.name "fix-lvl"
+          git config user.email "fix-lvl@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "normalise lvl to easy/medium/hard in English lessons"
+          git pull --rebase --autostash origin main || true
+          git push
