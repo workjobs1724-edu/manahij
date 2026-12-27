@@ -73,7 +73,7 @@ function jp(params){
     s.src=API+'?'+params+'&callback='+cb+'&_='+Date.now();
     s.onerror=function(){if(!done)res(null);};
     document.body.appendChild(s);
-    setTimeout(function(){if(!done)res(null);},15000);
+    setTimeout(function(){if(!done)res(null);},30000);
   });
 }
 var CUR=null, SEL={g:5,s:'الرياضيات',t:2}, CAT={}, LOCKED=false, HAS_S=false;
