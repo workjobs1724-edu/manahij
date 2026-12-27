@@ -1006,5 +1006,17 @@
   "drive_id": "1dTTZKQWuSu8_THVOE4d9uV6EJbwaExTa",
   "size": 5700844,
   "sha256": "104116e71c45cf6f912b53c3b841f75257ee8264903fdca14446c6b143cc7a3b"
+ },
+ {
+  "path": "warqa/g6/t1/arabic-worksheets.pdf",
+  "drive_id": "1sUxfHKmbPvxozCNLz0JgIdxnwyanavQL",
+  "size": 14001747,
+  "sha256": "f9779ec7cd9f9c78039febce39e34144365594626026b9c5c45338a233c4bca0"
+ },
+ {
+  "path": "warqa/g6/t1/arabic-mudhakkira.pdf",
+  "drive_id": "16CqgWZnVN72cNOwnf_MAEaBe8e8CNglc",
+  "size": 5808977,
+  "sha256": "3c2d9b3bf0f6e872c5fedb820f37f8dd76c17fc304bb95703f16d91dd71e80d9"
  }
 ]
