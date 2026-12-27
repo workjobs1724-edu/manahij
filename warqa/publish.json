@@ -1030,5 +1030,41 @@
   "drive_id": "1X_uEDZqPHjx6yNQTQYGyr3Dx_FZTtwNX",
   "size": 632767,
   "sha256": "1e6f50b047b3fb028f5c5c4e3d46b7b057ea593e2f08f7bde5631937e5a10d41"
+ },
+ {
+  "path": "warqa/g1/t1/arabic-review.pdf",
+  "drive_id": "1Hopogx2LNN4pG2r4mR69JIr8llGch6Oh",
+  "size": 1464450,
+  "sha256": "3b1e9dca4bd7ccd8ad3edbf59040bbf20714288c127a12f272d737dfbe79fff8"
+ },
+ {
+  "path": "warqa/g2/t1/math-review.pdf",
+  "drive_id": "11kvP9Qjzs06b4RrR_k9MeD9a8vXhhBb1",
+  "size": 1769536,
+  "sha256": "3bd72e6ea17d50384af2d706c3e6d9bef9a067777c098e8a6267a067ffeeab3f"
+ },
+ {
+  "path": "warqa/g3/t1/science-review.pdf",
+  "drive_id": "1MpsUs7beAg3iIiPU13Vv9zGytLDxdKJc",
+  "size": 1693373,
+  "sha256": "80433878bcd98e9637c6d82a16ec6d980debc01942672a245d12c26fd7cd2c78"
+ },
+ {
+  "path": "warqa/g4/t1/english-review.pdf",
+  "drive_id": "1Vk3sPXakhOZOntDlbcOJeROYGj1ZD3mL",
+  "size": 547335,
+  "sha256": "b58a50a0c87124f84cd225d9d5304593334ccfadfe83c6bc92fec6dd07401acd"
+ },
+ {
+  "path": "warqa/g5/t1/islamic-review.pdf",
+  "drive_id": "1PVezKI4Lw79mB-WDTrUy700GeUZac-Sp",
+  "size": 872701,
+  "sha256": "ee8db7de619f379bfd3c16aa78d55f7495deb03502b7afea9aeb0bad20689bb5"
+ },
+ {
+  "path": "warqa/g6/t1/social-review.pdf",
+  "drive_id": "1Euy1wlOMeL_dXOqwzI1k1nBSzV4SylAJ",
+  "size": 457213,
+  "sha256": "70c870fe424db62a1e202fb4faa7bc6ee8fe3b309439397e5073bcec03e8affc"
  }
 ]
