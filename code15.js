@@ -38,3 +38,34 @@
     };
   }
 })();
+
+/* code15b: a lesson with no exit ticket must not show an empty "Exit check" section.
+   The quiz tab always printed the heading and the empty score line, so lessons whose
+   bank has no exit items looked broken. Remove both when exit is empty. */
+(function(){
+  function clean(){
+    try{
+      var L=window.st&&st.l; if(!L) return;
+      if(L.exit&&L.exit.length) return;
+      var hs=document.querySelectorAll('#body h3');
+      for(var i=0;i<hs.length;i++){
+        var h=hs[i],t=h.textContent||'';
+        if(t.indexOf('\uD83C\uDFAB')>-1||t.indexOf('\u0628\u0637\u0627\u0642\u0629')>-1||t.indexOf('Exit check')>-1){
+          var nx=h.nextElementSibling;
+          if(nx&&nx.id==='sce'&&nx.parentNode)nx.parentNode.removeChild(nx);
+          if(h.parentNode)h.parentNode.removeChild(h);
+        }
+      }
+    }catch(e){}
+  }
+  var OQ=window.quiz;
+  if(OQ&&!OQ.__ex){
+    var W=function(){ var r=OQ.apply(this,arguments); clean(); return r; };
+    W.__ex=1; window.quiz=W;
+  }
+  var OS=window.setTab;
+  if(OS&&!OS.__ex){
+    var W2=function(){ var r=OS.apply(this,arguments); clean(); return r; };
+    W2.__ex=1; window.setTab=W2;
+  }
+})();
