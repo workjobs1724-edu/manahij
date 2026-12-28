@@ -1,0 +1,402 @@
+{
+ "base_url": "https://workjobs1724-edu.github.io/manahij/step-audio/",
+ "count": 66,
+ "files": [
+  {
+   "key": "audio12",
+   "file": "audio12.mp3",
+   "bytes": 173421,
+   "kind": "cleaned"
+  },
+  {
+   "key": "audio4",
+   "file": "audio4.mp3",
+   "bytes": 132333,
+   "kind": "cleaned"
+  },
+  {
+   "key": "audio5",
+   "file": "audio5.mp3",
+   "bytes": 346029,
+   "kind": "reread"
+  },
+  {
+   "key": "books",
+   "file": "books.mp3",
+   "bytes": 590253,
+   "kind": "reread"
+  },
+  {
+   "key": "borrow",
+   "file": "borrow.mp3",
+   "bytes": 186437,
+   "kind": "cleaned"
+  },
+  {
+   "key": "car",
+   "file": "car.mp3",
+   "bytes": 75269,
+   "kind": "cleaned"
+  },
+  {
+   "key": "cast",
+   "file": "cast.mp3",
+   "bytes": 272837,
+   "kind": "cleaned"
+  },
+  {
+   "key": "chair",
+   "file": "chair.mp3",
+   "bytes": 300869,
+   "kind": "cleaned"
+  },
+  {
+   "key": "class",
+   "file": "class.mp3",
+   "bytes": 420101,
+   "kind": "cleaned"
+  },
+  {
+   "key": "focus-l01",
+   "file": "focus-l01.mp3",
+   "bytes": 205029,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l02",
+   "file": "focus-l02.mp3",
+   "bytes": 211413,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l03",
+   "file": "focus-l03.mp3",
+   "bytes": 194613,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l04",
+   "file": "focus-l04.mp3",
+   "bytes": 172437,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l05",
+   "file": "focus-l05.mp3",
+   "bytes": 202509,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l06",
+   "file": "focus-l06.mp3",
+   "bytes": 235269,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l07",
+   "file": "focus-l07.mp3",
+   "bytes": 234597,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l08",
+   "file": "focus-l08.mp3",
+   "bytes": 215109,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l09",
+   "file": "focus-l09.mp3",
+   "bytes": 223845,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l10",
+   "file": "focus-l10.mp3",
+   "bytes": 234429,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l11",
+   "file": "focus-l11.mp3",
+   "bytes": 199317,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l12",
+   "file": "focus-l12.mp3",
+   "bytes": 257109,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l13",
+   "file": "focus-l13.mp3",
+   "bytes": 211413,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l14",
+   "file": "focus-l14.mp3",
+   "bytes": 233757,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l15",
+   "file": "focus-l15.mp3",
+   "bytes": 277101,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l16",
+   "file": "focus-l16.mp3",
+   "bytes": 224517,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l17",
+   "file": "focus-l17.mp3",
+   "bytes": 265677,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l18",
+   "file": "focus-l18.mp3",
+   "bytes": 213597,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l19",
+   "file": "focus-l19.mp3",
+   "bytes": 214773,
+   "kind": "original"
+  },
+  {
+   "key": "focus-l20",
+   "file": "focus-l20.mp3",
+   "bytes": 279789,
+   "kind": "original"
+  },
+  {
+   "key": "l1",
+   "file": "l1.mp3",
+   "bytes": 74685,
+   "kind": "original"
+  },
+  {
+   "key": "l2",
+   "file": "l2.mp3",
+   "bytes": 92541,
+   "kind": "original"
+  },
+  {
+   "key": "l3",
+   "file": "l3.mp3",
+   "bytes": 83037,
+   "kind": "original"
+  },
+  {
+   "key": "l4",
+   "file": "l4.mp3",
+   "bytes": 114717,
+   "kind": "original"
+  },
+  {
+   "key": "l5",
+   "file": "l5.mp3",
+   "bytes": 164973,
+   "kind": "original"
+  },
+  {
+   "key": "l6",
+   "file": "l6.mp3",
+   "bytes": 103629,
+   "kind": "original"
+  },
+  {
+   "key": "l7",
+   "file": "l7.mp3",
+   "bytes": 104925,
+   "kind": "original"
+  },
+  {
+   "key": "l8",
+   "file": "l8.mp3",
+   "bytes": 192045,
+   "kind": "original"
+  },
+  {
+   "key": "l9",
+   "file": "l9.mp3",
+   "bytes": 69789,
+   "kind": "original"
+  },
+  {
+   "key": "lab",
+   "file": "lab.mp3",
+   "bytes": 633453,
+   "kind": "reread"
+  },
+  {
+   "key": "market",
+   "file": "market.mp3",
+   "bytes": 415533,
+   "kind": "reread"
+  },
+  {
+   "key": "meal",
+   "file": "meal.mp3",
+   "bytes": 64901,
+   "kind": "cleaned"
+  },
+  {
+   "key": "mixed19",
+   "file": "mixed19.mp3",
+   "bytes": 582917,
+   "kind": "cleaned"
+  },
+  {
+   "key": "mixed22",
+   "file": "mixed22.mp3",
+   "bytes": 1017453,
+   "kind": "reread"
+  },
+  {
+   "key": "mixed24",
+   "file": "mixed24.mp3",
+   "bytes": 278789,
+   "kind": "cleaned"
+  },
+  {
+   "key": "parcel",
+   "file": "parcel.mp3",
+   "bytes": 398253,
+   "kind": "reread"
+  },
+  {
+   "key": "patient",
+   "file": "patient.mp3",
+   "bytes": 421485,
+   "kind": "reread"
+  },
+  {
+   "key": "restaurant",
+   "file": "restaurant.mp3",
+   "bytes": 180869,
+   "kind": "cleaned"
+  },
+  {
+   "key": "sim-a-l-1",
+   "file": "sim-a-l-1.mp3",
+   "bytes": 130437,
+   "kind": "original"
+  },
+  {
+   "key": "sim-a-l-2",
+   "file": "sim-a-l-2.mp3",
+   "bytes": 173949,
+   "kind": "original"
+  },
+  {
+   "key": "sim-b-l-1",
+   "file": "sim-b-l-1.mp3",
+   "bytes": 138669,
+   "kind": "original"
+  },
+  {
+   "key": "sim-b-l-2",
+   "file": "sim-b-l-2.mp3",
+   "bytes": 223341,
+   "kind": "original"
+  },
+  {
+   "key": "sim-c-l-1",
+   "file": "sim-c-l-1.mp3",
+   "bytes": 135141,
+   "kind": "original"
+  },
+  {
+   "key": "sim-c-l-2",
+   "file": "sim-c-l-2.mp3",
+   "bytes": 203853,
+   "kind": "original"
+  },
+  {
+   "key": "sim-d-l-1",
+   "file": "sim-d-l-1.mp3",
+   "bytes": 149085,
+   "kind": "original"
+  },
+  {
+   "key": "sim-d-l-2",
+   "file": "sim-d-l-2.mp3",
+   "bytes": 190749,
+   "kind": "original"
+  },
+  {
+   "key": "sim-e-l-1",
+   "file": "sim-e-l-1.mp3",
+   "bytes": 169413,
+   "kind": "original"
+  },
+  {
+   "key": "sim-e-l-2",
+   "file": "sim-e-l-2.mp3",
+   "bytes": 209229,
+   "kind": "original"
+  },
+  {
+   "key": "sim-f-l-1",
+   "file": "sim-f-l-1.mp3",
+   "bytes": 129429,
+   "kind": "original"
+  },
+  {
+   "key": "sim-f-l-2",
+   "file": "sim-f-l-2.mp3",
+   "bytes": 209397,
+   "kind": "original"
+  },
+  {
+   "key": "sim-g-l-1",
+   "file": "sim-g-l-1.mp3",
+   "bytes": 128757,
+   "kind": "original"
+  },
+  {
+   "key": "sim-g-l-2",
+   "file": "sim-g-l-2.mp3",
+   "bytes": 216621,
+   "kind": "original"
+  },
+  {
+   "key": "sim-h-l-1",
+   "file": "sim-h-l-1.mp3",
+   "bytes": 142365,
+   "kind": "original"
+  },
+  {
+   "key": "sim-h-l-2",
+   "file": "sim-h-l-2.mp3",
+   "bytes": 223845,
+   "kind": "original"
+  },
+  {
+   "key": "teacher",
+   "file": "teacher.mp3",
+   "bytes": 285741,
+   "kind": "reread"
+  },
+  {
+   "key": "tour",
+   "file": "tour.mp3",
+   "bytes": 267693,
+   "kind": "reread"
+  },
+  {
+   "key": "warm",
+   "file": "warm.mp3",
+   "bytes": 86405,
+   "kind": "cleaned"
+  }
+ ]
+}
