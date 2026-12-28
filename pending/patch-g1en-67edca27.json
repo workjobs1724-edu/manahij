@@ -1,0 +1,285 @@
+{
+ "note": "g1 english: convert student text to English (55 positions)",
+ "files": [
+  {
+   "file": "les12.json",
+   "edits": [
+    {
+     "path": "1.#g1en_29.quiz.0.hint",
+     "value": "It means a pet animal"
+    }
+   ]
+  },
+  {
+   "file": "les15.json",
+   "edits": [
+    {
+     "path": "1.#g1en_30.quiz.1.hint",
+     "value": "It means a sheep"
+    }
+   ]
+  },
+  {
+   "file": "les37.json",
+   "edits": [
+    {
+     "path": "1.#g1en_01.unit",
+     "value": "Introduction"
+    },
+    {
+     "path": "1.#g1en_01.exit.0.hint",
+     "value": "Teacher gives the instruction, then students do it"
+    },
+    {
+     "path": "1.#g1en_02.quiz.3.hint",
+     "value": "Greeting, then question, then answer"
+    },
+    {
+     "path": "1.#g1en_07.quiz.3.hint",
+     "value": "As practised in class"
+    },
+    {
+     "path": "1.#g1en_08.quiz.1.hint",
+     "value": "b is a tall letter"
+    }
+   ]
+  },
+  {
+   "file": "les49.json",
+   "edits": [
+    {
+     "path": "1.#g1en_33.slides.2.b.0",
+     "value": "Listen to the dialogue"
+    },
+    {
+     "path": "1.#g1en_33.slides.2.b.1",
+     "value": "Learn the days of the week in order"
+    },
+    {
+     "path": "1.#g1en_33.slides.2.b.2",
+     "value": "Ask your partner about their favourite day"
+    },
+    {
+     "path": "1.#g1en_33.slides.2.b.3",
+     "value": "Swap roles"
+    },
+    {
+     "path": "1.#g1en_33.exit.0.hint",
+     "value": "Start from the beginning of the week"
+    }
+   ]
+  },
+  {
+   "file": "les50.json",
+   "edits": [
+    {
+     "path": "1.#g1en_39.quiz.1.hint",
+     "value": "It means thirsty"
+    }
+   ]
+  },
+  {
+   "file": "les56.json",
+   "edits": [
+    {
+     "path": "1.#g1en_37.quiz.1.hint",
+     "value": "It means hungry"
+    }
+   ]
+  },
+  {
+   "file": "les66.json",
+   "edits": [
+    {
+     "path": "1.#g1en_24.slides.1.b.0",
+     "value": "Listen to the letter sound"
+    },
+    {
+     "path": "1.#g1en_24.slides.1.b.1",
+     "value": "Repeat the sound and the word"
+    },
+    {
+     "path": "1.#g1en_24.slides.1.b.2",
+     "value": "Trace the letter with your finger"
+    },
+    {
+     "path": "1.#g1en_24.slides.1.b.3",
+     "value": "Write it on the line"
+    },
+    {
+     "path": "1.#g1en_24.exit.0.hint",
+     "value": "In alphabetical order"
+    },
+    {
+     "path": "1.#g1en_32.quiz.1.hint",
+     "value": "It starts with the letter T"
+    },
+    {
+     "path": "1.#g1en_32.exit.0.hint",
+     "value": "In alphabetical order"
+    },
+    {
+     "path": "1.#g1en_35.slides.0.b.0",
+     "value": "Count the days in order: Sunday, Monday, Tuesday..."
+    },
+    {
+     "path": "1.#g1en_35.slides.0.b.1",
+     "value": "Repeat them twice with the chant"
+    },
+    {
+     "path": "1.#g1en_35.slides.0.b.2",
+     "value": "Clap on your favourite day"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.steps.0",
+     "value": "Listen to the chant"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.steps.1",
+     "value": "Count the days on your fingers"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.steps.2",
+     "value": "Chant and clap"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.steps.3",
+     "value": "Finish by naming your favourite day"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.b.0",
+     "value": "Listen to the chant"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.b.1",
+     "value": "Count the days on your fingers"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.b.2",
+     "value": "Chant and clap"
+    },
+    {
+     "path": "1.#g1en_35.slides.2.b.3",
+     "value": "Finish by naming your favourite day"
+    },
+    {
+     "path": "1.#g1en_35.quiz.1.hint",
+     "value": "It means the end of the week"
+    },
+    {
+     "path": "1.#g1en_35.exit.0.hint",
+     "value": "The last days of the week"
+    }
+   ]
+  },
+  {
+   "file": "les73.json",
+   "edits": [
+    {
+     "path": "1.#g1en_36.slides.1.b.0",
+     "value": "Listen to the letter sound"
+    },
+    {
+     "path": "1.#g1en_36.slides.1.b.1",
+     "value": "Repeat the sound and the word"
+    },
+    {
+     "path": "1.#g1en_36.slides.1.b.2",
+     "value": "Trace the letter with your finger"
+    },
+    {
+     "path": "1.#g1en_36.slides.1.b.3",
+     "value": "Write it on the line"
+    },
+    {
+     "path": "1.#g1en_36.exit.0.hint",
+     "value": "In alphabetical order"
+    }
+   ]
+  },
+  {
+   "file": "les76.json",
+   "edits": [
+    {
+     "path": "1.#g1en_26.slides.1.b.0",
+     "value": "one apple = singular"
+    },
+    {
+     "path": "1.#g1en_26.slides.1.b.1",
+     "value": "two apples = plural: add s"
+    },
+    {
+     "path": "1.#g1en_26.slides.1.b.3",
+     "value": "rice and soup are not usually counted"
+    }
+   ]
+  },
+  {
+   "file": "les77.json",
+   "edits": [
+    {
+     "path": "1.#g1en_28.slides.1.b.0",
+     "value": "Listen to the letter sound"
+    },
+    {
+     "path": "1.#g1en_28.slides.1.b.1",
+     "value": "Repeat the sound and the word"
+    },
+    {
+     "path": "1.#g1en_28.slides.1.b.2",
+     "value": "Trace the letter with your finger"
+    },
+    {
+     "path": "1.#g1en_28.slides.1.b.3",
+     "value": "Write it on the line"
+    },
+    {
+     "path": "1.#g1en_28.exit.0.hint",
+     "value": "In alphabetical order"
+    }
+   ]
+  },
+  {
+   "file": "les80.json",
+   "edits": [
+    {
+     "path": "1.#g1en_34.slides.1.b.0",
+     "value": "Start with It's"
+    },
+    {
+     "path": "1.#g1en_34.slides.1.b.1",
+     "value": "It's sunny = the weather is sunny"
+    },
+    {
+     "path": "1.#g1en_34.slides.1.b.2",
+     "value": "It's rainy = the weather is rainy"
+    },
+    {
+     "path": "1.#g1en_34.slides.1.b.3",
+     "value": "today means the present day"
+    },
+    {
+     "path": "1.#g1en_34.slides.2.b.0",
+     "value": "Start your day with a smile whatever the weather"
+    },
+    {
+     "path": "1.#g1en_34.quiz.1.hint",
+     "value": "It means snowy"
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "1.#g1en_38.quiz.1.hint",
+     "value": "For something far away"
+    },
+    {
+     "path": "1.#g1en_40.quiz.1.hint",
+     "value": "They look alike but mean different things"
+    }
+   ]
+  }
+ ]
+}
