@@ -11,7 +11,7 @@
 })();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
-var V='43p',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
+var V='43q',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
 function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null}catch(e){return null}}
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
@@ -119,4 +119,36 @@ window.lesson=function(i){
   var _ivh=setInterval(fixHints,400); setTimeout(function(){clearInterval(_ivh)},25000);
   document.addEventListener('click',function(){setTimeout(fixHints,150);setTimeout(fixHints,600);},true);
 
+})();
+
+
+/* Audio-script source line: when every entry of a lesson's script is from the
+   student book (s:"sb"), the note names the student book, not the teacher's
+   guide. Any other case keeps the original BKNOTE line untouched. */
+(function(){
+  var BOOK={"1":"We Can 1","2":"We Can 2","3":"We Can 3","4":"Top Goal 1","5":"Top Goal 2","7":"Super Goal 1","8":"Super Goal 2","9":"Super Goal 3"};
+  var PAGE={"5":"\u0665\u2013\u0666"};
+  function fix(){
+    try{
+      if(!window.st||!st.l) return;
+      var sc=st.l.sc;
+      if(!sc||!sc.as||!sc.as.length) return;
+      for(var i=0;i<sc.as.length;i++){ if(!sc.as[i]||sc.as[i].s!=='sb') return; }
+      var g=String((window.D&&D.g)||'');
+      var want='\u0645\u0646\u0642\u0648\u0644 \u062d\u0631\u0641\u064a\u064b\u0627 \u0645\u0646 \u0643\u062a\u0627\u0628 \u0627\u0644\u0637\u0627\u0644\u0628 '+(BOOK[g]||'')+(PAGE[g]?'\u060c \u0635\u0641\u062d\u0629 '+PAGE[g]:'');
+      var boxes=document.querySelectorAll('#body .box');
+      for(var j=0;j<boxes.length;j++){
+        var h3=boxes[j].querySelector('h3');
+        if(!h3||(h3.textContent||'').indexOf('\u0646\u0635 \u0627\u0644\u062a\u0633\u062c\u064a\u0644')<0) continue;
+        var p=boxes[j].querySelector('p.hint')||boxes[j].querySelector('p');
+        if(!p) continue;
+        if((p.textContent||'')!==want) p.textContent=want;
+      }
+    }catch(e){}
+  }
+  function start(){ fix(); var n=0, iv=setInterval(function(){fix(); if(++n>200) clearInterval(iv);},300); }
+  if(document.readyState==='complete'||document.readyState==='interactive') start();
+  else document.addEventListener('DOMContentLoaded', start);
+  window.addEventListener('load', start);
+  document.addEventListener('click',function(){fix();setTimeout(fix,150);setTimeout(fix,600);},true);
 })();
