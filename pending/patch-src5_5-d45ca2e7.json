@@ -1,0 +1,375 @@
+{
+ "note": "src: شيل الإفصاح غير الرسمي والتوقيع من src (دفعة 5/5)",
+ "files": [
+  {
+   "file": "les13.json",
+   "edits": [
+    {
+     "path": "8.#g8en_08_02.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What's Wrong?, page 66"
+    }
+   ]
+  },
+  {
+   "file": "les44.json",
+   "edits": [
+    {
+     "path": "7.#g7en_07_06.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 7 Where Do You Live?, page 62"
+    }
+   ]
+  },
+  {
+   "file": "les45.json",
+   "edits": [
+    {
+     "path": "9.#g9en_02_01.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 12-13"
+    }
+   ]
+  },
+  {
+   "file": "les80.json",
+   "edits": [
+    {
+     "path": "7.#g7sci_03_02.src",
+     "value": "صياغة ذاتية من كتاب العلوم للصف الأول المتوسط، الفصل ٣ (طبعة ١٤٤٨هـ)، الصفحات ٩١-٩٥، وتجربة مشاهدة الخميرة ص ٩٤"
+    },
+    {
+     "path": "7.#g7sci_06_02.src",
+     "value": "صياغة ذاتية من كتاب العلوم للصف الأول المتوسط، الفصل ٦ (طبعة ١٤٤٨هـ)، الصفحات ١٧٨-١٨٩، وتجربة اختبار نموذج الطفو من الكتاب ص ١٩١"
+    },
+    {
+     "path": "8.#g8en_12_04.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 12 It's Going to Be Fun!, page 106"
+    }
+   ]
+  },
+  {
+   "file": "les81.json",
+   "edits": [
+    {
+     "path": "7.#g7en_05_02.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 42-43"
+    },
+    {
+     "path": "7.#g7math_04_02.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٤ (طبعة ١٤٤٨هـ)، الصفحات ١٤٥-١٤٩"
+    },
+    {
+     "path": "7.#g7math_09_06.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٩ (طبعة ١٤٤٨هـ)، الصفحات ١٧٦-١٨١"
+    },
+    {
+     "path": "8.#g8en_exp2_03.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 5-8, pages 75-76"
+    },
+    {
+     "path": "9.#g9ar2_06_01.src",
+     "value": "صياغة ذاتية من كتاب لغتي للصف الثالث المتوسط، الوحدة السادسة (الثورة المعلوماتية)، الفصل الدراسي الثاني (طبعة ١٤٤٨هـ)، الصفحات ٢٠٦–٢١١"
+    },
+    {
+     "path": "9.#g9isl_02_05.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس الخامس، الصفحات ٢٧-٣٢ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_05_11.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس الحادي عشر، الصفحات ٥١-٥٥ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_21_11.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الحادي عشر، الصفحات ٥٦-٥٩ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_23_05.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الخامس، الصفحات ٧٩-٨٢ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_25_01.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الأول، الصفحات ١٢٠-١٢٥ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_33_08.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثامن، الصفحات ١٩٣-١٩٦ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_34_13.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثالث عشر، الصفحات ٢٠٩-٢١٠ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les82.json",
+   "edits": [
+    {
+     "path": "7.#g7en_exp4_04.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), EXPANSION Units 13-16, pages 154-155"
+    },
+    {
+     "path": "8.#g8en_01_05.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 7"
+    },
+    {
+     "path": "9.#g9en_04_03.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 42"
+    },
+    {
+     "path": "9.#g9en_11_03.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 124"
+    },
+    {
+     "path": "9.#g9isl_07_07.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس السابع، الصفحات ٨٧-٩٠ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_07_12.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس الثاني عشر، الصفحات ١٠٥-١٠٨ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_24_11.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الحادي عشر، الصفحات ١٠٢-١٠٦ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les83.json",
+   "edits": [
+    {
+     "path": "7.#g7en_05_03.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, pages 43-44"
+    },
+    {
+     "path": "7.#g7en_15_01.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 15 Then and Now, pages 134-135"
+    },
+    {
+     "path": "7.#g7en_16_02.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 144"
+    },
+    {
+     "path": "8.#g8en_03_06.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 3 Who's Who, page 24"
+    },
+    {
+     "path": "8.#g8en_04_02.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Favorite Pastimes, pages 28-29"
+    },
+    {
+     "path": "9.#g9isl_13_07.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس السابع، الصفحات ١٩٣-١٩٤ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_27_09.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس التاسع، الصفحات ١٤٦-١٤٧ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les84.json",
+   "edits": [
+    {
+     "path": "7.#g7en_08_04.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 8 What Are You Doing?, page 68"
+    },
+    {
+     "path": "7.#g7en_12_01.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 12 What Can You Do There?, pages 102-103"
+    },
+    {
+     "path": "7.#g7math_08_05.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٨ (طبعة ١٤٤٨هـ)، الصفحات ١٢٣-١٢٥"
+    },
+    {
+     "path": "9.#g9en_04_01.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 38-39"
+    },
+    {
+     "path": "9.#g9en_05_04.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 5: Since When?, pages 53"
+    },
+    {
+     "path": "9.#g9en_10_05.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 116-117"
+    },
+    {
+     "path": "9.#g9en_11_01.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 11: Making Choices, pages 120-121"
+    },
+    {
+     "path": "9.#g9isl_10_09.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس التاسع، الصفحات ١٤٤-١٤٦ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_12_04.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس الرابع، الصفحات ١٧٩-١٨١ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_34_12.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثاني عشر، الصفحات ٢٠٧-٢٠٨ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les86.json",
+   "edits": [
+    {
+     "path": "7.#g7en_01_03.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Good Morning!, page 5"
+    },
+    {
+     "path": "7.#g7en_13_06.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 13 What Are You Going To Wear There?, pages 124"
+    },
+    {
+     "path": "7.#g7en_16_05.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 16 What Did You Do Last Week?, pages 147"
+    },
+    {
+     "path": "7.#g7math_06_02.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٦ (طبعة ١٤٤٨هـ)، الصفحات ٤٩-٥٤"
+    },
+    {
+     "path": "8.#g8en_01_07.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 9"
+    },
+    {
+     "path": "9.#g9ar2_04_09.src",
+     "value": "صياغة ذاتية من كتاب لغتي للصف الثالث المتوسط، الوحدة الرابعة (قضايا العمل)، الدرس النحوي الثالث وورشة الاقتباس، الفصل الدراسي الثاني (طبعة ١٤٤٨هـ)، الصفحات ٦٥–٧٨"
+    },
+    {
+     "path": "9.#g9ar2_06_04.src",
+     "value": "صياغة ذاتية من كتاب لغتي للصف الثالث المتوسط، الوحدة السادسة (الثورة المعلوماتية)، الفصل الدراسي الثاني (طبعة ١٤٤٨هـ)، الصفحات ٢٣٣–٢٣٩"
+    },
+    {
+     "path": "9.#g9en_08_01.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 84-85"
+    },
+    {
+     "path": "9.#g9en_10_03.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 10: Who Used My Toothpaste?, pages 114"
+    }
+   ]
+  },
+  {
+   "file": "les87.json",
+   "edits": [
+    {
+     "path": "7.#g7en_04_03.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 4 Around the World, pages 29-30"
+    },
+    {
+     "path": "7.#g7en_06_01.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 6 Is There a View?, pages 48-49"
+    },
+    {
+     "path": "7.#g7en_14_06.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 14 Let's Celebrate, pages 132"
+    },
+    {
+     "path": "8.#g8en_09_04.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 9 Let's Go Out, page 82"
+    },
+    {
+     "path": "8.#g8en_16_exp_04.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, pages 152-153"
+    },
+    {
+     "path": "9.#g9en_02_06.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 2: Life Stories, pages 20"
+    },
+    {
+     "path": "9.#g9en_04_06.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 46"
+    }
+   ]
+  },
+  {
+   "file": "les88.json",
+   "edits": [
+    {
+     "path": "7.#g7en_05_05.src",
+     "value": "Own wording, based on the Grade 7 English book SuperGoal 1 Student Book (Ministry of Education edition, 1448 AH), Unit 5 Families, Families, page 45"
+    },
+    {
+     "path": "7.#g7math_04_05.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٤ (طبعة ١٤٤٨هـ)، الصفحات ١٦١-١٦٦"
+    },
+    {
+     "path": "7.#g7math_09_09.src",
+     "value": "صياغة ذاتية من كتاب الرياضيات للصف الأول المتوسط، الفصل ٩ (طبعة ١٤٤٨هـ)، الصفحات ١٩٣-١٩٦"
+    },
+    {
+     "path": "8.#g8en_01_06.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 1 Are You Here on Vacation?, page 8"
+    },
+    {
+     "path": "8.#g8en_06_01.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 6 What Was It Like?, pages 48-49"
+    },
+    {
+     "path": "8.#g8en_16_01.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 16 Have You Ever...?, pages 140-141"
+    },
+    {
+     "path": "8.#g8en_16_exp_03.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Expansion Units 13-16, page 151"
+    },
+    {
+     "path": "9.#g9isl_04_10.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس العاشر، الصفحات ٤٦-٥٠ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_07_04.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الأول، التوحيد، الدرس الرابع، الصفحات ٧٦-٧٨ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_26_06.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس السادس، الصفحات ١٣٧-١٣٩ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_27_08.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثامن، الصفحات ١٤٤-١٤٥ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_29_13.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثالث عشر، الصفحات ١٥٨-١٦٠ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    },
+    {
+     "path": "9.#g9isl_34_11.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الحادي عشر، الصفحات ٢٠٤-٢٠٦ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les90.json",
+   "edits": [
+    {
+     "path": "8.#g8en_11_03.src",
+     "value": "Own wording, based on the Grade 8 English book SuperGoal 2 Student Book (Ministry of Education edition, 1448 AH), Unit 11 There's No Comparison, pages 97-98"
+    }
+   ]
+  },
+  {
+   "file": "les94.json",
+   "edits": [
+    {
+     "path": "9.#g9en_08_03.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 8: Drive Slowly!, pages 88"
+    },
+    {
+     "path": "9.#g9isl_24_13.src",
+     "value": "صياغة ذاتية من كتاب الدراسات الإسلامية للصف الثالث المتوسط، الجزء الثاني، التوحيد، الدرس الثالث عشر، الصفحات ١١٠-١١٢ (طبعة ١٤٤٨هـ) من منصة شواهد؛ محتوى شرعي يعرض بمستوى الموضوعات دون نقل نصوص الآيات والأحاديث"
+    }
+   ]
+  },
+  {
+   "file": "les97.json",
+   "edits": [
+    {
+     "path": "9.#g9en_04_07.src",
+     "value": "Own wording, based on the Grade 9 English book SuperGoal 3 Student Book (Ministry of Education edition, 1448 AH), Unit 4: What Do I Need to Buy?, pages 45-47"
+    }
+   ]
+  }
+ ]
+}
