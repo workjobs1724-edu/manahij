@@ -422,7 +422,7 @@ var AC=(L.sc&&L.sc.au&&L.sc.au.length)?L.sc.au:(AUDL[L.id]||audCodes(x.text));
  b.innerHTML=o+(L.id=="eng1"?'</div>':'')+'<p class="note">Listening text and recording are our own (not the book\'s audio). Prepared by: المشرف الأكاديمي محمد مصباح.</p></div>'}
 function obj(){var L=st.l,ar=L.lang=="ar",b=document.getElementById("body");
  var o='<div dir="'+dirOf(L)+'"><div class="box"><h3>'+(ar?'🎯 نواتج التعلم':'🎯 Learning outcomes')+'</h3><ol>';L.outcomes.forEach(function(x){o+='<li>'+h(x)+'</li>'});
- o+='</ol></div><div class="hook">'+h(L.hook.q)+'</div><p class="hint" style="font-size:15px;margin:8px 2px">'+h(L.hook.a)+'</p><div class="box"><h3>'+(ar?'📚 المفردات':'📚 Key words')+'</h3>'+vocabHtml(L)+'</div><p class="note">'+h(L.src)+'</p></div>';
+ o+='</ol></div><div class="hook">'+h(L.hook.q)+'</div><p class="hint" style="font-size:15px;margin:8px 2px">'+h(L.hook.a)+'</p><div class="box"><h3>'+(ar?'📚 المفردات':'📚 Key words')+'</h3>'+vocabHtml(L)+'</div>'+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';
  b.innerHTML=o+'<div style="text-align:center"><button class="btn" onclick="setTab(\'learn\')">'+(ar?'ابدأ الشرح ◂':'Start the lesson ›')+'</button></div>'}
  
 var XSVG={};
@@ -551,7 +551,7 @@ function tch(){var L=st.l,rtl=L.lang=="ar",t=L.teacher,b=document.getElementById
  var o='<div dir="'+dirOf(L)+'" class="box"><h3>'+(rtl?'ملاحظات المعلم':'Teacher notes')+'</h3>';
  function row(a,v){return '<p><b>'+a+'</b> '+h(v)+'</p>'}
  o+=row(rtl?'المدة:':'Time:',L.time)+row(rtl?'المواد:':'Materials:',t.materials)+row(rtl?'سير الحصة:':'Flow:',t.flow)+'<p><b>'+(rtl?'أخطاء شائعة:':'Common mistakes:')+'</b></p><ul>';
- t.misconceptions.forEach(function(x){o+='<li>'+h(x)+'</li>'});o+='</ul>'+row(rtl?'تمايز:':'Differentiation:',t.diff)+'<p class="note">'+h(L.src)+'</p></div>';b.innerHTML=o}
+ t.misconceptions.forEach(function(x){o+='<li>'+h(x)+'</li>'});o+='</ul>'+row(rtl?'تمايز:':'Differentiation:',t.diff)+'+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';b.innerHTML=o}
 var EX={sp:"onion",ob:4,fc:0};
 var SPEC=[{k:"onion",n:"بشرة البصل (صبغة اليود)",note:"خلايا نباتية مستطيلة مرصوصة، ويظهر جدار الخلية والنواة."},{k:"cheek",n:"خلايا الخد (صبغة زرقاء)",note:"خلايا حيوانية مسطحة غير منتظمة، لكل خلية نواة داكنة."},{k:"cork",n:"شريحة فلين",note:"بقايا جدران خلايا نباتية ميتة تشبه قرص العسل، كما رآها هوك."}];
 function exp(){var e=st.l.exp;if(e=="diffusion")return expDif();if(e=="microscope")return expMic();if(e&&typeof e=="object")expGen(e);else document.getElementById("body").innerHTML="";simRun()}
