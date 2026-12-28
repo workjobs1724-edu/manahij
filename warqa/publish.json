@@ -1150,5 +1150,17 @@
   "size": 847026,
   "sha256": "dc5102e3e7b29cee79d31d28eac1e40272fcb730e264848edd16c5955288b33c",
   "drive_id": "1Rt7A12TEBArOp4sl9UT0c9SntLBd5Xd3"
+ },
+ {
+  "path": "warqa/g8/t1/ar-review.pdf",
+  "size": 1606868,
+  "sha256": "b266b4c02682af69d75434a43258132b468aaa1422246f526633d736a3460f94",
+  "drive_id": "1uQPWWWz-INchr2BYos4Bco45FHE_GRgz"
+ },
+ {
+  "path": "warqa/g8/t1/tj-review.pdf",
+  "size": 1251212,
+  "sha256": "2c3706d1080a7e1167589a131db43dc91d47ae59fcb4b8c5cba0ae1451fdb0b3",
+  "drive_id": "1CgCQosEdlr3aey4dQcsmtzOk0unQ-ndw"
  }
 ]
