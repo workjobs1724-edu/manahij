@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نماذج الاختبارات — المناهج التفاعلية</title>
+<title>نماذج تدريب — المناهج التفاعلية</title>
 <style>
 :root{--g:#0e6b4a;--g2:#0b5c40;--bg:#f6f7f5;--ink:#1d2321;--line:#d9ded9}
 *{box-sizing:border-box}
@@ -48,8 +48,8 @@ footer{text-align:center;font-size:12px;color:#7b857f;padding:22px 10px}
 <body>
 <header>
   <div>
-    <h1>نماذج الاختبارات</h1>
-    <div class="sub">أسئلة رسمية مجمّعة — تدريب بتصحيح فوري</div>
+    <h1>نماذج تدريب</h1>
+    <div class="sub">نماذج تدريب بتصحيح فوري — مش ورقة اختبار</div>
   </div>
   <a href="../index.html">‹ رجوع للموقع</a>
   <a href="../warqa/">أوراق العمل</a>
@@ -105,7 +105,7 @@ function renderHome(){
     h+='</div>';
   }
   if(st.g&&st.s){
-    h+='<h2>النماذج</h2><div class="list" id="mlist"><div class="item"><b>جارٍ التحميل…</b></div></div>';
+    h+='<h2>نماذج التدريب</h2><div class="list" id="mlist"><div class="item"><b>جارٍ التحميل…</b></div></div>';
   }
   app.innerHTML=h;
   Array.prototype.forEach.call(app.querySelectorAll("[data-g]"),function(b){b.onclick=function(){st.g=+b.getAttribute("data-g");st.s=null;renderHome()}});
