@@ -1102,5 +1102,23 @@
   "drive_id": "1rq7UOqLpzjyMdPyby3912zKjVTk-Q3Wv",
   "size": 2794943,
   "sha256": "3c3b1ce40d33037e1cc06ad9ce92199cd838322ec0563f58f92a53f83c948ecd"
+ },
+ {
+  "path": "warqa/g2/t2/math-review.pdf",
+  "drive_id": "11ot_BVVxF0cDiPHPRBdfkgslFomxVlwK",
+  "size": 1183823,
+  "sha256": "f77a9f7ab9c409b8fa975a40257e7fc2d15c2f4a4090b8a9d6b9ba280125d1d1"
+ },
+ {
+  "path": "warqa/g5/t2/islamic-review.pdf",
+  "drive_id": "1yBjTLZITp-lD2QozyXcF2CA7S4gp66Or",
+  "size": 1573726,
+  "sha256": "46d9db250290e9d5d9e16b6d50577a7d1eb13c2421cf643d370a6e08c7b5fc63"
+ },
+ {
+  "path": "warqa/g6/t2/social-review.pdf",
+  "drive_id": "1NFz1TyV_35e10pLEUlUHj8v3lmwv5mNK",
+  "size": 1184179,
+  "sha256": "40c5dd482d03ef978abd019f3941b2472be011a5a406bcd84e979414f643bd10"
  }
 ]
