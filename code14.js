@@ -11,7 +11,7 @@
 })();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
-var V='43e',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
+var V='43f',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
 function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null}catch(e){return null}}
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
@@ -90,15 +90,12 @@ window.lesson=function(i){
       if(b.getAttribute('dir')!==d) b.setAttribute('dir',d);
     }catch(e){}
   }
-  function boot(){
+  function start(){
     fix();
-    try{
-      var b=document.getElementById('body');
-      if(b&&!b.__dirObs){b.__dirObs=1;new MutationObserver(fix).observe(b,{childList:true,subtree:true});}
-    }catch(e){}
-    setTimeout(fix,300);setTimeout(fix,1200);setTimeout(fix,2500);
-    try{var iv=setInterval(fix,400);setTimeout(function(){clearInterval(iv)},20000);}catch(e){}
+    var n=0, iv=setInterval(function(){fix(); if(++n>200) clearInterval(iv);}, 300);
   }
-  if(document.readyState==='complete') boot(); else window.addEventListener('load',boot);
-  document.addEventListener('click',function(){setTimeout(fix,80)},true);
+  if(document.readyState==='complete'||document.readyState==='interactive') start();
+  else document.addEventListener('DOMContentLoaded', start);
+  window.addEventListener('load', start);
+  document.addEventListener('click',function(){fix();setTimeout(fix,120);setTimeout(fix,500);},true);
 })();
