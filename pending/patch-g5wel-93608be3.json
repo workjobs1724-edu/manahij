@@ -1,0 +1,52 @@
+{
+ "note": "نصوص استماع Welcome لصف ٥ (W.2/W.3/W.4) في scmap.json — المصدر كتاب الطالب (s=sb)",
+ "files": [
+  {
+   "file": "scmap.json",
+   "edits": [
+    {
+     "path": "g5eng_0_1.as",
+     "upsert": true,
+     "value": [
+      {
+       "c": "W.2",
+       "t": "Chorus\nHello everybody.\nWelcome back to school!\nYou’ll learn a whole lot more,\nand you’ll make some new friends, too!\n\nThe All Sorts are here again\nto help you through the year.\nWe’ll learn and create together.\nWe’ll have fun, so have no fear!\n\nChorus\n\nYou’ll learn new songs and games,\nand read new stories, too.\nJust wait and see what the teachers\nhave prepared for you!\n\nChorus\n\nHELLO!",
+       "s": "sb"
+      },
+      {
+       "c": "W.3",
+       "t": "Chorus\nHello everybody.\nWelcome back to school!\nYou’ll learn a whole lot more,\nand you’ll make some new friends, too!\n\nThe All Sorts are here again\nto help you through the year.\nWe’ll learn and create together.\nWe’ll have fun, so have no fear!\n\nChorus\n\nYou’ll learn new songs and games,\nand read new stories, too.\nJust wait and see what the teachers\nhave prepared for you!\n\nChorus\n\nHELLO!",
+       "s": "sb"
+      },
+      {
+       "c": "W.4",
+       "t": "When is the food festival this year?\nI think it’s early in September.\nThe date is on the school calendar. Let’s check!\nIt’s not in January, February, or March.\nLook! It’s on November 16th. That’s three months from now.\nWhat’s that in hours, Glo?\nWell, there are seven hundred thirty hours in a month, so it’s more than one thousand hours!\nWe should get to class!\nHow long does it take to get there?\nAbout two minutes.\nIt’s 1:30. Why are you late? Class started ten minutes ago!\nSorry, Ms. Smith!",
+       "s": "sb"
+      }
+     ]
+    },
+    {
+     "path": "g5eng_0_3.as",
+     "upsert": true,
+     "value": [
+      {
+       "c": "W.2",
+       "t": "Chorus\nHello everybody.\nWelcome back to school!\nYou’ll learn a whole lot more,\nand you’ll make some new friends, too!\n\nThe All Sorts are here again\nto help you through the year.\nWe’ll learn and create together.\nWe’ll have fun, so have no fear!\n\nChorus\n\nYou’ll learn new songs and games,\nand read new stories, too.\nJust wait and see what the teachers\nhave prepared for you!\n\nChorus\n\nHELLO!",
+       "s": "sb"
+      },
+      {
+       "c": "W.3",
+       "t": "Chorus\nHello everybody.\nWelcome back to school!\nYou’ll learn a whole lot more,\nand you’ll make some new friends, too!\n\nThe All Sorts are here again\nto help you through the year.\nWe’ll learn and create together.\nWe’ll have fun, so have no fear!\n\nChorus\n\nYou’ll learn new songs and games,\nand read new stories, too.\nJust wait and see what the teachers\nhave prepared for you!\n\nChorus\n\nHELLO!",
+       "s": "sb"
+      },
+      {
+       "c": "W.4",
+       "t": "When is the food festival this year?\nI think it’s early in September.\nThe date is on the school calendar. Let’s check!\nIt’s not in January, February, or March.\nLook! It’s on November 16th. That’s three months from now.\nWhat’s that in hours, Glo?\nWell, there are seven hundred thirty hours in a month, so it’s more than one thousand hours!\nWe should get to class!\nHow long does it take to get there?\nAbout two minutes.\nIt’s 1:30. Why are you late? Class started ten minutes ago!\nSorry, Ms. Smith!",
+       "s": "sb"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
