@@ -166,12 +166,15 @@ function renderQuiz(){
   app.innerHTML=h;
   document.getElementById("back").onclick=function(){st.model=null;renderHome()};
   Array.prototype.forEach.call(app.querySelectorAll(".opt"),function(l){
-    l.onclick=function(){
+    function pick(){
       var card=l.closest(".card"),i=+card.getAttribute("data-i");
       Array.prototype.forEach.call(card.querySelectorAll(".opt"),function(x){x.classList.remove("sel")});
       l.classList.add("sel");
       st.state[i].v=+l.getAttribute("data-j");
-    };
+    }
+    l.onclick=pick;
+    var inp=l.querySelector("input");
+    if(inp){ inp.onchange=pick; }
   });
   Array.prototype.forEach.call(app.querySelectorAll("[data-in]"),function(inp){
     inp.oninput=function(){st.state[+inp.getAttribute("data-in")].v=inp.value};
@@ -207,14 +210,17 @@ function gradeAll(){
     if(ok===true){right++;graded++;r.textContent="✔ إجابة صحيحة";r.className="res ok"}
     else if(ok===false){graded++;r.textContent="✖ إجابة غير صحيحة";r.className="res no"}
     else if(it.t==="open"&&s.v){r.textContent="قارن إجابتك بالإجابة النموذجية";r.className="res"}
-    if(cor!==""&&(ok===false||it.t==="open")){
+    if(cor!==""&&(ok===false||(it.t==="open"&&s.v))){
       ab.style.display="block";
       ab.innerHTML='<b>الإجابة:</b> '+esc(Array.isArray(cor)?cor.join(" / "):cor);
     }
     s.done=true;
   });
   var sc=document.getElementById("score");
-  sc.textContent="النتيجة: "+right+" من "+graded+(graded<st.items.length?" (+"+(st.items.length-graded)+" مقالية للمراجعة)":"");
+  var unans=0;
+  st.items.forEach(function(it,i){ var s=st.state[i]; if(s.v===null||s.v===undefined||s.v==="") unans++; });
+  var wrong=graded-right;
+  sc.textContent="النتيجة: صحيح "+right+" · خطأ "+wrong+" · لم تُجب "+unans+" · الإجمالي "+st.items.length;
 }
 renderHome();
 })();
