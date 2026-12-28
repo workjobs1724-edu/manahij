@@ -1,0 +1,896 @@
+{
+ "note": "g2 english: convert 209 source references/hints to English",
+ "files": [
+  {
+   "file": "les100.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_01_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_01_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_01_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_01_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_01_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_01_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.68"
+    },
+    {
+     "path": "2.#g2en2_02_01.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.72"
+    },
+    {
+     "path": "2.#g2en2_02_01.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.72"
+    },
+    {
+     "path": "2.#g2en2_02_01.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.72"
+    },
+    {
+     "path": "2.#g2en2_02_01.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.73"
+    },
+    {
+     "path": "2.#g2en2_02_01.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.73"
+    },
+    {
+     "path": "2.#g2en2_02_01.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.73"
+    },
+    {
+     "path": "2.#g2en2_02_01.exit.2.hint",
+     "value": "Source: Grade 2 English, Term 2 — Traffic signs"
+    }
+   ]
+  },
+  {
+   "file": "les12.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_01_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.66"
+    },
+    {
+     "path": "2.#g2en2_01_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.66"
+    },
+    {
+     "path": "2.#g2en2_01_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.66"
+    },
+    {
+     "path": "2.#g2en2_01_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.66"
+    },
+    {
+     "path": "2.#g2en2_01_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.66"
+    }
+   ]
+  },
+  {
+   "file": "les20.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_06_03.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.guided.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.3.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.4.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.50"
+    },
+    {
+     "path": "2.#g2en2_06_03.quiz.5.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.51"
+    }
+   ]
+  },
+  {
+   "file": "les35.json",
+   "edits": [
+    {
+     "path": "2.#g2eng_01.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Introduction: Classroom English, pp.2-3"
+    },
+    {
+     "path": "2.#g2eng_01.guided.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Introduction: Classroom English, pp.2-3"
+    },
+    {
+     "path": "2.#g2eng_01.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Introduction: Classroom English, pp.2-3"
+    },
+    {
+     "path": "2.#g2eng_01.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Introduction: Classroom English, pp.2-3"
+    },
+    {
+     "path": "2.#g2eng_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.64"
+    },
+    {
+     "path": "2.#g2eng_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.64"
+    },
+    {
+     "path": "2.#g2eng_02.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.65"
+    },
+    {
+     "path": "2.#g2eng_02.guided.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.65"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.65"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.65"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.65"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.67"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.4.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.67"
+    },
+    {
+     "path": "2.#g2eng_02.quiz.5.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.66"
+    },
+    {
+     "path": "2.#g2eng_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.69"
+    },
+    {
+     "path": "2.#g2eng_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.69"
+    },
+    {
+     "path": "2.#g2eng_03.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.69"
+    },
+    {
+     "path": "2.#g2eng_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.69"
+    },
+    {
+     "path": "2.#g2eng_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.69"
+    },
+    {
+     "path": "2.#g2eng_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 1 (Feelings), p.68"
+    },
+    {
+     "path": "2.#g2eng_04.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.72"
+    },
+    {
+     "path": "2.#g2eng_04.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.72"
+    },
+    {
+     "path": "2.#g2eng_04.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.72"
+    },
+    {
+     "path": "2.#g2eng_04.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.73"
+    },
+    {
+     "path": "2.#g2eng_04.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.73"
+    },
+    {
+     "path": "2.#g2eng_05.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.74"
+    },
+    {
+     "path": "2.#g2eng_05.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.74"
+    },
+    {
+     "path": "2.#g2eng_05.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.74"
+    },
+    {
+     "path": "2.#g2eng_05.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.74"
+    },
+    {
+     "path": "2.#g2eng_05.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.75"
+    },
+    {
+     "path": "2.#g2eng_05.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 2 (Things We Wear), p.77"
+    },
+    {
+     "path": "2.#g2eng_06.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), pp.80-81"
+    },
+    {
+     "path": "2.#g2eng_06.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.81"
+    },
+    {
+     "path": "2.#g2eng_06.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.80"
+    },
+    {
+     "path": "2.#g2eng_06.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.80"
+    },
+    {
+     "path": "2.#g2eng_06.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.80"
+    },
+    {
+     "path": "2.#g2eng_07.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.82"
+    },
+    {
+     "path": "2.#g2eng_07.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.82"
+    },
+    {
+     "path": "2.#g2eng_07.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.83"
+    },
+    {
+     "path": "2.#g2eng_07.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.84"
+    },
+    {
+     "path": "2.#g2eng_07.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.84"
+    },
+    {
+     "path": "2.#g2eng_07.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 3 (Things We Do), p.85"
+    },
+    {
+     "path": "2.#g2eng_08.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.88"
+    },
+    {
+     "path": "2.#g2eng_08.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.88"
+    },
+    {
+     "path": "2.#g2eng_08.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.88"
+    },
+    {
+     "path": "2.#g2eng_08.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.88"
+    },
+    {
+     "path": "2.#g2eng_08.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.89"
+    },
+    {
+     "path": "2.#g2eng_09.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.92"
+    },
+    {
+     "path": "2.#g2eng_09.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.92"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.92"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.92"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.93"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.93"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.4.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.93"
+    },
+    {
+     "path": "2.#g2eng_09.quiz.5.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 4 (Beautiful Nature), p.93"
+    },
+    {
+     "path": "2.#g2eng_10.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.96"
+    },
+    {
+     "path": "2.#g2eng_10.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.96"
+    },
+    {
+     "path": "2.#g2eng_10.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.97"
+    },
+    {
+     "path": "2.#g2eng_10.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.97"
+    },
+    {
+     "path": "2.#g2eng_10.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.97"
+    },
+    {
+     "path": "2.#g2eng_11.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.98"
+    },
+    {
+     "path": "2.#g2eng_11.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.98"
+    },
+    {
+     "path": "2.#g2eng_11.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.98"
+    },
+    {
+     "path": "2.#g2eng_11.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.98"
+    },
+    {
+     "path": "2.#g2eng_11.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.99"
+    },
+    {
+     "path": "2.#g2eng_11.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.99"
+    },
+    {
+     "path": "2.#g2eng_11.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.99"
+    },
+    {
+     "path": "2.#g2eng_12.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.100"
+    },
+    {
+     "path": "2.#g2eng_12.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.100"
+    },
+    {
+     "path": "2.#g2eng_12.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.100"
+    },
+    {
+     "path": "2.#g2eng_12.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.100"
+    },
+    {
+     "path": "2.#g2eng_12.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.100"
+    },
+    {
+     "path": "2.#g2eng_12.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 1 (hululktaab.com) — Unit 5 (Friends, Actions, Things), p.101"
+    },
+    {
+     "path": "2.#g2eng_13.quiz.5.hint",
+     "value": "It starts with wh"
+    },
+    {
+     "path": "2.#g2eng_14.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: ph, p.20"
+    },
+    {
+     "path": "2.#g2eng_14.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: ph, p.20"
+    },
+    {
+     "path": "2.#g2eng_14.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: ph, p.20"
+    },
+    {
+     "path": "2.#g2eng_15.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: sn و sh, p.28"
+    },
+    {
+     "path": "2.#g2eng_15.guided.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: sn و sh, p.28"
+    },
+    {
+     "path": "2.#g2eng_15.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: sn و sh, p.28"
+    },
+    {
+     "path": "2.#g2eng_15.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: sn و sh, p.28"
+    },
+    {
+     "path": "2.#g2eng_15.quiz.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 1 (hululktaab.com) — Sounds and Letters: sn و sh, p.28"
+    }
+   ]
+  },
+  {
+   "file": "les38.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_03_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    },
+    {
+     "path": "2.#g2en2_03_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    },
+    {
+     "path": "2.#g2en2_03_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    },
+    {
+     "path": "2.#g2en2_03_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    },
+    {
+     "path": "2.#g2en2_03_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    },
+    {
+     "path": "2.#g2en2_03_03.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.86"
+    }
+   ]
+  },
+  {
+   "file": "les46.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_04_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.94"
+    },
+    {
+     "path": "2.#g2en2_04_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.94"
+    },
+    {
+     "path": "2.#g2en2_04_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.94"
+    },
+    {
+     "path": "2.#g2en2_04_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.94"
+    },
+    {
+     "path": "2.#g2en2_04_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.95"
+    },
+    {
+     "path": "2.#g2en2_04_03.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.95"
+    }
+   ]
+  },
+  {
+   "file": "les81.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_06_02.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.46"
+    },
+    {
+     "path": "2.#g2en2_06_02.guided.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.46"
+    },
+    {
+     "path": "2.#g2en2_06_02.guided.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.46"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.46"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.46"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.47"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.3.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.47"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.4.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.47"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.5.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.49"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.6.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.49"
+    },
+    {
+     "path": "2.#g2en2_06_02.quiz.7.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.48"
+    }
+   ]
+  },
+  {
+   "file": "les86.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_02_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.74"
+    },
+    {
+     "path": "2.#g2en2_02_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.74"
+    },
+    {
+     "path": "2.#g2en2_02_03.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.74"
+    },
+    {
+     "path": "2.#g2en2_02_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.79"
+    },
+    {
+     "path": "2.#g2en2_02_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.79"
+    },
+    {
+     "path": "2.#g2en2_02_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.79"
+    },
+    {
+     "path": "2.#g2en2_02_03.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.79"
+    },
+    {
+     "path": "2.#g2en2_02_03.quiz.4.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.79"
+    }
+   ]
+  },
+  {
+   "file": "les91.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_01_01.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.64"
+    },
+    {
+     "path": "2.#g2en2_01_01.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.64"
+    },
+    {
+     "path": "2.#g2en2_01_01.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.64"
+    },
+    {
+     "path": "2.#g2en2_01_01.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.65"
+    },
+    {
+     "path": "2.#g2en2_01_01.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.65"
+    },
+    {
+     "path": "2.#g2en2_01_01.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 1 (Wild Animals), p.65"
+    },
+    {
+     "path": "2.#g2en2_02_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.76"
+    },
+    {
+     "path": "2.#g2en2_02_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.76"
+    },
+    {
+     "path": "2.#g2en2_02_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.76"
+    },
+    {
+     "path": "2.#g2en2_02_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.77"
+    },
+    {
+     "path": "2.#g2en2_02_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.77"
+    },
+    {
+     "path": "2.#g2en2_02_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 2 (From Here to There), p.77"
+    },
+    {
+     "path": "2.#g2en2_03_01.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_01.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_01.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_01.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_01.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_01.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.81"
+    },
+    {
+     "path": "2.#g2en2_03_01.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.80"
+    },
+    {
+     "path": "2.#g2en2_03_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.83"
+    },
+    {
+     "path": "2.#g2en2_03_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.83"
+    },
+    {
+     "path": "2.#g2en2_03_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.82"
+    },
+    {
+     "path": "2.#g2en2_03_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.82"
+    },
+    {
+     "path": "2.#g2en2_03_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.82"
+    },
+    {
+     "path": "2.#g2en2_03_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 3 (My House), p.84"
+    },
+    {
+     "path": "2.#g2en2_04_01.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.91"
+    },
+    {
+     "path": "2.#g2en2_04_01.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.91"
+    },
+    {
+     "path": "2.#g2en2_04_01.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.91"
+    },
+    {
+     "path": "2.#g2en2_04_01.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.91"
+    },
+    {
+     "path": "2.#g2en2_04_01.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.88"
+    },
+    {
+     "path": "2.#g2en2_04_01.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.90"
+    },
+    {
+     "path": "2.#g2en2_04_01.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.90"
+    },
+    {
+     "path": "2.#g2en2_04_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.92"
+    },
+    {
+     "path": "2.#g2en2_04_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.92"
+    },
+    {
+     "path": "2.#g2en2_04_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.92"
+    },
+    {
+     "path": "2.#g2en2_04_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.92"
+    },
+    {
+     "path": "2.#g2en2_04_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.93"
+    },
+    {
+     "path": "2.#g2en2_04_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 4 (My Things), p.93"
+    },
+    {
+     "path": "2.#g2en2_05_01.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.guided.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_01.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.97"
+    },
+    {
+     "path": "2.#g2en2_05_02.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    },
+    {
+     "path": "2.#g2en2_05_02.quiz.4.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.100"
+    }
+   ]
+  },
+  {
+   "file": "les97.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_06_01.guided.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.43"
+    },
+    {
+     "path": "2.#g2en2_06_01.guided.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.43"
+    },
+    {
+     "path": "2.#g2en2_06_01.guided.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.43"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.0.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.43"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.1.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.44"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.2.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.44"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.3.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.45"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.4.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.45"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.5.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.42"
+    },
+    {
+     "path": "2.#g2en2_06_01.quiz.6.hint",
+     "value": "Source: Student's Book answer key, Grade 2 English, Term 2 (hululktaab.com) — Phonics Practice, p.42"
+    }
+   ]
+  },
+  {
+   "file": "les99.json",
+   "edits": [
+    {
+     "path": "2.#g2en2_05_03.guided.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.99"
+    },
+    {
+     "path": "2.#g2en2_05_03.guided.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.99"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.0.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.99"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.1.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.99"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.2.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.102"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.3.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.102"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.4.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.102"
+    },
+    {
+     "path": "2.#g2en2_05_03.quiz.5.hint",
+     "value": "Source: Workbook answer key, Grade 2 English, Term 2 (hululktaab.com) — Unit 5 (My Day, Animals, Places), p.102"
+    }
+   ]
+  }
+ ]
+}
