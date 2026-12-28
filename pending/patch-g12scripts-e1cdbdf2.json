@@ -1,0 +1,274 @@
+{
+ "note": "g1-2 audio scripts re-extracted: 66 text updates (12 completed, rest line breaks). au untouched. skipped 2 regressions (greek letter, workbook label).",
+ "files": [
+  {
+   "file": "scmap.json",
+   "edits": [
+    {
+     "path": "g1en_01.as.0.t",
+     "value": "1. Teacher: Welcome!\n2. Teacher: Put your bags away.\n3. Teacher: Take out your pencils.\n4. Teacher: Take out your books.\n5. Teacher: Please take a seat.\n6. Teacher: Please open the window.\n7. Boy 1: Okay.\n8. Teacher: Thank you.\n9. Boy 1: You’re welcome."
+    },
+    {
+     "path": "g1en_02.as.0.t",
+     "value": "Teacher: Hello.\nHi.\nWhat’s your name?\nMy name’s Labeeba.\nGirl 1: Hello.\nGirl 2: Hi.\nGirl 1: What’s your name?\nGirl 2: My name’s Labeeba."
+    },
+    {
+     "path": "g1en_03.as.0.t",
+     "value": "Teacher: Hello, hello, hello. How are you?\nI’m fine.\nI’m fine.\nI’m fine, thank you. And you?\nHello, hello, hello. How are you?\nI’m fine.\nI’m fine.\nI’m fine, thank you. And you?"
+    },
+    {
+     "path": "g1en_03.as.1.t",
+     "value": "Teacher/Boys 1, 2, 3: 1. I’m, I’m, I’m\n2. fine, fine, fine\n3. thank you, thank you, thank you"
+    },
+    {
+     "path": "g1en_03.as.2.t",
+     "value": "Teacher: Good-bye, good-bye,\nGood-bye to you.\nGood-bye, good-bye.\nOh, see you again."
+    },
+    {
+     "path": "g1en_03.as.3.t",
+     "value": "Teacher: Are you ready? Let’s start!\nBoy 1: How are you?\nBoy 2: I’m fine, thank you.\nBoy 2: How are you?\nBoy 3: I’m fine, thank you.\nBoy 3: How are you?\nBoy 4: I’m fine, thank you.\nBoy 4: How are you?\nBoy 5: I’m fine, thank you.\nBoy 5: How are you?\nBoy 6: I’m fine, thank you.\nBoy 6: How are you?\nBoy 7: I’m fine, thank you.\nBoy 7: How are you?\nBoy 8: I’m fine, thank you.\nAll boys: We’re finished!\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g1en_04.as.0.t",
+     "value": "Teacher: What’s this color?\nTeacher: 1. Red, red, red!\n2. Orange, orange, orange!\n3. Yellow, yellow, yellow!\n4. Green, green, green!\n5. Blue, blue, blue!\n6. Purple, purple, purple!\n7. Pink, pink, pink!\n8. White, white, white!\n9. Black, black, black!\n10. Brown, brown, brown!"
+    },
+    {
+     "path": "g1en_04.as.1.t",
+     "value": "Teacher: Red and yellow and pink and blue,\nPurple and orange and green.\nI can see a rainbow,\nSee a rainbow,\nSee a rainbow now."
+    },
+    {
+     "path": "g1en_04.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nTeacher: Touch something ... yellow.\nTouch something ... red.\nTouch something ... purple.\nTouch something ... green.\nTouch something ... blue.\nTeacher: Okay! Good! Let’s play for real!"
+    },
+    {
+     "path": "g1en_05.as.0.t",
+     "value": "1.\nTeacher: Close your eyes!\nOkay!\nTeacher: Close your eyes!\nOkay!\nBoy 1: Close your eyes!\nLabeeb: Okay!\n2.\nTeacher: Open your eyes!\nOkay!\nTeacher: Open your eyes!\nOkay!\nBoy 2: Open your eyes!\nLabeeb: Okay!\n3.\nTeacher: Raise your hands!\nOkay!\nTeacher: Raise your hands!\nOkay!\nBoy 3: Raise your hands!\nLabeeb: Okay!\n4.\nTeacher: Clap your hands!\nOkay!\nTeacher: Clap your hands!\nOkay!\nBoy 4: Clap your hands!\nLabeeb: Okay!"
+    },
+    {
+     "path": "g1en_05.as.1.t",
+     "value": "Teacher: Are you ready? Let’s start!\nTeacher: Raise your hands!\nClose your eyes!\nOpen your eyes!\nClap your hands!\nTeacher: Let’s do it again!\nRaise your hands!\nClose your eyes!\nOpen your eyes!\nClap your hands!\nTeacher: Let’s do it again!\nRaise your hands!\nClose your eyes!\nOpen your eyes!\nClap your hands!\nTeacher: Okay! Good! Let’s play for real!"
+    },
+    {
+     "path": "g1en_06.as.0.t",
+     "value": "Teacher: Head, shoulders, knees, and toes.\nKnees and toes.\nHead, shoulders, knees, and toes.\nKnees and toes.\nEyes and ears and mouth and nose.\nHead, shoulders, knees, and toes.\nKnees and toes.\nTeacher: Now leave out knees!\nHead, shoulders, “uhn” and toes,\n“uhn” and toes.\nHead, shoulders, “uhn” and toes,\n“uhn” and toes.\nEyes and ears and mouth and nose.\nHead, shoulders, “uhn” and toes,\n“uhn” and toes."
+    },
+    {
+     "path": "g1en_06.as.1.t",
+     "value": "Teacher/Boys 1, 2, 3: 1. head, head, head\n2. shoulders, shoulders, shoulders\n3. knees, knees, knees\n4. toes, toes, toes\n5. eyes, eyes, eyes\n6. ears, ears, ears\n7. mouth, mouth, mouth\n8. nose, nose, nose"
+    },
+    {
+     "path": "g1en_06.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nThe teacher says, “Touch your nose!”\nThe teacher says, “Touch your ear!”\nThe teacher says, “Touch your head!”\nThe teacher says, “Touch your eye!”\n“Touch your mouth!”\n“Uh-Oh!”\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g1en_07.as.0.t",
+     "value": "1. Teacher: Please stand up. Please stand up.\n2. Teacher: Please come to the front. Please come to\nthe front.\n3. Teacher: Please make a line. Please make a line.\n4. Teacher: Please make a circle. Please make a circle.\n5. Teacher: Please go back to your seat. Please go\nback to your seat.\n6. Teacher: Please sit down. Please sit down."
+    },
+    {
+     "path": "g1en_07.as.1.t",
+     "value": "Fun Time!\nExercise 3. Be the Teacher. Give instructions to your partner.\nTeacher: Are you ready? Let’s start!\nBoy 1: Please stand up!\nBoy 2: Okay!\nBoy 2: Please sit down!\nBoy 3: Okay!\nBoy 3: Please come to the front.\nBoy 4: Okay!\nBoy 4: Please go back to your seat.\nBoy 1: Okay!\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g1en_08.as.0.t",
+     "value": "Teacher: A, B, C, D, E, F, G,\nH, I, J, K, L, M, N,\nO, P, Q,\nR, S, T,\nU, V, W, X, Y, Z"
+    },
+    {
+     "path": "g1en_08.as.2.t",
+     "value": "Teacher: A B C D E F G\nH I J K L M N\nO P Q\nR S T\nU V W X Y Z"
+    },
+    {
+     "path": "g1en_08.as.3.t",
+     "value": "Teacher: When you hear a short letter, you stay on your seat.\nThe short letters are: a, c, e, i, m, n, o, r, s, u , v, w, x, z\nWhen you hear a tall letter, you stand up. The tall\nletters are: b, d, f, h, k, l, t\nWhen you hear a tail letter, you sit on the floor.\nThe tail letters are: g, j, p, q, y\nAre you ready? Let’s start!\nBoys 1, 2, 3: A B C D E F G\nH I J K L M N\nO P Q\nR S T\nU V W X Y Z\nTeacher: Okay! Good! We’re finished!"
+    },
+    {
+     "path": "g1en_09.as.0.t",
+     "value": "Teacher: This is my brother, Jack.\nNice to meet you.\nNice to meet you, too.\nBoy 1: This is my brother, Jack.\nLabeeb: Nice to meet you.\nBoy 2: Nice to meet you, too."
+    },
+    {
+     "path": "g1en_09.as.1.t",
+     "value": "Teacher: Are you ready? Let’s start!\nBoy 1: This is my friend, Ted.\nBoy 2: Nice to meet you.\nBoy 3: Nice to meet you, too.\nAll: We’ve finished!\nTeacher: Make new groups of three. Do it again.\nBoy 2: This is my friend, Zak.\nBoy 3: Nice to meet you.\nBoy 1: Nice to meet you, too.\nTeacher: Okay! Good! We’re finished!"
+    },
+    {
+     "path": "g1en_10.as.0.t",
+     "value": "Teacher and Boys 1, 2, 3: Five little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!"
+    },
+    {
+     "path": "g1en_10.as.1.t",
+     "value": "Teacher: Five little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nFive little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nDad called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nFive little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nGrandma called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nFive little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nGrandpa called the doctor and the doctor said,\nNo more monkeys jumping on the bed!"
+    },
+    {
+     "path": "g1en_10.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nFive little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nFour little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nThree little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nTwo little monkeys jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!\nOne little monkey jumping on the bed.\nOne fell off and bumped his head.\nOuch!\nMom called the doctor and the doctor said,\nNo more monkeys jumping on the bed!"
+    },
+    {
+     "path": "g1en_11.as.0.t",
+     "value": "Teacher and Boys 1, 2, 3: 1. grandpa, grandpa, grandpa\n2. grandma, grandma, grandma\n3. dad, dad, dad\n4. mom, mom, mom\n5. brother, brother, brother\n6. brother, brother, brother\n7. sister, sister, sister"
+    },
+    {
+     "path": "g1en_11.as.1.t",
+     "value": "Teacher: brother, dad, grandpa, sister, grandma\nTeacher: Let’s do it again. Are you ready? Let’s start!\ndad, grandma, brother, mom, sister\nOkay! Good! We’re finished!"
+    },
+    {
+     "path": "g1en_12.as.0.t",
+     "value": "Teacher: A says /a/, /a/, apple.\nB says /b/, /b/, bear.\nC says /k/, /k/, cow.\nD says /d/, /d/, duck.\nE says /e/, /e/, egg."
+    },
+    {
+     "path": "g1en_12.as.1.t",
+     "value": "Teacher: Look at number 3. /k/, /k/, /k/, /k/, cow\nLook at number 5. /e/, /e/, /e/, /e/, egg\nLook at number 2. /b/, /b/, /b/, /b/, bear\nLook at number 4. /d/, /d/, /d/, /d/, duck\nLook at number 1. /a/, /a/, /a/, /a/, apple\n/a/, /a/, /a/, /a/, apple\n/b/, /b/, /b/, /b/, bear\n/k/, /k/, /k/, /k/, cow\n/d/, /d/, /d/, /d/, duck\n/e/, /e/, /e/, /e/, egg"
+    },
+    {
+     "path": "g2en2_06_01.as.0.t",
+     "value": "Exercise 1. Listen and chant.\nTeacher: A says... /a/, /a/, apple.\nB says... /b/, /b/, bear.\nC says... /c/, /c/, cow.\nD says... /d/, /d/, duck.\nE says... /e/, /e/, egg.\nF says... /f/, /f/, fish.\nG says... /g/, /g/, goat.\nH says... /h/, /h/, hat.\nI says... /i/, /i/, ink.\nJ says... /j/, /j/, jet.\nK says... /k/, /k/, kiwi.\nL says... /l/, /l/, lion.\nM says... /m/, /m/, monkey.\nN says... /n/, /n/, nest.\nO says... /o/, /o/, octopus.\nP says... /p/, /p/, parrot.\nQ says... /k/, /k/, quilt.\nR says... /r/, /r/, rabbit.\nS says... /s/, /s/, sun.\nT says... /t/, /t/, tiger.\nU says... /u/, /u/, umbrella.\nV says... /v/, /v/, vase.\nW says... /w/, /w/, wolf.\nX says... /x/, /x/, fox.\nY says... /y/, /y/, yard.\nZ says... /z/, /z/, zebra."
+    },
+    {
+     "path": "g2en2_06_01.as.1.t",
+     "value": "Exercise 2. Listen and point to the letters, then the pictures.\nTeacher: A says... /a/, /a/, apple.\nB says... /b/, /b/, bear.\nC says... /c/, /c/, cow.\nD says... /d/, /d/, duck.\nE says... /e/, /e/, egg.\nF says... /f/, /f/, fish.\nG says... /g/, /g/, goat.\nH says... /h/, /h/, hat.\nI says... /i/, /i/, ink.\nJ says... /j/, /j/, jet.\nK says... /k/, /k/, kiwi.\nL says... /l/, /l/, lion.\nM says... /m/, /m/, monkey.\nN says... /n/, /n/, nest.\nO says... /o/, /o/, octopus.\nP says... /p/, /p/, parrot.\nQ says... /k/, /k/, quilt.\nR says... /r/, /r/, rabbit.\nS says... /s/, /s/, sun.\nT says... /t/, /t/, tiger.\nU says... /u/, /u/, umbrella.\nV says... /v/, /v/, vase.\nW says... /w/, /w/, wolf.\nX says... /x/, /x/, fox.\nY says... /y/, /y/, yard.\nZ says... /z/, /z/, zebra."
+    },
+    {
+     "path": "g2en2_06_01.as.2.t",
+     "value": "Exercise 1. Listen and write the letter a, e, i, o, or u.\nThen match with the pictures.\nNumber 1.\nTeacher: /a/, /a/, art.\nNumber 2.\nTeacher: /o/, /o/, orange.\nNumber 3.\nTeacher: /e/, /e/, elephant.\nNumber 4.\nTeacher: /i /, /i/, ink.\nNumber 5.\nTeacher: /u/, /u/, umbrella.\nNumber 6.\nTeacher: /a/, /a/, apricot.\nNumber 7.\nTeacher: /u/, /u/, under.\nNumber 8.\nTeacher: /e/, /e/, eighteen.\nWell done! Now match with the pictures."
+    },
+    {
+     "path": "g2eng_01.as.0.t",
+     "value": "1.\nTeacher: Good morning. Welcome to class.\nTeacher: Let’s play a game.\nBoys: Good idea!\n2. Teacher: Watch me.\n3. Teacher: Make pairs.\n4. Teacher: Let’s start!\n5. Teacher: Okay! Stop!\n6. Teacher: Are you ready?\n7. Teacher: Let’s do it again. One more time.\n8. Teacher: Please listen to me.\n9. Teacher: Wow! Good job! Let’s finish.\n10. Teacher: You were great!\nTeacher and students: Good-bye!"
+    },
+    {
+     "path": "g2eng_02.as.0.t",
+     "value": "Teacher: Hello!\nHi. It’s nice to meet you.\nIt’s nice to meet you, too.\nTeacher: Hi. How are you?\nI’m great, thanks. And you?\nI’m fine.\nGirl: Hello!\nLabeeba: Hi. It’s nice to meet you.\nGirl: It’s nice to meet you, too.\nLabeeb: Hi. How are you?\nBoy: I’m great, thanks. And you?\nLabeeb: I’m fine."
+    },
+    {
+     "path": "g2eng_02.as.1.t",
+     "value": "Teacher: Are you ready? Let’s start!\nBoy 1: Hello! I’m first!\nTeacher: Hi!\nBoy 2: How are you?\nBoy 3: I’m great!\nBoy 4: I’m second!\nBoy 5: I’m third!\nBoy 6: I’m fourth!\nBoy 7: I’m fifth!\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_02.as.2.t",
+     "value": "Teacher: Clap your hands.\nTeacher: If you’re happy and you know it,\nClap your hands.\nIf you’re happy and you know it,\nClap your hands.\nIf you’re happy and you know it,\nThen your face will surely show it.\nIf you’re happy and you know it,\nClap your hands.\nTeacher: Stamp your foot.\nSeveral Kids: If you’re happy and you know it,\nStamp your foot.\nIf you’re happy and you know it,\nStamp your foot.\nIf you’re happy and you know it,\nThen your face will surely show it.\nIf you’re happy and you know it,\nStamp your foot.\nTeacher: Nod your head.\nSeveral Kids: If you’re happy and you know it,\nNod your head.\nIf you’re happy and you know it,\nNod your head.\nIf you’re happy and you know it,\nThen your face will surely show it.\nIf you’re happy and you know it,\nNod your head.\nTeacher: Snap your fingers.\nSeveral Kids: If you’re happy and you know it,\nSnap your fingers.\nIf you’re happy and you know it,\nSnap your fingers.\nIf you’re happy and you know it,\nThen your face will surely show it.\nIf you’re happy and you know it,\nSnap your fingers.\nTeacher: Thump your chest.\nSeveral Kids: If you’re happy and you know it,\nThump your chest.\nIf you’re happy and you know it,\nThump your chest.\nIf you’re happy and you know it,\nThen your face will surely show it.\nIf you’re happy and you know it,\nThump your chest."
+    },
+    {
+     "path": "g2eng_02.as.3.t",
+     "value": "Teacher: Are you ready? Let’s practice first.\nC says, c, c, cap; c, c, cap.\nCl says, cl, cl, clap; cl, cl, clap.\nL says , l, l, lock; l, l, lock.\nCl says, cl, cl, clock; cl, cl, clock.\ncap, cap; clap, clap; lock, lock; clock, clock.\ncap, cap; clap, clap; lock, lock; clock, clock."
+    },
+    {
+     "path": "g2eng_02.as.4.t",
+     "value": "Teacher: Are you ready? Let’s practice first.\nTeacher: F is the seventh letter of the alphabet.\nTeacher: No, it’s the sixth letter.\nG is the seventh letter.\nTeacher: Now you do it.\nGirl 1: F is the seventh letter of the alphabet.\nGirl 2: No, it’s the sixth letter.\nG is the seventh letter.\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_03.as.0.t",
+     "value": "1.\nTeacher: What’s the matter?\nBoy: I’m hungry.\n2.\nTeacher: What’s the matter?\nBoy: I’m thirsty.\n3.\nTeacher: What’s the matter?\nBoy: I’m hot.\n4.\nTeacher: What’s the matter?\nBoy: I’m cold.\n5.\nTeacher: What’s the matter?\nBoy: I’m sleepy.\n6.\nTeacher: What’s the matter?\nBoy: I’m scared."
+    },
+    {
+     "path": "g2eng_03.as.1.t",
+     "value": "Labeeb: What’s the matter?\nLabeeba: I’m hungry.\nLabeeba: What’s the matter?\nLabeeb: I’m sleepy.\nLabeeb: What’s the matter?\nLabeeba: I’m cold.\nLabeeba: What’s the matter?\nLabeeb: I’m hot."
+    },
+    {
+     "path": "g2eng_03.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nBoys: What’s the matter?\nLeader/Boy 1: I’m hungry!\nBoys: I’m hungry!\nTeacher: He’s hungry.\nBoys: What’s the matter?\nLeader: Brrrr! I’m cold!\nBoys: Brrrr! I’m cold!\nOne boy: Oops! He’s cold.\nBoys: I got it!\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_03.as.3.t",
+     "value": "Teacher: A says a, a, apple and A says\na, a, apron.\nBoy1: A says a, a, apple …\nBoy 2: … and A says a, a, apron.\nTeacher: Apron, apron.\nBoys: Apron, apron.\nTeacher: A, a, cap; a, a, tap.\nBoys: A, a, cap; a, a, tap.\nTeacher: A, a, cape; a, a, tape.\nBoys: A, a, cape; a, a, tape."
+    },
+    {
+     "path": "g2eng_03.as.4.t",
+     "value": "Teacher: Are you ready? Apple, apple; face, face;\ncat, cat; cake, cake; vase, vase; hat, hat.\nBoy 1: Apple, apple; 1.\nBoy 2: Face, face …\nBoy 3: Cat, cat …\nBoy 2: Cake, cake …\nBoy 1: Vase, vase …\nBoy 3: Hat, hat …"
+    },
+    {
+     "path": "g2eng_03.as.5.t",
+     "value": "Teacher: I says i, i, ink and I saysi, i, iron.\nBoy 1: I says i, i, ink …\nBoy 2: …and I says i, i, iron.\nTeacher: Iron, iron.\nBoys: Iron, iron.\nTeacher: I says i, i, pin; pin.\nBoys: I says i, i, pin; pin.\nTeacher: Tim, Tim.\nBoys: Tim, Tim.\nTeacher: I says i, i, pine; pine.\nBoys: I says i, i, pine; pine.\nTeacher: Time, time.\nBoys: Time, time.\nTeacher: Tim, time.\nBoy 1: Tim, time.\nTeacher: Pin, pine.\nBoy 2: Pin, pine."
+    },
+    {
+     "path": "g2eng_03.as.6.t",
+     "value": "Teacher: Are you ready? Let’s start.\nBoy 1: I says…\nBoy 2: /i/, /i/, pine\nBoy 1: A says…\nBoy 2: /a/, /a/, apron\nBoy 1: A says…\nBoy 2: /a/, /a/, tap\nBoy 2: I did it!\nTeacher: Okay. Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_04.as.0.t",
+     "value": "Teacher: Hi, Labeeba.\nHi.\nWow! I like your hat!\nThank you!\nWhose hat is this?\nIt’s not mine.\nIt’s mine. Thank you.\nYou’re welcome.\nGirl 1: Hi, Labeeba.\nGirl 2/Labeeba: Hi.\nGirl 2: Wow! I like your hat!\nGirl 1: Thank you!\nGirl 1: Whose hat is this?\nGirl 2/Labeeba: It’s not mine.\nGirl 3: It’s mine. Thank you.\nGirl 1: You’re welcome."
+    },
+    {
+     "path": "g2eng_04.as.1.t",
+     "value": "Teacher: Are you ready? Listen and number first.\n1 who, who\n2 whose, whose\n3 what, what\n4 white, white\nwho, who; whose, whose; what, what; white, white\nTeacher: Listen, read, and say.\nWho’s wearing white? Who’s wearing white?\nChildren: The girl’s wearing white."
+    },
+    {
+     "path": "g2eng_04.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nTeacher: Whose hat is this?\nGirl 1: It’s mine. Thank you.\nTeacher: Whose bag is this?\nGirl 2: It’s mine. Thank you.\nTeacher: Whose eraser is this?\nGirl 3: It’s mine. Thank you.\nTeacher: Whose book is this?\nGirl 2: It’s not mine!\nGirl 3: It’s mine. Thank you.\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_04.as.3.t",
+     "value": "Teacher: Green, green, green, green.\nWho is wearing green today?\nGreen, green, green, green.\nWho is wearing green?\nI am wearing green today.\nLook at me,\nAnd you will see,\nThat I am wearing green today.\nBoys: Orange, orange, orange, orange.\nWho is wearing orange today?\nOrange, orange, orange, orange.\nWho is wearing orange?\nI am wearing orange today.\nLook at me,\nAnd you will see,\nThat I am wearing orange today.\nBoys: Brown, brown, brown, brown.\nWho is wearing brown today?\nBrown, brown, brown, brown.\nWho is wearing brown?\nI am wearing brown today.\nLook at me,\nAnd you will see,\nThat I am wearing brown today."
+    },
+    {
+     "path": "g2eng_05.as.0.t",
+     "value": "Teacher: Green, green; grass, grass.\nStudents: Green, green; grass, grass.\nTeacher: Green grass; green grass.\nStudents: Green grass, green grass.\nBoy 1: The grass is green. It’s great!\nThe grass is green. It’s great!\nBoy 2: The grass is green. It’s great!\nThe grass is green. It’s great!"
+    },
+    {
+     "path": "g2eng_05.as.1.t",
+     "value": "Teacher: Are you ready? Let’s start!\nBoy 1: Who’s wearing blue today?\nBoy 1: I am!\nBoy 2: I’m not!\nBoy 3: He is!\nBoy 1: You’re it.\nBoy 1: Okay.\nBoy 1: Who’s wearing red today?\nBoy 3: I am!\nBoy 2: I’m not!\nBoy 3: I’m it.\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_05.as.2.t",
+     "value": "Labeeb: Hey boys, let’s chant.\nBoys: I’m wearing a cap,\nsunglasses,\na T-shirt,\na jacket,\nand jeans.\nLabeeba: Hey girls, let’s chant.\nGirls: I’m wearing a hat,\na blouse,\na sweater,\na skirt,\nand shoes.\nLabeeb: Boys, let’s chant again.\nBoys: I’m wearing a cap,\nsunglasses,\na T-shirt,\na jacket,\nand jeans.\nLabeeba: Girls, let’s chant again.\nGirls: I’m wearing a hat,\na blouse,\na sweater,\na skirt,\nand shoes."
+    },
+    {
+     "path": "g2eng_05.as.3.t",
+     "value": "Teacher: Let’s practice first.\nBoy: I’m wearing a shirt\nGirl: I’m wearing a dress\nGirl: a blouse\nBoy: a cap\nGirl: shoes\nBoy: sandals\nBoy: pants\nGirl: glasses\nTeacher: Let’s do it faster.\nBoy 1: I’m wearing …\na shirt, pants, a cap\nGirl 1: I’m wearing …\nglasses, a dress, shoes\nBoy 2: What?\nBoy 3: Once more please!\nBoy 1: I’m wearing …\na shirt, pants, a cap\nGirl 1: I’m wearing …\nglasses, a dress, shoes\nBoy 3: I can’t remember."
+    },
+    {
+     "path": "g2eng_06.as.0.t",
+     "value": "Teacher: Hello. Can I speak to Joe?\nSpeaking.\nIt’s Labeeb. What are you doing?\nHi Labeeb! I’m doing my homework.\nWhat’s your dad doing?\nHe’s watching TV.\nLabeeb/Boy1: Hello. Can I speak to Joe?\nBoy 2: Speaking.\nBoy 1: It’s Labeeb. What are you doing?\nBoy 2: Hi Labeeb! I’m doing my homework.\nBoy 1: What’s your dad doing?\nBoy 2: He’s watching TV."
+    },
+    {
+     "path": "g2eng_06.as.1.t",
+     "value": "Teacher: Ph says ph, ph, phone, phone; photo, photo;\nphonics, phonics; elephant, elephant.\nTeacher: Phone, photo.\nBoys: Phone, photo.\nTeacher: Phonics, elephant.\nBoys: Phonics, elephant.\nBoy 1: Phone.\nBoy 2: Photo.\nBoy 3: Phonics.\nBoys: Elephant."
+    },
+    {
+     "path": "g2eng_06.as.2.t",
+     "value": "Boy 1: Hello. Can I speak to Samir?\nBoy 2: Speaking.\nBoy 1: It’s Adel. What are you doing?\nBoy 2: Speak up.\nBoy 1: What are you doing?\nBoy 2: Hi, Adel! I’m eating snacks!\nBoy 1: Lucky you!\nBoy 2: Hello. Can I speak to Adel?\nBoy 1: Speaking.\nBoy 2: It’s Samir. What are you doing?\nBoy 1: Hi, Samir! I’m eating ice cream!\nBoy 1: Lucky you!"
+    },
+    {
+     "path": "g2eng_06.as.3.t",
+     "value": "Teacher/Boys: What are you doing?\nI’m doing karate, doing karate, doing karate.\nWhat are you doing?\nI’m doing karate, and how about you?\nWhat are you doing?\nI’m playing football, playing football, playing football.\nWhat are you doing?\nI’m playing football, and how about you?"
+    },
+    {
+     "path": "g2eng_06.as.4.t",
+     "value": "Teacher: Are you ready? Let’s start!\nTeacher: I’m playing basketball.\nBoy 1: I think it’s true!\nTeacher: The correct answer is…True! I’m playing\nbasketball.\nTeacher: I’m doing my homework.\nBoy 1: I think it’s true.\nBoy 2: I think it’s false!\nTeacher: The correct answer is…True! I’m doing my\nhomework.\nTeacher: I’m eating snacks.\nTeacher: The correct answer is…False! I’m doing karate.\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_07.as.0.t",
+     "value": "1.\nTeacher: I’m doing my homework.\nStudent: I’m doing my homework.\nTeacher: He’s doing his homework.\n2.\nTeacher: I’m watching TV.\nStudent: I’m watching TV.\nTeacher: He’s watching TV.\n3.\nTeacher: I’m eating snacks.\nStudent: I’m eating snacks.\nTeacher: He’s eating snacks.\n4.\nTeacher: I’m doing karate.\nStudent: I’m doing karate.\nTeacher: He’s doing karate.\n5.\nTeacher: I’m playing football.\nStudent: I’m playing football.\nTeacher: He’s playing football.\n6.\nTeacher: I’m playing computer games.\nStudent: I’m playing computer games.\nTeacher: He’s playing computer games"
+    },
+    {
+     "path": "g2eng_07.as.1.t",
+     "value": "Teacher: Listen and point. Ring, ring;\nwing, wing; speaking, speaking.\nTeacher: Now listen, point, and say.\nSpeaking, speaking; wing, wing;\nring, ring.\nBoys: Speaking, speaking; wing, wing;\nring, ring.\nTeacher: Now read and circle.\nBoy 1: Ring, ring.\nBoy 2: Wing, wing.\nBoy 3: Speaking, speaking."
+    },
+    {
+     "path": "g2eng_07.as.2.t",
+     "value": "Teacher: Are you ready? Let’s start!\nTeacher: I’m eating snacks!\nBoy 1: Oh!\nBoy 2: Hey!\nTeacher: I’m playing computer games!\nTeacher: I’m doing my homework!\nTeacher: I’m watching TV!\nTeacher: I’m playing football!\nBoy 3: I was first!\nBoy 4: No, I was!\nTeacher: Okay! Good! Let’s play for real."
+    },
+    {
+     "path": "g2eng_13.as.0.t",
+     "value": "Teacher: P says /p/, /p/, parrot.\nP says /p/, /p/, pen.\nP says /p/, /p/, panda.\nB says /b/, /b/, bear.\nB says /b/, /b/, banana.\nB says /b/, /b/, bed.\nGirls: P says /p/, /p/, parrot.\nP says /p/, /p/, pen.\nP says /p/, /p/, panda.\nB says /b/, /b/, bear.\nB says /b/, /b/, banana.\nB says /b/, /b/, bed."
+    },
+    {
+     "path": "g2eng_13.as.1.t",
+     "value": "Teacher: Are you ready? Let’s practice first.\nP says, p, p, pen; p, p, pen.\nGirls: P says, p, p, pen; p, p, pen.\nTeacher: Pl says, pl, pl, plane; pl, pl, plane.\nGirls: Pl says, pl, pl, plane; pl, pl, plane.\nTeacher: Pl says, pl, pl, plate; pl, pl, plate.\nGirls: Pl says, pl, pl, plate; pl, pl, plate.\nTeacher: B says, b, b, bed; b, b, bed\nGirls: B says, b, b, bed; b, b, bed\nTeacher: Bl says, bl, bl, blue; bl, bl, blue.\nGirls: Bl says, bl, bl, blue; bl, bl, blue.\nTeacher: Bl says, bl, bl, black; bl, bl, black.\nGirls: Bl says, bl, bl, black; bl, bl, black.\nTeacher: plane, plane; plate, plate;\nblue, blue; black, black.\nTeacher: Now listen and write the letters.\nThe plate is blue; the plate is blue."
+    },
+    {
+     "path": "g2eng_13.as.2.t",
+     "value": "Teacher: Pen. See, it moves.\nBanana. It doesn’t move much. Now you try.\nGirl: Pen. Wow! It moves! Banana.\nGirl 1: Parrot. Bear.\nGirl 2: Panda. Bed.\nGirl: Plane. Blue\nGirl 1: Plate. Black."
+    },
+    {
+     "path": "g2eng_14.as.0.t",
+     "value": "Teacher/Girls: T says /t/, /t/, tiger.\nT says /t/, /t/, tomato.\nT says /t/, /t/, telephone.\nD says /d/, /d/, door.\nD says /d/, /d/, doll.\nD says /d/, /d/, duck."
+    },
+    {
+     "path": "g2eng_14.as.1.t",
+     "value": "Teacher: Are you ready? Let’s practice first.\nTr says, tr, tr, tree; tr, tr, tree.\nGirls: Tr says, tr, tr, tree; tr, tr, tree.\nTeacher: Tr says, tr, tr, truck; tr, tr, truck.\nGirls: Tr says, tr, tr, truck; tr, tr, truck.\nTeacher: Dr says, dr, dr, dress; dr, dr, dress.\nGirls: Dr says, dr, dr, dress; dr, dr, dress.\nTeacher: Dr says, dr, dr, drink; dr, dr, drink.\nGirls: Dr says, dr, dr, drink; dr, dr, drink.\nTeacher: Tree, tree; truck, truck.\nGirl 1: Tree, tree; truck, truck.\nTeacher: Dress, dress; drink, drink.\nGirl 2: Dress, dress; drink, drink."
+    },
+    {
+     "path": "g2eng_14.as.2.t",
+     "value": "Teacher: Can you find a small bird?\nGirl 1: Where is it?\nGirl 2: Here it is. I found it!\nTeacher: Can you find a tall tree?\nGirl 3: Here it is. I found it!\nTeacher: Can you find a fat bear?\nGirl 4: Where is it?\nGirl 5: Here it is. I found it!\nTeacher: Can you find a short tree?\nGirl: Here it is. I found it.\nTeacher: Can you find a thin cat?\nGirl 3: Where is it?\nGirl 6: Here it is. I found it!\nTeacher: Okay! Good! Now you play in pairs!\nWORKBOOK Audio Script"
+    }
+   ]
+  }
+ ]
+}
