@@ -551,7 +551,7 @@ function tch(){var L=st.l,rtl=L.lang=="ar",t=L.teacher,b=document.getElementById
  var o='<div dir="'+dirOf(L)+'" class="box"><h3>'+(rtl?'ملاحظات المعلم':'Teacher notes')+'</h3>';
  function row(a,v){return '<p><b>'+a+'</b> '+h(v)+'</p>'}
  o+=row(rtl?'المدة:':'Time:',L.time)+row(rtl?'المواد:':'Materials:',t.materials)+row(rtl?'سير الحصة:':'Flow:',t.flow)+'<p><b>'+(rtl?'أخطاء شائعة:':'Common mistakes:')+'</b></p><ul>';
- t.misconceptions.forEach(function(x){o+='<li>'+h(x)+'</li>'});o+='</ul>'+row(rtl?'تمايز:':'Differentiation:',t.diff)+'+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';b.innerHTML=o}
+ t.misconceptions.forEach(function(x){o+='<li>'+h(x)+'</li>'});o+='</ul>'+row(rtl?'تمايز:':'Differentiation:',t.diff)+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';b.innerHTML=o}
 var EX={sp:"onion",ob:4,fc:0};
 var SPEC=[{k:"onion",n:"بشرة البصل (صبغة اليود)",note:"خلايا نباتية مستطيلة مرصوصة، ويظهر جدار الخلية والنواة."},{k:"cheek",n:"خلايا الخد (صبغة زرقاء)",note:"خلايا حيوانية مسطحة غير منتظمة، لكل خلية نواة داكنة."},{k:"cork",n:"شريحة فلين",note:"بقايا جدران خلايا نباتية ميتة تشبه قرص العسل، كما رآها هوك."}];
 function exp(){var e=st.l.exp;if(e=="diffusion")return expDif();if(e=="microscope")return expMic();if(e&&typeof e=="object")expGen(e);else document.getElementById("body").innerHTML="";simRun()}
