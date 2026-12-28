@@ -11,7 +11,7 @@
 })();
 /* code13: lazy lesson loading on top of code12 (index-driven) */
 (function(){
-var V='43c',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
+var V='43d',MEM={},LSK='mh13'+V+':';var OG=(typeof window.gswitch==='function')?window.gswitch:null,OL=(typeof window.lesson==='function')?window.lesson:null;
 function ls(k){try{var s=localStorage.getItem(LSK+k);return s?JSON.parse(s):null}catch(e){return null}}
 function lss(k,v){try{localStorage.setItem(LSK+k,JSON.stringify(v))}catch(e){}}
 function jget(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})}
@@ -79,3 +79,25 @@ window.lesson=function(i){
 
 /* grade 9 audio: AUDX in code12.js has keys 1-8 only, so every grade 9 listen button was hidden. */
 (function(){try{if(typeof AUDX!=='undefined'&&AUDX&&!AUDX['9']){AUDX['9']={"CD1.02":"1ppuAczGDtaNjXNs9bpr8SarYf-89vvd7","CD1.03":"1HNMAwCh0LPBMWLQz-lgzRHnm7jSPzghh","CD1.04":"154PMU6yFxC0EwrTXF0qqccRzTcm2vbXM","CD1.05":"1XhC_D_k-S3TLZPGAfsSYEUHttdaTUttz","CD1.06":"1tFrk1F12RGoPwgxA_APn1AUL8XqmGiNp","CD1.07":"1MunvZrTqWm4aT2AlDMgbiopCFVWqXEu2","CD1.08":"1vK6P3dtGB3mO41GykYxTYgg_3cBIABa4","CD1.09":"1fS9fd1RxrT5u0bwmLnqoY1LeyhhFYekK","CD1.10":"1dvckqjqusJ9w-JucAw2GM-XogB_aikCB","CD1.11":"1dskJx5pmXXd5uHGBwU-pdS75H6lyWl5i","CD1.12":"1_EPmeZvZqvkf49MxRWlcRqHB93YWy-FD","CD1.13":"1Nps_-wMtp4XEwA7d_FWyksXyhVplBsWU","CD1.14":"1VIzOeaUNRe7PIQIlp45Z-EkWmvBN3Ucv","CD1.15":"1uCtYz63Q3S5vQIWNq2WYysHQmKvioGdI","CD1.16":"1lndju5T2H8acKBkQgqFeQpNb-6TjnCGB","CD1.17":"1um_tOdQTdwr7AjPjvVM1wj7pAFAXxa9_","CD1.18":"1RP4iRsM2-Mtzt7fPCYcaItd2HggRIv_V","CD1.19":"1PZHGn7swzNsiyuuOMBwHQHb8d9xkp3a-","CD1.20":"1Pvs5kyVXShYhwhhoC-splEy4xjvT1sba","CD1.21":"19DSKT5DzdCsHRQUfNBKpxEVjYckCG-GH","CD2.02":"1c-KI6DURxo3UV8vUFw7KQ81eVcOHj5Mg","CD2.03":"1MTHBjjrh4HE71SXdaKeoMQPGisP4mLrr","CD2.04":"1eQqDl_3g-4rnjKNGMVKPBK75Q37Qx7HN","CD2.05":"1HAmbWrV8jAKe5P7IUt4gDcniWkG1ljRY","CD2.06":"1zMI76rT_yH03gForvFUrfVkKGdJBKTfE","CD2.07":"1i-5DF9Z5Ns0Mve90iaR6PNcPm_dvTb7S","CD2.08":"1UxMAMwff-wBysx7JkkAcQo-opDEgr9aN","CD2.09":"1WBwi4SBJUS5yIl7CISoHjCMwLeIog6Kq","CD2.10":"1oIzx1A_LTU2ujvBfjdwzX8_pw_0Vt3R6","CD2.11":"1wLT65Wi-EHeiwqHZvZi66g7X4WwKYSKR","CD2.12":"1QO8UrQZcO07Kf9JtBnkcQa37waDsmiVE","CD2.13":"1jXFSU6iNlMHhidgBQww-7f5FK_XuvP8n","CD2.14":"1_s8A7cFwcSTt_zpp3Ksi8usgFCaPqNe_","CD2.15":"1sZ6uM_tIA9bZdpikrmRVi6LnAc75sfb1","CD2.16":"1EhOxQqhv3Kjy6LqFIZ4OU7Wt7uPm0p0d","CD2.17":"1GiNTGvFk1NVu3Ee1R68V-SxWDmGjvyNK","CD2.18":"1jmqk0cfLFLmWLgqdrXDQN-7QzS1mB-RT","CD2.19":"1dmI-bqk75-2OnFKycYZP57mZCy-wQEsT","CD2.20":"1RP01x43eKLhFyYpylxm6HbVzTP5EHu4s","CD2.21":"1N6zFOu6-x-WnFv5Si3_drIIU22zzsDXy","CD3.02":"1IJ3SzD05KkgeTSIDX5habpf_n2ajlzsg","CD3.03":"1BA8iIfHCcVdG04PrNAXxFoTMALNDn0H2","CD3.05":"1zn05d99DAeB3vqj8uxMHQuOus6URJc69","CD3.06":"1_VcMhve5Ziec2xYsHoP3mQaNL6hLA2b4","CD3.07":"1J_JvMgCyTn6ClJR9IpCTeAFvklNd43Wg","CD3.08":"1668SONND24Fb13xyAiG5QSsgJF3-_Wod","CD3.09":"1MSF_ADK26VzCH6T_2JGRCYBmcz1s4r-b","CD3.11":"1xnMNhJ3aW_jYRlki6baHxHO5aqlqRMlz","CD3.12":"19jS_BpCGbX7Qlu1NrmSj1RelhAgRwEjQ","CD3.13":"1AOtffl2QbAtpJthAmyZRYXOVjhA0-4l3","CD3.14":"1MfGEL_VSxhZVV6r17NtCwzpTRt4pqpc9","CD3.15":"1r6vfa6X0uoPHESwhuq5v-b5YJ0zGxsBo","CD3.16":"1PiW8bo60dUCWk4GZv1Fnfbnhu4XHmpUX","CD3.17":"1z268wQG2LhUUvhWFmW_JRlNFnqNokJ0a","CD3.18":"1QNAVJFS4FhmDeAwdmA7l7rkuaVodWH_0","CD3.19":"1olKeXyALideh2BGyveMdK7qEVq-qqKmx","CD3.20":"1o0W45W0DG69vwIY5zEUpVx9-MTC2Qchu","CD3.21":"1aIzitV8-B28zOASvz17JDyhJIZafw6Gh"};}}catch(e){}})();
+
+/* #body direction follows the lesson language (rtl only for Arabic lessons) */
+(function(){
+  function fix(){
+    try{
+      var b=document.getElementById('body');
+      if(!b||!window.st||!st.l) return;
+      var d=(st.l.lang==='ar')?'rtl':'ltr';
+      if(b.getAttribute('dir')!==d) b.setAttribute('dir',d);
+    }catch(e){}
+  }
+  function boot(){
+    fix();
+    try{
+      var b=document.getElementById('body');
+      if(b&&!b.__dirObs){b.__dirObs=1;new MutationObserver(fix).observe(b,{childList:true,subtree:true});}
+    }catch(e){}
+    setTimeout(fix,300);setTimeout(fix,1200);setTimeout(fix,2500);
+  }
+  if(document.readyState==='complete') boot(); else window.addEventListener('load',boot);
+  document.addEventListener('click',function(){setTimeout(fix,80)},true);
+})();
