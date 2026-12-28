@@ -1090,5 +1090,11 @@
   "drive_id": "1pmhKMgAjjODGehBh3ygXaR-kHwVGZX0k",
   "size": 427245,
   "sha256": "37a075420f8b528f2ce846bca3bc4c645549ac7b1faec2dc8c5c0aa0d8a01267"
+ },
+ {
+  "path": "warqa/g3/t2/arabic-worksheets.pdf",
+  "drive_id": "1KHCQlb6GIUQxgWamC2b7xfeuoDuu5yO8",
+  "size": 1070596,
+  "sha256": "33dd43a404393f820e1cc6badcf3acbe6841a49d771070b4a11a40c3f39955b9"
  }
 ]
