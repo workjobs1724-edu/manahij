@@ -423,7 +423,7 @@ var AC=(L.sc&&L.sc.au&&L.sc.au.length)?L.sc.au:(AUDL[L.id]||audCodes(x.text));
  b.innerHTML=o+(L.id=="eng1"?'</div>':'')+'<p class="note">Listening text and recording are our own (not the book\'s audio). Prepared by: المشرف الأكاديمي محمد مصباح.</p></div>'}
 function obj(){var L=st.l,ar=L.lang=="ar",b=document.getElementById("body");
  var o='<div dir="'+dirOf(L)+'"><div class="box"><h3>'+(ar?'🎯 نواتج التعلم':'🎯 Learning outcomes')+'</h3><ol>';L.outcomes.forEach(function(x){o+='<li>'+h(x)+'</li>'});
- o+='</ol></div><div class="hook">'+h(L.hook.q)+'</div><p class="hint" style="font-size:15px;margin:8px 2px">'+h(L.hook.a)+'</p><div class="box"><h3>'+(ar?'📚 المفردات':'📚 Key words')+'</h3>'+vocabHtml(L)+'</div>'+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';
+ o+='</ol></div>'+(L.hook&&L.hook.q?'<div class="hook">'+h(L.hook.q)+'</div>':'')+(L.hook&&L.hook.a?'<p class="hint" style="font-size:15px;margin:8px 2px">'+h(L.hook.a)+'</p>':'')+'<div class="box"><h3>'+(ar?'📚 المفردات':'📚 Key words')+'</h3>'+vocabHtml(L)+'</div>'+(L.src?'<p class="note">'+h(L.src)+'</p>':'')+'</div>';
  b.innerHTML=o+'<div style="text-align:center"><button class="btn" onclick="setTab(\'learn\')">'+(ar?'ابدأ الشرح ◂':'Start the lesson ›')+'</button></div>'}
  
 var XSVG={};
@@ -488,7 +488,7 @@ function slideBody(s,L){var o="";if(s.kind=="experiment")return xpSlide(s,L);
  if(s.kind=="image"){o+='<h2>'+h(s.h)+'</h2><img onerror="this.style.display=\'none\'" class="bigimg'+(s.contain?' contain':'')+'" src="'+iu(s.img)+'" alt="">'+(s.cap?'<div class="cap">'+h(s.cap)+'</div>':'');return o}
  o+='<h2>'+h(s.h)+'</h2>';var k=s.kind||"bullets";var body="";
  if(k=="outcomes"){body+='<ol>';L.outcomes.forEach(function(x){body+='<li>'+h(x)+'</li>'});body+='</ol>'}
- else if(k=="hook")body+='<div class="hook">'+h(L.hook.q)+'</div><p>'+h(L.hook.a)+'</p>';
+ else if(k=="hook"&&L.hook&&L.hook.q)body+='<div class="hook">'+h(L.hook.q)+'</div>'+(L.hook.a?'<p>'+h(L.hook.a)+'</p>':'');
  else if(k=="vocabslide")body+=vocabHtml(L);
  else if(k=="table"){body+='<table class="t"><tr>';s.head.forEach(function(x){body+='<th>'+h(x)+'</th>'});body+='</tr>';s.rows.forEach(function(r){body+='<tr>';r.forEach(function(x){body+='<td>'+h(x)+'</td>'});body+='</tr>'});body+='</table>'}
  else if(k=="worked"){s.steps.forEach(function(x,i){body+='<div class="step'+(i==s.steps.length-1?' last':'')+'"><i>'+(i+1)+'</i><span>'+h(x)+'</span></div>'})}
