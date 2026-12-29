@@ -1174,5 +1174,17 @@
   "size": 608003,
   "sha256": "c483d0d2bdf12e5db3d26c80a7d9707a3d3802875fc38d07fe9e1785917a8acc",
   "drive_id": "19lP52_0sVNLZD45SgN_YW4jzQ5elOgAm"
+ },
+ {
+  "path": "warqa/g3/t2/islamic-worksheets.pdf",
+  "drive_id": "1JjfET30AqUDXLFsA--w2g979dkKLYxYM",
+  "size": 769737,
+  "sha256": "1473697a4761cf3f0161cbdbf4f19b243f0ece2f2dff84e2ddd974d5d9873e60"
+ },
+ {
+  "path": "warqa/g3/t2/english-worksheets.pdf",
+  "drive_id": "1X2lxnwgxHlWvq6Gi2CYPIgIml5VzRgTD",
+  "size": 1068405,
+  "sha256": "b90c5d9767a40dec231b8d4dc85308a7d55cdf66f810e4f11e74b1a005274e3b"
  }
 ]
