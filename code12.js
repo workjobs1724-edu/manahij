@@ -7,7 +7,7 @@ var ACC2={"#0e6b4a":"#084d35","#2056a8":"#163f78"};
 var app=document.getElementById("app"),st={s:null,l:null,tab:"obj",i:0};
 var LB={ar:{gm:"🎮 ألعاب",obj:"الأهداف",vid:"فيديو",listen:"استماع",scr:"نص الكتاب",learn:"الشرح",words:"الكلمات",book:"الكتاب",prac:"تدريب",quiz:"اختبار",sum:"ملخص",exp:"تجربة",tch:"للمعلم",ppt:"العرض",pg:"صفحات الكتاب"},en:{gm:"🎮 Games",obj:"Goals",vid:"Video",listen:"Listening",scr:"Book text",learn:"Lesson",words:"Words",book:"Book",prac:"Practice",quiz:"Quiz",sum:"Summary",exp:"Experiment",tch:"Teacher",ppt:"Presentation",pg:"Book pages"}};
 function h(x){var d=document.createElement("div");d.textContent=x;return d.innerHTML}
-function iu(k){return IMGS[k]||""}
+function iu(k){return IMGS[k]||(/^https?:/.test(k)?k:"")}
 function setAcc(a){var r=document.documentElement.style;r.setProperty("--acc",a||"#0e6b4a");r.setProperty("--acc2",ACC2[a]||"#084d35")}
 function norm(s){return String(s).toLowerCase().replace(/,/g,"").replace(/[\u064B-\u0652\u0640]/g,"").replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0629/g,"\u0647").replace(/\u0649/g,"\u064A").replace(/[\u0660-\u0669]/g,function(c){return c.charCodeAt(0)-1632}).replace(/['\u2019`]/g,"").replace(/[\s.,!?]+/g," ").trim()}
 function home(){stagePick()}
