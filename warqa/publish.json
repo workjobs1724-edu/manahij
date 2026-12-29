@@ -1186,5 +1186,23 @@
   "drive_id": "1X2lxnwgxHlWvq6Gi2CYPIgIml5VzRgTD",
   "size": 1068405,
   "sha256": "b90c5d9767a40dec231b8d4dc85308a7d55cdf66f810e4f11e74b1a005274e3b"
+ },
+ {
+  "path": "warqa/g9/t2/tajweed-review.pdf",
+  "drive_id": "12TsS8cGrdqBNRC-jVc9j-CPzB_Hfh-xC",
+  "size": 1748412,
+  "sha256": "2741c4a0645d306345d0bbf0ce589fed80a568f998370f9d13191c0229824a6f"
+ },
+ {
+  "path": "warqa/g9/t2/islamic-review.pdf",
+  "drive_id": "1WjdAb6wpLh4FgG7G7spgRwxyZFIS3Dc_",
+  "size": 1181256,
+  "sha256": "4556783da6174a883a0be58472cebeb8b07cc45cfc7b33e1f299ff0edd87619d"
+ },
+ {
+  "path": "warqa/g9/t2/social-review.pdf",
+  "drive_id": "1gTXixKd2F_PvuHVAGlpLHRASUFEaKXcB",
+  "size": 2057204,
+  "sha256": "23275e584894a727dbe604c243c549cd180d11e0bcff0471b6717eaaa766b03a"
  }
 ]
