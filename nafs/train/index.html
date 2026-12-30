@@ -23,7 +23,7 @@
  const send = (type, value, details) => {
    const payload = {...details, source:'instinct-file', channel, type, value};
    if (postNative) postNative(JSON.stringify(payload));
-   else parent.postMessage(payload, configuration.origin);
+   else parent.postMessage(payload, location.origin);
  };
  const requests = new Map();
  const request = (method, params) => new Promise(resolve => {
