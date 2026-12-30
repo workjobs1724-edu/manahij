@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>html,body{font-family:Cairo,system-ui,-apple-system,sans-serif!important}</style></head><body><div id="root"></div><script>const configuration={"documents":[],"hasStyles":true,"host":"https://workjobs1724-edu.github.io/manahij/nafs/train","lease":"","origin":"","styleAssets":[]};
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet"><style>html,body{font-family:Cairo,system-ui,-apple-system,sans-serif!important}</style><link rel="stylesheet" href="app.css"></head><body><div id="root"></div><script>const configuration={"documents":[],"hasStyles":true,"host":"https://workjobs1724-edu.github.io/manahij/nafs/train","lease":"","origin":"","styleAssets":[]};
 (() => {
  let lease = configuration.lease;
  const started = performance.now();
@@ -281,17 +281,7 @@
  window.addEventListener('error', event => { if (++errorCount <= 20) { const message = String(event.message).slice(0,1024); send('diagnostic', message); metric('error', message); } });
  window.addEventListener('unhandledrejection', event => { if (++errorCount <= 20) { send('diagnostic','Unhandled application promise rejection'); metric('error', rejectionMessage(event.reason)); } });
  window.instinctFile = Object.freeze({initialRoute: decodeURIComponent(location.hash.slice(1) || '/'), route: path => {if (typeof path === 'string' && path.startsWith('/') && !path.startsWith('//') && path.length <= 2048) send('route',path);}, asset: assetURL, request, live});
- const loadStyles = async () => {
-   if (!configuration.hasStyles) return;
-   const requested = window.fetch('app.css');
-   // The gateway names the files main.css loads, so they are on their way before the stylesheet has arrived. They are asked for after the script and the stylesheet, which a browser that sends six requests at a time would otherwise hold behind them. The stylesheet waits on these same fetches, and a failed one fails it as before; the catch only keeps that failure from being reported twice.
-   for (const name of configuration.styleAssets || []) styleAsset(new URL(name, configuration.host + '/').href).catch(() => {});
-   const response = await requested;
-   if (!response.ok) throw new Error('Styles unavailable');
-   const css = await materializeStyle(await response.text());
-   const stylesheet = document.createElement('style');
-   stylesheet.textContent = css + '\nbody:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}'; document.head.append(stylesheet);
- };
+ const loadStyles = async () => {};
  const waitForContent = async () => {
    const root = document.getElementById('root');
    if (!root.hasChildNodes()) await new Promise((resolve, reject) => {
@@ -375,14 +365,18 @@
    return bundlePromise;
  };
  let scriptAttempts = 0;
- const loadScript = async () => {
-   const script = document.createElement('script');
-   try { script.src = await bundleURL(); } catch (e) { send('load-failed', null); return; }
-   script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
-   script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
-   document.body.append(script);
- };
+ const loadScript = () => {};
  void loadStyles().then(loadScript).catch(() => send('load-failed', null));
  send('handshake', null);
  if (!nativeHost) send('modal-viewport', null);
-})();</script></body></html>
+})();</script><script>
+(function(){
+  var root=document.getElementById('root');
+  function fail(msg){ if(!root) return; root.innerHTML='<div style="padding:28px;text-align:center;line-height:2;font-family:Cairo,sans-serif"><h2 style="color:#0e6b4a">تعذّر تحميل المنصة</h2><p>'+msg+'</p><p><a href="../" style="color:#0e6b4a;font-weight:700">رجوع لقسم نافس</a></p></div>'; }
+  if(!window.DecompressionStream){ fail('متصفحك لا يدعم فك الضغط. جرّب متصفح أحدث.'); return; }
+  fetch('nf-bundle.gz').then(function(r){ if(!r.ok) throw new Error('http '+r.status); return new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text(); }).then(function(t){
+    var s=document.createElement('script'); s.textContent=t; document.body.appendChild(s);
+  }).catch(function(e){ fail('تعذّر تحميل ملف المنصة ('+e.message+').'); });
+})();
+</script>
+</body></html>
