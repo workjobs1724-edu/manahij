@@ -1228,5 +1228,29 @@
   "drive_id": "1RXMmogc_ssbatTaEOJ3V2eNHhR_yt31s",
   "size": 3734119,
   "sha256": "8a9d5eec8087375a12974414aa88cdc1ad70c439528fa9d4c0b5d19c49eee754"
+ },
+ {
+  "path": "warqa/g7/t2/tajweed-review.pdf",
+  "drive_id": "1JFm77GjzB--UlKNsxcN8oBZtMUY9x85n",
+  "size": 806590,
+  "sha256": "520ce98f463b10eeef5e789c4d02215b3c2c0fda0c91cca1fd7679a9e09f9881"
+ },
+ {
+  "path": "warqa/g7/t2/islamic-review.pdf",
+  "drive_id": "1C-BkQQLS6ErBsckFUWf5_RnwGJcWBU3z",
+  "size": 638803,
+  "sha256": "9e7c6ff066bdc6dbf0558d78d243bc92bb58c6646002f969b0fdec90cfba74d1"
+ },
+ {
+  "path": "warqa/g7/t2/arabic-review.pdf",
+  "drive_id": "1AY5NgFbcR6NyNoaAx3iT2cQKkOviF2tQ",
+  "size": 2663063,
+  "sha256": "e22415b7d756b5de295bbc437ccdb80685522597f7fc702ddd1950fff4c892c8"
+ },
+ {
+  "path": "warqa/g9/t1/science-worksheets.pdf",
+  "drive_id": "11ftQmopDiihy0XpVJNJJjs9o90OvOEs0",
+  "size": 3803822,
+  "sha256": "10960a05bcef9945fccba5c6fd39d404d96ac71a4df3d9b6f9758af620e9ee36"
  }
 ]
