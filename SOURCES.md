@@ -300,3 +300,7 @@
 - `warqa/g5/t2/science/sound.pdf`
 - `warqa/g6/t2/maths/angles.pdf`
 - `warqa/g6/t2/maths/probability.pdf`
+
+
+## ملاحظات
+- 2026-12-31: صف `warqa/g8/t2/islamic-review.pdf` اتشال من الفهرس لأن الملف نفسه مش موجود في الريبو (اللينك كان مكسور).
