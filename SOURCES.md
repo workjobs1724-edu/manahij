@@ -44,3 +44,30 @@
 | warqa/g8/t2/tajweed-6.pdf | إعداد داخلي من كتاب التجويد ١٤٤٨ | رؤوس أعمدة البند ٨ صُحّحت إلى «كلمات فيها لين/انحراف/تكرير» |
 | warqa/g8/t2/tajweed-7.pdf | إعداد داخلي من كتاب التجويد ١٤٤٨ | — |
 | warqa/g9/t2/math-ch6.pdf · math-ch7.pdf · math-ch8.pdf | إعداد داخلي من نصوص الكتاب وتوزيع الوزارة | — |
+
+
+## جرد الحقوق — 2026-12-31 (مسح كل ملفات الموقع)
+
+مسح ٣٣٤ ملف PDF منشور: تحميل كل ملف + استخراج النص + بحث عن «almanahj / المناهج السعودية / ktby / كتبي».
+
+**اتشال فورًا (١١ ملف) — علامة almanahj ظاهرة في نص الملف:**
+
+| المسار | العلامة |
+|---|---|
+| warqa/g4/t2/science/mixtures.pdf | almanahj.com في نص الملف |
+| warqa/g4/t2/science/rocks.pdf | almanahj.com في نص الملف |
+| warqa/g4/t2/science/water.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/maths/ch5-expressions.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/maths/ch6-fractions.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/maths/ch7-statistics.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/maths/ch8-divisors.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/science/light.pdf | almanahj.com في نص الملف |
+| warqa/g5/t2/science/sound.pdf | almanahj.com في نص الملف |
+| warqa/g6/t2/maths/angles.pdf | almanahj.com في نص الملف |
+| warqa/g6/t2/maths/probability.pdf | almanahj.com في نص الملف |
+
+**نتيجة فحص ktby:** ٣ هيتس كلها إيجابيات كاذبة («واكتبيه/تكتبي/اكتبي» داخل نص الأسئلة) — مفيش ملف مصدره ktby.
+
+**لازم إعادة بناء (١١ خانة):** نفس المسارات فوق — اتسجلت في الفهرس «محتاجة مصدر مفتوح (كانت من almanhaj واتشالت)» لحد ما تتبني من كتاب الوزارة.
+
+**ملاحظة:** ٣٢٣ ملف باقي مفيش فيهم علامة almanahj/ktby، لكن ده مسح نصي — أي علامة على شكل صورة مش هيظهر. الملفات اللي مصدرها مسجّل في الجدول فوق (قناة/دوافير/إعداد داخلي) سليمة.
