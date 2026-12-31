@@ -3785,12 +3785,7 @@
     {
      "t": "mc",
      "q": "What does basement mean?",
-     "o": [
-      "architect",
-      "gate",
-      "basement",
-      "fridge"
-     ],
+     "o":["a person who designs buildings","a door in a garden wall","a room under the ground floor","a machine that keeps food cold"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -3831,12 +3826,7 @@
     {
      "t": "mc",
      "q": "What does fridge mean?",
-     "o": [
-      "fridge",
-      "oven",
-      "gate",
-      "architect"
-     ],
+     "o":["a machine that keeps food cold","a place where you cook food","a door in a garden wall","a person who designs buildings"],
      "a": 0,
      "lvl": "easy",
      "hint": "",
@@ -3929,12 +3919,7 @@
     {
      "t": "mc",
      "q": "What does gate mean?",
-     "o": [
-      "entrance",
-      "gate",
-      "fridge",
-      "basement"
-     ],
+     "o":["the way into a place or building","a door in a garden wall","a machine that keeps food cold","a room under the ground floor"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -4303,12 +4288,7 @@
     {
      "t": "mc",
      "q": "What does cushion mean?",
-     "o": [
-      "shelf",
-      "empty",
-      "cushion",
-      "instead"
-     ],
+     "o":["a flat board on a wall for things","having nothing inside it","a soft seat you put on a chair","in place of something or someone"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -4532,12 +4512,7 @@
     {
      "t": "mc",
      "q": "What does pilot mean?",
-     "o": [
-      "flight attendant",
-      "engineer",
-      "journalist",
-      "pilot"
-     ],
+     "o":["a person who serves people on a plane","a person who designs roads and machines","a person who writes news for people","a person who flies a plane"],
      "a": 3,
      "lvl": "easy",
      "hint": "",
@@ -4676,12 +4651,7 @@
     {
      "t": "mc",
      "q": "What does engineer mean?",
-     "o": [
-      "flight attendant",
-      "photographer",
-      "engineer",
-      "mechanic"
-     ],
+     "o":["a person who serves people on a plane","a person who takes pictures with a camera","a person who designs roads and machines","a person who repairs cars and engines"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -4940,12 +4910,7 @@
     {
      "t": "mc",
      "q": "What does factory mean?",
-     "o": [
-      "art gallery",
-      "specialist",
-      "stage",
-      "factory"
-     ],
+     "o":["a place where people show paintings","a person who knows one subject well","a raised floor where actors act","a building where people make things"],
      "a": 3,
      "lvl": "easy",
      "hint": "",
@@ -5438,12 +5403,7 @@
     {
      "t": "mc",
      "q": "What does snack mean?",
-     "o": [
-      "butter",
-      "honey",
-      "snack",
-      "yogurt"
-     ],
+     "o":["a soft yellow food made from milk","a sweet food made by bees","a small meal between main meals","a thick food made from milk"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -5676,12 +5636,7 @@
     {
      "t": "mc",
      "q": "What does stir mean?",
-     "o": [
-      "smell",
-      "stir",
-      "taste",
-      "mix"
-     ],
+     "o":["to notice something with your nose","to move food around with a spoon","to try food to know its flavour","to put two things together"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -5721,12 +5676,7 @@
     {
      "t": "mc",
      "q": "What does pour mean?",
-     "o": [
-      "stir",
-      "pour",
-      "measure",
-      "smell"
-     ],
+     "o":["to move food around with a spoon","to make liquid flow from a container","to find out the amount of something","to notice something with your nose"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -5821,12 +5771,7 @@
     {
      "t": "mc",
      "q": "What does taste mean?",
-     "o": [
-      "taste",
-      "mix",
-      "smell",
-      "pour"
-     ],
+     "o":["to try food to know its flavour","to put two things together","to notice something with your nose","to make liquid flow from a container"],
      "a": 0,
      "lvl": "easy",
      "hint": "",
@@ -6055,12 +6000,7 @@
     {
      "t": "mc",
      "q": "What does documentary mean?",
-     "o": [
-      "thriller",
-      "documentary",
-      "fairy tale",
-      "comedy"
-     ],
+     "o":["a story that makes you feel afraid","a film about real people and facts","a story about magic and kings","a story that makes people laugh"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -6100,12 +6040,7 @@
     {
      "t": "mc",
      "q": "What does musical mean?",
-     "o": [
-      "thriller",
-      "musical",
-      "comedy",
-      "fairy tale"
-     ],
+     "o":["a story that makes you feel afraid","a play with singing and dancing","a story that makes people laugh","a story about magic and kings"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -6478,12 +6413,7 @@
     {
      "t": "mc",
      "q": "What does whisper mean?",
-     "o": [
-      "whisper",
-      "storyboard",
-      "decide",
-      "wish"
-     ],
+     "o":["to speak very quietly to someone","a set of drawings that plan a film","to choose one thing after thinking","to want something to happen"],
      "a": 0,
      "lvl": "easy",
      "hint": "",
@@ -6781,12 +6711,7 @@
     {
      "t": "mc",
      "q": "What does helmet mean?",
-     "o": [
-      "tent",
-      "sleeping bag",
-      "surfboard",
-      "helmet"
-     ],
+     "o":["a cloth house you sleep in outside","a warm bag you sleep in outside","a board you stand on in the sea","a hard hat that keeps your head safe"],
      "a": 3,
      "lvl": "easy",
      "hint": "",
@@ -6920,12 +6845,7 @@
     {
      "t": "mc",
      "q": "What does tent mean?",
-     "o": [
-      "tent",
-      "canoe",
-      "sleeping bag",
-      "surfboard"
-     ],
+     "o":["a cloth house you sleep in outside","a small light boat you paddle","a warm bag you sleep in outside","a board you stand on in the sea"],
      "a": 0,
      "lvl": "easy",
      "hint": "",
@@ -7166,12 +7086,7 @@
     {
      "t": "mc",
      "q": "What does campfire mean?",
-     "o": [
-      "flashlight",
-      "campfire",
-      "life jacket",
-      "landscape"
-     ],
+     "o":["a lamp you carry in your hand","a small fire you make outside","a jacket that keeps you safe in water","the view of the land around you"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -7299,12 +7214,7 @@
     {
      "t": "mc",
      "q": "What does flashlight mean?",
-     "o": [
-      "landscape",
-      "backpacking",
-      "flashlight",
-      "campfire"
-     ],
+     "o":["the view of the land around you","travelling with a bag on your back","a lamp you carry in your hand","a small fire you make outside"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -7532,12 +7442,7 @@
     {
      "t": "mc",
      "q": "What does passport mean?",
-     "o": [
-      "platform",
-      "passport",
-      "terminal",
-      "security"
-     ],
+     "o":["the place where you get on a train","a small book you show when you travel","the big hall in an airport","the place where bags are checked"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -7983,11 +7888,7 @@
     {
      "t": "mc",
      "q": "What does check in mean?",
-     "o": [
-      "checks in",
-      "leaves",
-      "takes off"
-     ],
+     "o":["to say you have arrived at a hotel","to go away from a place","to rise up into the air"],
      "a": 0,
      "lvl": "easy",
      "hint": ""
@@ -8307,12 +8208,7 @@
     {
      "t": "mc",
      "q": "What does necklace mean?",
-     "o": [
-      "belt",
-      "earrings",
-      "umbrella",
-      "necklace"
-     ],
+     "o":["a band you wear around your waist","small jewels you wear on your ears","a thing you hold to keep dry","a chain you wear around your neck"],
      "a": 3,
      "lvl": "easy",
      "hint": "",
@@ -8352,12 +8248,7 @@
     {
      "t": "mc",
      "q": "What does belt mean?",
-     "o": [
-      "umbrella",
-      "belt",
-      "bracelet",
-      "necklace"
-     ],
+     "o":["a thing you hold to keep dry","a band you wear around your waist","a band you wear on your wrist","a chain you wear around your neck"],
      "a": 1,
      "lvl": "easy",
      "hint": "",
@@ -9148,12 +9039,7 @@
     {
      "t": "mc",
      "q": "What does flashlight mean?",
-     "o": [
-      "hiking",
-      "camping",
-      "flashlight",
-      "climbing"
-     ],
+     "o":["walking a long way in the country","sleeping outside in a tent","a lamp you carry in your hand","going up a mountain with your hands"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
@@ -9250,12 +9136,7 @@
     {
      "t": "mc",
      "q": "What does backpack mean?",
-     "o": [
-      "snoring",
-      "flashlight",
-      "backpack",
-      "climbing"
-     ],
+     "o":["making noise when you sleep","a lamp you carry in your hand","a bag you carry on your back","going up a mountain with your hands"],
      "a": 2,
      "lvl": "easy",
      "hint": "",
