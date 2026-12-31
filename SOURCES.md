@@ -20,6 +20,7 @@
 | warqa/g2/t2/islamic.pdf | ملف من الأب — قناة تليجرام testsbnk (المصدر الأصلي غير مسجّل) | https://t.me/testsbnk | 2026-12-31 |
 | warqa/g9/t2/social.pdf | ملف من الأب — قناة تليجرام testsbnk (المصدر الأصلي غير مسجّل) | https://t.me/testsbnk | 2026-12-31 |
 | warqa/g9/t2/tajweed.pdf | ملف من الأب — قناة تليجرام testsbnk (المصدر الأصلي غير مسجّل) | https://t.me/testsbnk | 2026-12-31 |
+| warqa/g8/t2/islamic.pdf | doafeer.com (دوافير) | https://doafeer.com | 2026-12-31 |
 
 ## خانات منشورة قبل 2026-12-31
 
