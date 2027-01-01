@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://workjobs1724-edu.github.io/manahij/sitemap.xml
