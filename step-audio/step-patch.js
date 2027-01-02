@@ -166,7 +166,7 @@
           '<p class="st-fb"></p>' +
           '<p class="st-ev"><span class="st-evl">الجملة المصدر:</span> <span dir="ltr">' + esc(q.e) + '</span></p></div>';
       }
-      h += '<div class="st-item"><h4>' + esc(v[1]) + '</h4>' +
+      h += '<div class="st-item"><h4><span class="st-ttl" dir="ltr">' + esc(v[1]) + '</span></h4>' +
         '<p>' + esc(v[2]) + ' · مبتدئ · ' + fmtDur(v[3]) + '</p>' +
         '<div class="st-audio"><audio controls preload="none" src="' + VOA_BASE + esc(v[0]) + '"></audio></div>' +
         (qs.length ? '<details class="st-qz"><summary>اختبر نفسك — ' + qs.length + ' أسئلة</summary>' + qh + '</details>'
@@ -177,7 +177,7 @@
       '<p class="sub">الكتالوج الكامل مع فلتر الأنماط: ' +
       '<a href="' + VOA_BASE + 'index.html" target="_blank" rel="noopener">صفحة تسجيلات VOA</a> · ' +
       'وكل التسجيلات من VOA Learning English (ملك عام).</p>' +
-      '<style>.st-qz{margin-top:10px;border-top:1px dashed #cbd5e1;padding-top:8px}' +
+      '<style>.st-ttl{unicode-bidi:isolate}.st-qz{margin-top:10px;border-top:1px dashed #cbd5e1;padding-top:8px}' +
       '.st-qz summary{cursor:pointer;font-weight:700;color:#0f766e}' +
       '.st-q{margin:10px 0 14px}.st-qq{margin:0 0 2px}' +
       '.st-qt{margin:0 0 6px;font-weight:600;line-height:1.55;font-size:14px;direction:ltr;text-align:left}' +
