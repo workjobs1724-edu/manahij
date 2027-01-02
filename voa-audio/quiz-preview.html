@@ -9,7 +9,7 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background
 .st-item{border:1px solid #e2e8f0;border-radius:12px;padding:12px}
 .st-item h4{margin:0 0 4px;font-size:16px}.st-item>p{margin:0 0 8px;color:#475569;font-size:13px}
 .st-audio audio{width:100%}
-.st-qz{margin-top:10px;border-top:1px dashed #cbd5e1;padding-top:8px}
+.st-ttl{unicode-bidi:isolate}.st-qz{margin-top:10px;border-top:1px dashed #cbd5e1;padding-top:8px}
 .st-qz summary{cursor:pointer;font-weight:700;color:#0f766e}
 .st-q{margin:10px 0 14px}.st-qq{margin:0 0 2px}.st-qt{margin:0 0 6px;font-weight:600;line-height:1.55;font-size:14px;direction:ltr;text-align:left}
 .st-chip{display:inline-block;background:#e0f2f1;color:#0f766e;border-radius:10px;padding:1px 8px;font-size:12px;margin-inline-end:6px}
@@ -33,7 +33,7 @@ var h='';
 for(var i=0;i<VOA.length;i++){var v=VOA[i];var mk=(v[0].match(/voa-(l\d+)/)||[])[1]||'';var qs=VQ[mk]||[];var qh='';
 for(var qi=0;qi<qs.length;qi++){var q=qs[qi],oh='';for(var oi=0;oi<q.o.length;oi++){oh+='<button type="button" class="st-opt" data-i="'+oi+'">'+esc(q.o[oi])+'</button>';}
 qh+='<div class="st-q" data-a="'+q.a+'"><p class="st-qq"><span class="st-chip">'+esc(q.t)+'</span></p><p class="st-qt" dir="ltr">'+esc(q.q)+'</p><div class="st-opts">'+oh+'</div><p class="st-fb"></p><p class="st-ev"><span class="st-evl">الجملة المصدر:</span> <span dir="ltr">'+esc(q.e)+'</span></p></div>';}
-h+='<div class="st-item"><h4>'+esc(v[1])+'</h4><p>'+esc(v[2])+' · مبتدئ · '+fmtDur(v[3])+'</p><div class="st-audio"><audio controls preload="none" src="'+BASE+esc(v[0])+'"></audio></div>'+(qs.length?'<details class="st-qz" open><summary>اختبر نفسك — '+qs.length+' أسئلة</summary>'+qh+'</details>':'')+'</div>';}
+h+='<div class="st-item"><h4><span class="st-ttl" dir="ltr">'+esc(v[1])+'</span></h4><p>'+esc(v[2])+' · مبتدئ · '+fmtDur(v[3])+'</p><div class="st-audio"><audio controls preload="none" src="'+BASE+esc(v[0])+'"></audio></div>'+(qs.length?'<details class="st-qz" open><summary>اختبر نفسك — '+qs.length+' أسئلة</summary>'+qh+'</details>':'')+'</div>';}
 document.getElementById('grid').innerHTML=h;
 document.getElementById('grid').addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.st-opt'):null;if(!b)return;var qd=b.closest('.st-q');if(!qd||qd.classList.contains('done'))return;var ans=parseInt(qd.getAttribute('data-a'),10),pick=parseInt(b.getAttribute('data-i'),10);var opts=qd.querySelectorAll('.st-opt');for(var i2=0;i2<opts.length;i2++){if(i2===ans)opts[i2].classList.add('ok');}var fb=qd.querySelector('.st-fb');if(pick===ans){fb.textContent='إجابة صحيحة ✓';fb.style.color='#16a34a';}else{b.classList.add('no');fb.textContent='إجابة غير صحيحة ✗ — الإجابة الصحيحة مظللة بالأخضر';fb.style.color='#dc2626';}qd.classList.add('done');});
 </script></body></html>
